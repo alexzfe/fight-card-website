@@ -2,50 +2,18 @@
   "date": "2026-11-21",
   "fights": [
     {
-      "blue": "b4b496ec2197ee3e",
+      "blue": "009341ed974bad72",
       "elo": {
-        "blue_delta": 37,
+        "blue_delta": -35,
         "blue_p4p_rank": null,
-        "blue_pre": 1706,
-        "red_delta": -35,
+        "blue_pre": 1608,
+        "red_delta": 37,
         "red_p4p_rank": null,
-        "red_pre": 1608
+        "red_pre": 1706
       },
-      "finish_tier": "high",
+      "finish_tier": null,
       "form": {
         "blue": [
-          {
-            "date": "2026-08-01",
-            "event": "UFC Fight Night: Medic vs. Rodriguez",
-            "method": "KO/TKO",
-            "opponent": "Jan Blachowicz",
-            "opponent_id": "99df7d0a2a08a8a8",
-            "result": "win",
-            "round": 1,
-            "time": "2:56"
-          },
-          {
-            "date": "2026-06-20",
-            "event": "UFC Fight Night: Kape vs. Horiguchi",
-            "method": "KO/TKO",
-            "opponent": "Ion Cutelaba",
-            "opponent_id": "cd13728ae1151f46",
-            "result": "win",
-            "round": 2,
-            "time": "3:23"
-          },
-          {
-            "date": "2026-03-28",
-            "event": "UFC Fight Night: Adesanya vs. Pyfer",
-            "method": "KO/TKO",
-            "opponent": "Bruno Lopes",
-            "opponent_id": "0abcf6bc47191219",
-            "result": "win",
-            "round": 2,
-            "time": "4:05"
-          }
-        ],
-        "red": [
           {
             "date": "2026-04-11",
             "event": "UFC 327: Prochazka vs. Ulberg",
@@ -76,10 +44,42 @@
             "round": 3,
             "time": "3:01"
           }
+        ],
+        "red": [
+          {
+            "date": "2026-08-01",
+            "event": "UFC Fight Night: Medic vs. Rodriguez",
+            "method": "KO/TKO",
+            "opponent": "Jan Blachowicz",
+            "opponent_id": "99df7d0a2a08a8a8",
+            "result": "win",
+            "round": 1,
+            "time": "2:56"
+          },
+          {
+            "date": "2026-06-20",
+            "event": "UFC Fight Night: Kape vs. Horiguchi",
+            "method": "KO/TKO",
+            "opponent": "Ion Cutelaba",
+            "opponent_id": "cd13728ae1151f46",
+            "result": "win",
+            "round": 2,
+            "time": "3:23"
+          },
+          {
+            "date": "2026-03-28",
+            "event": "UFC Fight Night: Adesanya vs. Pyfer",
+            "method": "KO/TKO",
+            "opponent": "Bruno Lopes",
+            "opponent_id": "0abcf6bc47191219",
+            "result": "win",
+            "round": 2,
+            "time": "4:05"
+          }
         ]
       },
-      "id": "7de3df8199eafe71",
-      "red": "009341ed974bad72",
+      "id": "cbf69fa846c7e3ee-1",
+      "red": "b4b496ec2197ee3e",
       "result": {
         "method": "KO/TKO",
         "outcome": "win",
@@ -87,56 +87,24 @@
         "time": "4:58",
         "winner": "b4b496ec2197ee3e"
       },
-      "segment": "main",
-      "tier_frozen_at": "2026-11-21T00:17:52Z",
+      "segment": null,
+      "tier_frozen_at": "2026-11-29T03:33:35Z",
       "title_fight": false,
       "weight_class": "Light Heavyweight"
     },
     {
-      "blue": "239d8e5359022f3b",
+      "blue": "cb696ebfb6598724",
       "elo": {
-        "blue_delta": 56,
+        "blue_delta": -39,
         "blue_p4p_rank": null,
-        "blue_pre": 1633,
-        "red_delta": -39,
+        "blue_pre": 1656,
+        "red_delta": 56,
         "red_p4p_rank": null,
-        "red_pre": 1656
+        "red_pre": 1633
       },
-      "finish_tier": "low",
+      "finish_tier": null,
       "form": {
         "blue": [
-          {
-            "date": "2026-03-14",
-            "event": "UFC Fight Night: Emmett vs. Vallejos",
-            "method": "KO/TKO",
-            "opponent": "Josh Emmett",
-            "opponent_id": "fba03cd6cc28dc41",
-            "result": "win",
-            "round": 1,
-            "time": "3:33"
-          },
-          {
-            "date": "2025-12-13",
-            "event": "UFC Fight Night: Royval vs. Kape",
-            "method": "KO/TKO",
-            "opponent": "Giga Chikadze",
-            "opponent_id": "9560ff14eb3129f7",
-            "result": "win",
-            "round": 2,
-            "time": "1:29"
-          },
-          {
-            "date": "2025-08-02",
-            "event": "UFC Fight Night: Taira vs. Park",
-            "method": "U-DEC",
-            "opponent": "Danny Silva",
-            "opponent_id": "d964a59c48381cb6",
-            "result": "win",
-            "round": 3,
-            "time": "5:00"
-          }
-        ],
-        "red": [
           {
             "date": "2026-04-25",
             "event": "UFC Fight Night: Sterling vs. Zalal",
@@ -167,10 +135,42 @@
             "round": 3,
             "time": "5:00"
           }
+        ],
+        "red": [
+          {
+            "date": "2026-03-14",
+            "event": "UFC Fight Night: Emmett vs. Vallejos",
+            "method": "KO/TKO",
+            "opponent": "Josh Emmett",
+            "opponent_id": "fba03cd6cc28dc41",
+            "result": "win",
+            "round": 1,
+            "time": "3:33"
+          },
+          {
+            "date": "2025-12-13",
+            "event": "UFC Fight Night: Royval vs. Kape",
+            "method": "KO/TKO",
+            "opponent": "Giga Chikadze",
+            "opponent_id": "9560ff14eb3129f7",
+            "result": "win",
+            "round": 2,
+            "time": "1:29"
+          },
+          {
+            "date": "2025-08-02",
+            "event": "UFC Fight Night: Taira vs. Park",
+            "method": "U-DEC",
+            "opponent": "Danny Silva",
+            "opponent_id": "d964a59c48381cb6",
+            "result": "win",
+            "round": 3,
+            "time": "5:00"
+          }
         ]
       },
-      "id": "07ea5460ba2f04c6",
-      "red": "cb696ebfb6598724",
+      "id": "cbf69fa846c7e3ee-2",
+      "red": "239d8e5359022f3b",
       "result": {
         "method": "U-DEC",
         "outcome": "win",
@@ -178,8 +178,8 @@
         "time": "5:00",
         "winner": "239d8e5359022f3b"
       },
-      "segment": "main",
-      "tier_frozen_at": "2026-11-21T00:17:52Z",
+      "segment": null,
+      "tier_frozen_at": "2026-11-29T03:33:35Z",
       "title_fight": false,
       "weight_class": "Featherweight"
     },
@@ -193,7 +193,7 @@
         "red_p4p_rank": null,
         "red_pre": 1461
       },
-      "finish_tier": "high",
+      "finish_tier": null,
       "form": {
         "blue": [
           {
@@ -260,7 +260,7 @@
           }
         ]
       },
-      "id": "739aaa5e3a1e5ed1",
+      "id": "cbf69fa846c7e3ee-3",
       "red": "193b9d1858bc4df3",
       "result": {
         "method": "U-DEC",
@@ -269,56 +269,24 @@
         "time": "5:00",
         "winner": "193b9d1858bc4df3"
       },
-      "segment": "main",
-      "tier_frozen_at": "2026-11-21T00:17:52Z",
+      "segment": null,
+      "tier_frozen_at": "2026-11-29T03:33:35Z",
       "title_fight": false,
       "weight_class": "Lightweight"
     },
     {
-      "blue": "98aa60cf58071fd6",
+      "blue": "8d3273573b85be09",
       "elo": {
-        "blue_delta": 56,
+        "blue_delta": -61,
         "blue_p4p_rank": null,
-        "blue_pre": 1569,
-        "red_delta": -61,
+        "blue_pre": 1654,
+        "red_delta": 56,
         "red_p4p_rank": null,
-        "red_pre": 1654
+        "red_pre": 1569
       },
-      "finish_tier": "low",
+      "finish_tier": null,
       "form": {
         "blue": [
-          {
-            "date": "2026-06-20",
-            "event": "UFC Fight Night: Kape vs. Horiguchi",
-            "method": "KO/TKO",
-            "opponent": "Manel Kape",
-            "opponent_id": "5d1b7e3dd9e11074",
-            "result": "loss",
-            "round": 3,
-            "time": "2:42"
-          },
-          {
-            "date": "2026-02-07",
-            "event": "UFC Fight Night: Bautista vs. Oliveira",
-            "method": "U-DEC",
-            "opponent": "Amir Albazi",
-            "opponent_id": "6d35bf94f7d30241",
-            "result": "win",
-            "round": 3,
-            "time": "5:00"
-          },
-          {
-            "date": "2025-11-22",
-            "event": "UFC Fight Night: Tsarukyan vs. Hooker",
-            "method": "SUB",
-            "opponent": "Tagir Ulanbekov",
-            "opponent_id": "f00ac08ab056af5d",
-            "result": "win",
-            "round": 3,
-            "time": "2:18"
-          }
-        ],
-        "red": [
           {
             "date": "2026-06-27",
             "event": "UFC Fight Night: Fiziev vs. Torres",
@@ -349,10 +317,42 @@
             "round": 3,
             "time": "5:00"
           }
+        ],
+        "red": [
+          {
+            "date": "2026-06-20",
+            "event": "UFC Fight Night: Kape vs. Horiguchi",
+            "method": "KO/TKO",
+            "opponent": "Manel Kape",
+            "opponent_id": "5d1b7e3dd9e11074",
+            "result": "loss",
+            "round": 3,
+            "time": "2:42"
+          },
+          {
+            "date": "2026-02-07",
+            "event": "UFC Fight Night: Bautista vs. Oliveira",
+            "method": "U-DEC",
+            "opponent": "Amir Albazi",
+            "opponent_id": "6d35bf94f7d30241",
+            "result": "win",
+            "round": 3,
+            "time": "5:00"
+          },
+          {
+            "date": "2025-11-22",
+            "event": "UFC Fight Night: Tsarukyan vs. Hooker",
+            "method": "SUB",
+            "opponent": "Tagir Ulanbekov",
+            "opponent_id": "f00ac08ab056af5d",
+            "result": "win",
+            "round": 3,
+            "time": "2:18"
+          }
         ]
       },
-      "id": "c74522e1edb21972",
-      "red": "8d3273573b85be09",
+      "id": "cbf69fa846c7e3ee-4",
+      "red": "98aa60cf58071fd6",
       "result": {
         "method": "U-DEC",
         "outcome": "win",
@@ -360,56 +360,24 @@
         "time": "5:00",
         "winner": "98aa60cf58071fd6"
       },
-      "segment": "main",
-      "tier_frozen_at": "2026-11-21T00:17:52Z",
+      "segment": null,
+      "tier_frozen_at": "2026-11-29T03:33:35Z",
       "title_fight": false,
       "weight_class": "Flyweight"
     },
     {
-      "blue": "b07aed698fba8624",
+      "blue": "13a0275fa13c4d26",
       "elo": {
-        "blue_delta": 30,
+        "blue_delta": -22,
         "blue_p4p_rank": null,
-        "blue_pre": 1666,
-        "red_delta": -22,
+        "blue_pre": 1511,
+        "red_delta": 30,
         "red_p4p_rank": null,
-        "red_pre": 1511
+        "red_pre": 1666
       },
-      "finish_tier": "high",
+      "finish_tier": null,
       "form": {
         "blue": [
-          {
-            "date": "2026-06-27",
-            "event": "UFC Fight Night: Fiziev vs. Torres",
-            "method": "U-DEC",
-            "opponent": "Brunno Ferreira",
-            "opponent_id": "1e719d4b676dc19a",
-            "result": "win",
-            "round": 3,
-            "time": "5:00"
-          },
-          {
-            "date": "2025-10-25",
-            "event": "UFC 321: Aspinall vs. Gane",
-            "method": "U-DEC",
-            "opponent": "JunYong Park",
-            "opponent_id": "285ae0b4a68221f4",
-            "result": "win",
-            "round": 3,
-            "time": "5:00"
-          },
-          {
-            "date": "2025-04-26",
-            "event": "UFC Fight Night: Machado Garry vs. Prates",
-            "method": "KO/TKO",
-            "opponent": "Andre Muniz",
-            "opponent_id": "886264a0c9f4ea5e",
-            "result": "win",
-            "round": 1,
-            "time": "4:54"
-          }
-        ],
-        "red": [
           {
             "date": "2026-07-18",
             "event": "UFC Fight Night: Du Plessis vs. Usman",
@@ -440,10 +408,42 @@
             "round": 4,
             "time": "0:21"
           }
+        ],
+        "red": [
+          {
+            "date": "2026-06-27",
+            "event": "UFC Fight Night: Fiziev vs. Torres",
+            "method": "U-DEC",
+            "opponent": "Brunno Ferreira",
+            "opponent_id": "1e719d4b676dc19a",
+            "result": "win",
+            "round": 3,
+            "time": "5:00"
+          },
+          {
+            "date": "2025-10-25",
+            "event": "UFC 321: Aspinall vs. Gane",
+            "method": "U-DEC",
+            "opponent": "JunYong Park",
+            "opponent_id": "285ae0b4a68221f4",
+            "result": "win",
+            "round": 3,
+            "time": "5:00"
+          },
+          {
+            "date": "2025-04-26",
+            "event": "UFC Fight Night: Machado Garry vs. Prates",
+            "method": "KO/TKO",
+            "opponent": "Andre Muniz",
+            "opponent_id": "886264a0c9f4ea5e",
+            "result": "win",
+            "round": 1,
+            "time": "4:54"
+          }
         ]
       },
-      "id": "7ba7765e1a7cd03f",
-      "red": "13a0275fa13c4d26",
+      "id": "cbf69fa846c7e3ee-5",
+      "red": "b07aed698fba8624",
       "result": {
         "method": "U-DEC",
         "outcome": "win",
@@ -451,24 +451,46 @@
         "time": "5:00",
         "winner": "b07aed698fba8624"
       },
-      "segment": "main",
-      "tier_frozen_at": "2026-11-21T00:17:52Z",
+      "segment": null,
+      "tier_frozen_at": "2026-11-29T03:33:35Z",
       "title_fight": false,
       "weight_class": "Middleweight"
     },
     {
-      "blue": "faf317c665546a36",
+      "blue": "4a6dff1b260bcf61",
       "elo": {
-        "blue_delta": 25,
+        "blue_delta": -26,
         "blue_p4p_rank": null,
-        "blue_pre": 1481,
-        "red_delta": -26,
+        "blue_pre": 1556,
+        "red_delta": 25,
         "red_p4p_rank": null,
-        "red_pre": 1556
+        "red_pre": 1481
       },
-      "finish_tier": "low",
+      "finish_tier": null,
       "form": {
         "blue": [
+          {
+            "date": "2025-11-22",
+            "event": "UFC Fight Night: Tsarukyan vs. Hooker",
+            "method": "U-DEC",
+            "opponent": "Bekzat Almakhan",
+            "opponent_id": "a4dc0f2b95df4cc1",
+            "result": "win",
+            "round": 3,
+            "time": "5:00"
+          },
+          {
+            "date": "2025-02-08",
+            "event": "UFC 312: Du Plessis vs. Strickland 2",
+            "method": "U-DEC",
+            "opponent": "Colby Thicknesse",
+            "opponent_id": "ed7d329d7c29428d",
+            "result": "win",
+            "round": 3,
+            "time": "5:00"
+          }
+        ],
+        "red": [
           {
             "date": "2026-06-06",
             "event": "UFC Fight Night: Muhammad vs. Bonfim",
@@ -499,32 +521,10 @@
             "round": 1,
             "time": "2:48"
           }
-        ],
-        "red": [
-          {
-            "date": "2025-11-22",
-            "event": "UFC Fight Night: Tsarukyan vs. Hooker",
-            "method": "U-DEC",
-            "opponent": "Bekzat Almakhan",
-            "opponent_id": "a4dc0f2b95df4cc1",
-            "result": "win",
-            "round": 3,
-            "time": "5:00"
-          },
-          {
-            "date": "2025-02-08",
-            "event": "UFC 312: Du Plessis vs. Strickland 2",
-            "method": "U-DEC",
-            "opponent": "Colby Thicknesse",
-            "opponent_id": "ed7d329d7c29428d",
-            "result": "win",
-            "round": 3,
-            "time": "5:00"
-          }
         ]
       },
-      "id": "2b56b3fec86892ef",
-      "red": "4a6dff1b260bcf61",
+      "id": "cbf69fa846c7e3ee-6",
+      "red": "faf317c665546a36",
       "result": {
         "method": "S-DEC",
         "outcome": "win",
@@ -532,56 +532,24 @@
         "time": "5:00",
         "winner": "faf317c665546a36"
       },
-      "segment": "prelims",
-      "tier_frozen_at": "2026-11-21T00:17:52Z",
+      "segment": null,
+      "tier_frozen_at": "2026-11-29T03:33:35Z",
       "title_fight": false,
       "weight_class": "Bantamweight"
     },
     {
-      "blue": "17923f676f100e16",
+      "blue": "6747ccd6d1acd266",
       "elo": {
-        "blue_delta": 61,
+        "blue_delta": -55,
         "blue_p4p_rank": null,
-        "blue_pre": 1505,
-        "red_delta": -55,
+        "blue_pre": 1542,
+        "red_delta": 61,
         "red_p4p_rank": null,
-        "red_pre": 1542
+        "red_pre": 1505
       },
-      "finish_tier": "high",
+      "finish_tier": null,
       "form": {
         "blue": [
-          {
-            "date": "2026-05-30",
-            "event": "UFC Fight Night: Song vs. Figueiredo",
-            "method": "KO/TKO",
-            "opponent": "Sergei Pavlovich",
-            "opponent_id": "f14cf73e51b29254",
-            "result": "loss",
-            "round": 1,
-            "time": "0:39"
-          },
-          {
-            "date": "2026-01-31",
-            "event": "UFC 325: Volkanovski vs. Lopes 2",
-            "method": "U-DEC",
-            "opponent": "Tai Tuivasa",
-            "opponent_id": "c62fbc117d57b943",
-            "result": "win",
-            "round": 3,
-            "time": "5:00"
-          },
-          {
-            "date": "2025-07-12",
-            "event": "UFC Fight Night: Lewis vs. Teixeira",
-            "method": "KO/TKO",
-            "opponent": "Derrick Lewis",
-            "opponent_id": "d3df1add9d9a7efb",
-            "result": "loss",
-            "round": 1,
-            "time": "0:35"
-          }
-        ],
-        "red": [
           {
             "date": "2026-08-22",
             "event": "UFC Fight Night: Hernandez vs. Rodrigues",
@@ -612,10 +580,42 @@
             "round": 1,
             "time": "1:22"
           }
+        ],
+        "red": [
+          {
+            "date": "2026-05-30",
+            "event": "UFC Fight Night: Song vs. Figueiredo",
+            "method": "KO/TKO",
+            "opponent": "Sergei Pavlovich",
+            "opponent_id": "f14cf73e51b29254",
+            "result": "loss",
+            "round": 1,
+            "time": "0:39"
+          },
+          {
+            "date": "2026-01-31",
+            "event": "UFC 325: Volkanovski vs. Lopes 2",
+            "method": "U-DEC",
+            "opponent": "Tai Tuivasa",
+            "opponent_id": "c62fbc117d57b943",
+            "result": "win",
+            "round": 3,
+            "time": "5:00"
+          },
+          {
+            "date": "2025-07-12",
+            "event": "UFC Fight Night: Lewis vs. Teixeira",
+            "method": "KO/TKO",
+            "opponent": "Derrick Lewis",
+            "opponent_id": "d3df1add9d9a7efb",
+            "result": "loss",
+            "round": 1,
+            "time": "0:35"
+          }
         ]
       },
-      "id": "351ea63e6b4b119a",
-      "red": "6747ccd6d1acd266",
+      "id": "cbf69fa846c7e3ee-7",
+      "red": "17923f676f100e16",
       "result": {
         "method": "U-DEC",
         "outcome": "win",
@@ -623,8 +623,8 @@
         "time": "5:00",
         "winner": "17923f676f100e16"
       },
-      "segment": "prelims",
-      "tier_frozen_at": "2026-11-21T00:17:52Z",
+      "segment": null,
+      "tier_frozen_at": "2026-11-29T03:33:35Z",
       "title_fight": false,
       "weight_class": "Heavyweight"
     },
@@ -633,12 +633,12 @@
       "elo": {
         "blue_delta": -56,
         "blue_p4p_rank": null,
-        "blue_pre": 1536,
+        "blue_pre": 1537,
         "red_delta": 59,
         "red_p4p_rank": null,
         "red_pre": 1478
       },
-      "finish_tier": "medium",
+      "finish_tier": null,
       "form": {
         "blue": [
           {
@@ -705,7 +705,7 @@
           }
         ]
       },
-      "id": "70a8f7eec6ea77ab",
+      "id": "cbf69fa846c7e3ee-8",
       "red": "6d35bf94f7d30241",
       "result": {
         "method": "SUB",
@@ -714,36 +714,24 @@
         "time": "4:34",
         "winner": "6d35bf94f7d30241"
       },
-      "segment": "prelims",
-      "tier_frozen_at": "2026-11-21T00:17:52Z",
+      "segment": null,
+      "tier_frozen_at": "2026-11-29T03:33:35Z",
       "title_fight": false,
       "weight_class": "Flyweight"
     },
     {
-      "blue": "e047d3b541afd4a7",
+      "blue": "a845f0735bc67405",
       "elo": {
-        "blue_delta": 80,
+        "blue_delta": -43,
         "blue_p4p_rank": null,
-        "blue_pre": 1509,
-        "red_delta": -43,
+        "blue_pre": 1577,
+        "red_delta": 80,
         "red_p4p_rank": null,
-        "red_pre": 1577
+        "red_pre": 1509
       },
-      "finish_tier": "medium",
+      "finish_tier": null,
       "form": {
         "blue": [
-          {
-            "date": "2026-06-27",
-            "event": "UFC Fight Night: Fiziev vs. Torres",
-            "method": "KO/TKO",
-            "opponent": "Jefferson Nascimento",
-            "opponent_id": "4b85abc5abbe657c",
-            "result": "win",
-            "round": 3,
-            "time": "4:28"
-          }
-        ],
-        "red": [
           {
             "date": "2026-05-30",
             "event": "UFC Fight Night: Song vs. Figueiredo",
@@ -774,10 +762,22 @@
             "round": 1,
             "time": "1:09"
           }
+        ],
+        "red": [
+          {
+            "date": "2026-06-27",
+            "event": "UFC Fight Night: Fiziev vs. Torres",
+            "method": "KO/TKO",
+            "opponent": "Jefferson Nascimento",
+            "opponent_id": "4b85abc5abbe657c",
+            "result": "win",
+            "round": 3,
+            "time": "4:28"
+          }
         ]
       },
-      "id": "16abc15d8c49da5c",
-      "red": "a845f0735bc67405",
+      "id": "cbf69fa846c7e3ee-9",
+      "red": "e047d3b541afd4a7",
       "result": {
         "method": "U-DEC",
         "outcome": "win",
@@ -785,56 +785,24 @@
         "time": "5:00",
         "winner": "e047d3b541afd4a7"
       },
-      "segment": "prelims",
-      "tier_frozen_at": "2026-11-21T00:17:52Z",
+      "segment": null,
+      "tier_frozen_at": "2026-11-29T03:33:35Z",
       "title_fight": false,
       "weight_class": "Welterweight"
     },
     {
-      "blue": "530af2900b5a1693",
+      "blue": "37f560436d745c18",
       "elo": {
-        "blue_delta": 50,
+        "blue_delta": -43,
         "blue_p4p_rank": null,
-        "blue_pre": 1526,
-        "red_delta": -43,
+        "blue_pre": 1481,
+        "red_delta": 50,
         "red_p4p_rank": null,
-        "red_pre": 1481
+        "red_pre": 1526
       },
-      "finish_tier": "medium",
+      "finish_tier": null,
       "form": {
         "blue": [
-          {
-            "date": "2026-05-02",
-            "event": "UFC Fight Night: Della Maddalena vs. Prates",
-            "method": "SUB",
-            "opponent": "Kody Steele",
-            "opponent_id": "aebaa8cec15b083d",
-            "result": "loss",
-            "round": 1,
-            "time": "3:56"
-          },
-          {
-            "date": "2026-01-31",
-            "event": "UFC 325: Volkanovski vs. Lopes 2",
-            "method": "U-DEC",
-            "opponent": "Sangwook Kim",
-            "opponent_id": "a264d4e9a4d6bfe4",
-            "result": "win",
-            "round": 3,
-            "time": "5:00"
-          },
-          {
-            "date": "2025-08-22",
-            "event": "Road to UFC 4.5 + 4.6",
-            "method": "U-DEC",
-            "opponent": "JaeHyun Park",
-            "opponent_id": "fe1595732dfb08fc",
-            "result": "win",
-            "round": 3,
-            "time": "5:00"
-          }
-        ],
-        "red": [
           {
             "date": "2025-06-21",
             "event": "UFC Fight Night: Hill vs. Rountree Jr.",
@@ -865,10 +833,42 @@
             "round": 1,
             "time": "1:03"
           }
+        ],
+        "red": [
+          {
+            "date": "2026-05-02",
+            "event": "UFC Fight Night: Della Maddalena vs. Prates",
+            "method": "SUB",
+            "opponent": "Kody Steele",
+            "opponent_id": "aebaa8cec15b083d",
+            "result": "loss",
+            "round": 1,
+            "time": "3:56"
+          },
+          {
+            "date": "2026-01-31",
+            "event": "UFC 325: Volkanovski vs. Lopes 2",
+            "method": "U-DEC",
+            "opponent": "Sangwook Kim",
+            "opponent_id": "a264d4e9a4d6bfe4",
+            "result": "win",
+            "round": 3,
+            "time": "5:00"
+          },
+          {
+            "date": "2025-08-22",
+            "event": "Road to UFC 4.5 + 4.6",
+            "method": "U-DEC",
+            "opponent": "JaeHyun Park",
+            "opponent_id": "fe1595732dfb08fc",
+            "result": "win",
+            "round": 3,
+            "time": "5:00"
+          }
         ]
       },
-      "id": "0488c8d91361ad0f",
-      "red": "37f560436d745c18",
+      "id": "cbf69fa846c7e3ee-10",
+      "red": "530af2900b5a1693",
       "result": {
         "method": "U-DEC",
         "outcome": "win",
@@ -876,8 +876,8 @@
         "time": "5:00",
         "winner": "530af2900b5a1693"
       },
-      "segment": "prelims",
-      "tier_frozen_at": "2026-11-21T00:17:52Z",
+      "segment": null,
+      "tier_frozen_at": "2026-11-29T03:33:35Z",
       "title_fight": false,
       "weight_class": "Lightweight"
     },
@@ -948,7 +948,7 @@
           }
         ]
       },
-      "id": "c3fa8091bc2428d7",
+      "id": "cbf69fa846c7e3ee-11",
       "red": "709fadb644ee3f51",
       "result": {
         "method": "KO/TKO",
@@ -957,18 +957,18 @@
         "time": "0:24",
         "winner": "709fadb644ee3f51"
       },
-      "segment": "prelims",
-      "tier_frozen_at": "2026-11-21T00:17:52Z",
+      "segment": null,
+      "tier_frozen_at": "2026-11-29T03:33:35Z",
       "title_fight": false,
       "weight_class": "Light Heavyweight"
     },
     {
-      "blue": "ccf25f81fcdaecb4",
+      "blue": "5f183a54b8875e61",
       "elo": {
-        "blue_delta": 72,
+        "blue_delta": -72,
         "blue_p4p_rank": null,
         "blue_pre": 1440,
-        "red_delta": -72,
+        "red_delta": 72,
         "red_p4p_rank": null,
         "red_pre": 1440
       },
@@ -977,8 +977,8 @@
         "blue": [],
         "red": []
       },
-      "id": "3ea07d2afb794f82",
-      "red": "5f183a54b8875e61",
+      "id": "cbf69fa846c7e3ee-12",
+      "red": "ccf25f81fcdaecb4",
       "result": {
         "method": "KO/TKO",
         "outcome": "win",
@@ -986,8 +986,8 @@
         "time": "3:50",
         "winner": "ccf25f81fcdaecb4"
       },
-      "segment": "prelims",
-      "tier_frozen_at": "2026-11-21T00:17:52Z",
+      "segment": null,
+      "tier_frozen_at": "2026-11-29T03:33:35Z",
       "title_fight": false,
       "weight_class": "Lightweight"
     }
