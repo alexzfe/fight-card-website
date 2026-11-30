@@ -18,7 +18,7 @@
     },
     {
       "division": "Bantamweight",
-      "elo": 1761,
+      "elo": 1760,
       "id": "d661ce4da776fc20",
       "name": "Petr Yan",
       "p4p_rank": 3,
@@ -90,7 +90,7 @@
     },
     {
       "division": "Middleweight",
-      "elo": 1718,
+      "elo": 1717,
       "id": "0d7b51c9d2649a6e",
       "name": "Dricus Du Plessis",
       "p4p_rank": 11,
@@ -194,7 +194,7 @@
     },
     {
       "division": "Lightweight",
-      "elo": 1693,
+      "elo": 1692,
       "id": "54f64b5e283b0ce7",
       "name": "Ilia Topuria",
       "p4p_rank": null,
@@ -226,7 +226,7 @@
     },
     {
       "division": "Bantamweight",
-      "elo": 1688,
+      "elo": 1687,
       "id": "c03520b5c88ed6b4",
       "name": "Merab Dvalishvili",
       "p4p_rank": null,
@@ -266,7 +266,7 @@
     },
     {
       "division": "Lightweight",
-      "elo": 1682,
+      "elo": 1681,
       "id": "07225ba28ae309b6",
       "name": "Charles Oliveira",
       "p4p_rank": null,
@@ -866,7 +866,7 @@
     },
     {
       "division": "Heavyweight",
-      "elo": 1611,
+      "elo": 1610,
       "id": "fa6796c55d6c5440",
       "name": "Curtis Blaydes",
       "p4p_rank": null,
@@ -1202,7 +1202,7 @@
     },
     {
       "division": "Welterweight",
-      "elo": 1585,
+      "elo": 1584,
       "id": "c58f51dedb310998",
       "name": "Michael Chiesa",
       "p4p_rank": null,
@@ -1402,7 +1402,7 @@
     },
     {
       "division": "Lightweight",
-      "elo": 1569,
+      "elo": 1568,
       "id": "e132d47bd9efbbe0",
       "name": "Rafa Garcia",
       "p4p_rank": null,
@@ -1842,7 +1842,7 @@
     },
     {
       "division": "Featherweight",
-      "elo": 1543,
+      "elo": 1542,
       "id": "4682bc59d5f55145",
       "name": "Sean Woodson",
       "p4p_rank": null,
@@ -3714,7 +3714,7 @@
     },
     {
       "division": "Lightweight",
-      "elo": 1438,
+      "elo": 1439,
       "id": "31f8081c7600da93",
       "name": "Kyle Nelson",
       "p4p_rank": null,
@@ -4234,7 +4234,7 @@
     },
     {
       "division": "Middleweight",
-      "elo": 1395,
+      "elo": 1396,
       "id": "22e07d3da1aa3475",
       "name": "Andrey Pulyaev",
       "p4p_rank": null,
@@ -4466,7 +4466,7 @@
     },
     {
       "division": "Lightweight",
-      "elo": 1376,
+      "elo": 1377,
       "id": "b2a78df161bd67f9",
       "name": "Gauge Young",
       "p4p_rank": null,
@@ -4786,7 +4786,7 @@
     },
     {
       "division": "Featherweight",
-      "elo": 1352,
+      "elo": 1353,
       "id": "eee0ef3e2b14816b",
       "name": "Kai Kamaka III",
       "p4p_rank": null,
@@ -4850,7 +4850,7 @@
     },
     {
       "division": "Lightweight",
-      "elo": 1346,
+      "elo": 1347,
       "id": "65db4065e2bc107d",
       "name": "Darrius Flowers",
       "p4p_rank": null,
@@ -5169,7 +5169,7 @@
       "provisional": false
     }
   ],
-  "as_of": "2026-11-29",
+  "as_of": "2026-11-30",
   "p4p": {
     "men": [
       {
@@ -5190,7 +5190,7 @@
       },
       {
         "division": "Bantamweight",
-        "elo": 1761,
+        "elo": 1760,
         "id": "d661ce4da776fc20",
         "image": "images/d661ce4da776fc20.webp",
         "name": "Petr Yan",
@@ -5254,7 +5254,7 @@
       },
       {
         "division": "Middleweight",
-        "elo": 1718,
+        "elo": 1717,
         "id": "0d7b51c9d2649a6e",
         "image": "images/0d7b51c9d2649a6e.webp",
         "name": "Dricus Du Plessis",
