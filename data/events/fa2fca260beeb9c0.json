@@ -113,7 +113,7 @@
       "id": "fa2fca260beeb9c0-9",
       "red": "971246648e162f0d",
       "result": null,
-      "segment": null,
+      "segment": "early_prelims",
       "tier_frozen_at": null,
       "title_fight": false,
       "weight_class": "Lightweight"
@@ -126,7 +126,7 @@
       "id": "fa2fca260beeb9c0-10",
       "red": "45f0cc9d18f35137",
       "result": null,
-      "segment": null,
+      "segment": "early_prelims",
       "tier_frozen_at": null,
       "title_fight": false,
       "weight_class": "Bantamweight"
