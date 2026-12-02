@@ -714,7 +714,7 @@
     },
     {
       "division": "Light Heavyweight",
-      "elo": 1621,
+      "elo": 1620,
       "id": "2e5c2aa8e4ab9d82",
       "name": "Paulo Costa",
       "p4p_rank": null,
@@ -810,7 +810,7 @@
     },
     {
       "division": "Lightweight",
-      "elo": 1615,
+      "elo": 1614,
       "id": "e2be0c1a9b886d92",
       "name": "MarQuel Mederos",
       "p4p_rank": null,
@@ -842,7 +842,7 @@
     },
     {
       "division": "Welterweight",
-      "elo": 1612,
+      "elo": 1611,
       "id": "6b453bc35a823c3f",
       "name": "Jack Della Maddalena",
       "p4p_rank": null,
@@ -1106,7 +1106,7 @@
     },
     {
       "division": "Welterweight",
-      "elo": 1592,
+      "elo": 1591,
       "id": "b1b0729d27936f2f",
       "name": "Belal Muhammad",
       "p4p_rank": null,
@@ -1818,7 +1818,7 @@
     },
     {
       "division": "Women's Flyweight",
-      "elo": 1544,
+      "elo": 1543,
       "id": "9d62c2d8ee151f08",
       "name": "Karine Silva",
       "p4p_rank": null,
@@ -3202,7 +3202,7 @@
     },
     {
       "division": "Flyweight",
-      "elo": 1475,
+      "elo": 1476,
       "id": "ab2b4ff41d6ebe0f",
       "name": "Alex Perez",
       "p4p_rank": null,
@@ -3242,7 +3242,7 @@
     },
     {
       "division": "Lightweight",
-      "elo": 1472,
+      "elo": 1473,
       "id": "48a9a128784d53d1",
       "name": "Elves Brener",
       "p4p_rank": null,
@@ -3634,7 +3634,7 @@
     },
     {
       "division": "Welterweight",
-      "elo": 1446,
+      "elo": 1447,
       "id": "c06d6b18862f9a53",
       "name": "Rodrigo Sezinando",
       "p4p_rank": null,
@@ -3882,7 +3882,7 @@
     },
     {
       "division": "Women's Flyweight",
-      "elo": 1426,
+      "elo": 1427,
       "id": "59c438c81fbf3ece",
       "name": "Tereza Bleda",
       "p4p_rank": null,
@@ -4658,7 +4658,7 @@
     },
     {
       "division": "Featherweight",
-      "elo": 1363,
+      "elo": 1364,
       "id": "4bdedbdeedff7d1d",
       "name": "Bolaji Oki",
       "p4p_rank": null,
@@ -4818,7 +4818,7 @@
     },
     {
       "division": "Light Heavyweight",
-      "elo": 1350,
+      "elo": 1351,
       "id": "d6a8edb7410223a0",
       "name": "Rafael Tobias",
       "p4p_rank": null,
@@ -4826,7 +4826,7 @@
     },
     {
       "division": "Lightweight",
-      "elo": 1348,
+      "elo": 1349,
       "id": "3e708ce33b6b18e6",
       "name": "Victor Martinez",
       "p4p_rank": null,
@@ -4874,7 +4874,7 @@
     },
     {
       "division": "Bantamweight",
-      "elo": 1344,
+      "elo": 1345,
       "id": "0e6b611451a9a7d8",
       "name": "Mark Vologdin",
       "p4p_rank": null,
@@ -5042,7 +5042,7 @@
     },
     {
       "division": "Middleweight",
-      "elo": 1319,
+      "elo": 1320,
       "id": "cd0dfd9846bd03b9",
       "name": "Julien Leblanc",
       "p4p_rank": null,
@@ -5098,7 +5098,7 @@
     },
     {
       "division": "Bantamweight",
-      "elo": 1302,
+      "elo": 1303,
       "id": "9c27f3217891f3f0",
       "name": "Kris Moutinho",
       "p4p_rank": null,
@@ -5122,7 +5122,7 @@
     },
     {
       "division": "Welterweight",
-      "elo": 1289,
+      "elo": 1290,
       "id": "9eed2bcc9e0b92af",
       "name": "Leon Shahbazyan",
       "p4p_rank": null,
@@ -5169,7 +5169,7 @@
       "provisional": false
     }
   ],
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-02",
   "p4p": {
     "men": [
       {

@@ -819,7 +819,7 @@
     "dob": "1989-10-17",
     "elo": 1681,
     "elo_inactive": false,
-    "elo_peak": 1753,
+    "elo_peak": 1754,
     "elo_provisional": false,
     "height_in": 70.0,
     "id": "07225ba28ae309b6",
@@ -1321,7 +1321,7 @@
   "0f3a990526c5e706": {
     "best_win": {
       "date": "2026-09-19",
-      "elo": 1497,
+      "elo": 1498,
       "opponent": "Gable Steveson",
       "opponent_id": "f7e856a73c96048e"
     },
@@ -5256,7 +5256,7 @@
   "3fa97913cfd205d3": {
     "best_win": {
       "date": "2023-06-17",
-      "elo": 1453,
+      "elo": 1454,
       "opponent": "Jimmy Flick",
       "opponent_id": "09e62c450e754913"
     },
@@ -5942,7 +5942,7 @@
     },
     "details_fetched_at": "2026-11-29T03:32:13Z",
     "dob": "1997-09-27",
-    "elo": 1472,
+    "elo": 1473,
     "elo_inactive": false,
     "elo_peak": 1473,
     "elo_provisional": false,
@@ -6317,7 +6317,7 @@
     },
     "details_fetched_at": "2026-10-25T18:18:58Z",
     "dob": null,
-    "elo": 1363,
+    "elo": 1364,
     "elo_inactive": false,
     "elo_peak": 1392,
     "elo_provisional": false,
@@ -6901,7 +6901,7 @@
   "523fa774700d7d3f": {
     "best_win": {
       "date": "2013-08-28",
-      "elo": 1572,
+      "elo": 1573,
       "opponent": "Robert Whittaker",
       "opponent_id": "e1147d3d2dabe1ce"
     },
@@ -8744,7 +8744,7 @@
     "dob": "1999-07-16",
     "elo": 1460,
     "elo_inactive": false,
-    "elo_peak": 1460,
+    "elo_peak": 1461,
     "elo_provisional": false,
     "height_in": 76.0,
     "id": "6add18754930182b",
@@ -9071,7 +9071,7 @@
   "6e8349a0a0476d60": {
     "best_win": {
       "date": "2026-10-03",
-      "elo": 1567,
+      "elo": 1568,
       "opponent": "Alden Coria",
       "opponent_id": "5e9ca8dd7d783a75"
     },
@@ -13096,7 +13096,7 @@
     },
     "details_fetched_at": "2026-11-08T20:17:04Z",
     "dob": "1993-12-02",
-    "elo": 1544,
+    "elo": 1543,
     "elo_inactive": false,
     "elo_peak": 1608,
     "elo_provisional": false,
@@ -13271,7 +13271,7 @@
     "best_win": null,
     "details_fetched_at": "2026-10-28T08:08:48Z",
     "dob": "1995-11-18",
-    "elo": 1289,
+    "elo": 1290,
     "elo_inactive": false,
     "elo_peak": null,
     "elo_provisional": true,
@@ -15961,7 +15961,7 @@
     },
     "details_fetched_at": "2026-11-01T06:00:04Z",
     "dob": "1997-12-11",
-    "elo": 1446,
+    "elo": 1447,
     "elo_inactive": false,
     "elo_peak": null,
     "elo_provisional": true,
@@ -17106,7 +17106,7 @@
     "best_win": null,
     "details_fetched_at": "2026-11-29T03:32:13Z",
     "dob": "1992-01-21",
-    "elo": 1319,
+    "elo": 1320,
     "elo_inactive": false,
     "elo_peak": null,
     "elo_provisional": true,
@@ -17928,7 +17928,7 @@
     "dob": "1985-10-15",
     "elo": 1398,
     "elo_inactive": true,
-    "elo_peak": 1545,
+    "elo_peak": 1546,
     "elo_provisional": false,
     "height_in": 63.0,
     "id": "d7c3816669784109",
@@ -18100,7 +18100,7 @@
   "d8c811df0386d5e8": {
     "best_win": {
       "date": "2023-02-04",
-      "elo": 1507,
+      "elo": 1508,
       "opponent": "Toshiomi Kazama",
       "opponent_id": "148bb103cfbf123e"
     },
@@ -18746,7 +18746,7 @@
     },
     "details_fetched_at": "2026-11-20T06:00:05Z",
     "dob": "1996-11-30",
-    "elo": 1615,
+    "elo": 1614,
     "elo_inactive": false,
     "elo_peak": 1620,
     "elo_provisional": false,
@@ -20210,7 +20210,7 @@
   "eff9074bc066f0f2": {
     "best_win": {
       "date": "2026-06-20",
-      "elo": 1439,
+      "elo": 1440,
       "opponent": "Melissa Mullins",
       "opponent_id": "bd532e9a2b93870c"
     },
@@ -21058,7 +21058,7 @@
     "dob": "1991-10-03",
     "elo": 1551,
     "elo_inactive": false,
-    "elo_peak": 1714,
+    "elo_peak": 1715,
     "elo_provisional": false,
     "height_in": 76.0,
     "id": "fc08099550072fe4",
