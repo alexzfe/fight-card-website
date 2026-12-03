@@ -346,7 +346,7 @@
     },
     {
       "division": "Bantamweight",
-      "elo": 1670,
+      "elo": 1669,
       "id": "9a97acbfd5a08bfa",
       "name": "David Martinez",
       "p4p_rank": null,
@@ -514,7 +514,7 @@
     },
     {
       "division": "Middleweight",
-      "elo": 1645,
+      "elo": 1644,
       "id": "35673bf5204524ee",
       "name": "Bo Nickal",
       "p4p_rank": null,
@@ -578,7 +578,7 @@
     },
     {
       "division": "Bantamweight",
-      "elo": 1640,
+      "elo": 1639,
       "id": "cc1a8b4b38b92c6d",
       "name": "Montel Jackson",
       "p4p_rank": null,
@@ -594,7 +594,7 @@
     },
     {
       "division": "Heavyweight",
-      "elo": 1638,
+      "elo": 1637,
       "id": "955da1675ad58a50",
       "name": "Josh Hokit",
       "p4p_rank": null,
@@ -834,7 +834,7 @@
     },
     {
       "division": "Lightweight",
-      "elo": 1612,
+      "elo": 1611,
       "id": "323d4ca260dfa0ba",
       "name": "Esteban Ribovics",
       "p4p_rank": null,
@@ -1834,7 +1834,7 @@
     },
     {
       "division": "Featherweight",
-      "elo": 1543,
+      "elo": 1542,
       "id": "93f9c19ae41d2a97",
       "name": "Pavel Andrusca",
       "p4p_rank": null,
@@ -3306,7 +3306,7 @@
     },
     {
       "division": "Bantamweight",
-      "elo": 1467,
+      "elo": 1468,
       "id": "84512339473dd300",
       "name": "Steven Koslow",
       "p4p_rank": null,
@@ -3378,7 +3378,7 @@
     },
     {
       "division": "Bantamweight",
-      "elo": 1462,
+      "elo": 1463,
       "id": "d8c7c61b176e3994",
       "name": "Cody Garbrandt",
       "p4p_rank": null,
@@ -4706,7 +4706,7 @@
     },
     {
       "division": "Women's Strawweight",
-      "elo": 1358,
+      "elo": 1359,
       "id": "9c442aaf149ea982",
       "name": "Shauna Bannon",
       "p4p_rank": null,
@@ -4858,7 +4858,7 @@
     },
     {
       "division": "Bantamweight",
-      "elo": 1346,
+      "elo": 1347,
       "id": "c7c39e2fb70248b3",
       "name": "Chad Anheliger",
       "p4p_rank": null,
@@ -5018,7 +5018,7 @@
     },
     {
       "division": "Women's Strawweight",
-      "elo": 1322,
+      "elo": 1323,
       "id": "2c483cf443f38ece",
       "name": "Vanessa Demopoulos",
       "p4p_rank": null,
@@ -5169,7 +5169,7 @@
       "provisional": false
     }
   ],
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-03",
   "p4p": {
     "men": [
       {

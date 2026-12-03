@@ -631,7 +631,7 @@
   "06734ca9d88dec3a": {
     "best_win": {
       "date": "2026-06-27",
-      "elo": 1503,
+      "elo": 1504,
       "opponent": "Michel Pereira",
       "opponent_id": "595db60957de51d3"
     },
@@ -1945,7 +1945,7 @@
       "opponent": "Mateusz Gamrot",
       "opponent_id": "72db2a14ffa73ece"
     },
-    "details_fetched_at": "2026-11-03T06:00:03Z",
+    "details_fetched_at": "2026-12-03T06:00:05Z",
     "dob": "1999-12-28",
     "elo": 1738,
     "elo_inactive": false,
@@ -2229,7 +2229,7 @@
     "dob": "1995-11-30",
     "elo": 1628,
     "elo_inactive": false,
-    "elo_peak": 1637,
+    "elo_peak": 1638,
     "elo_provisional": false,
     "height_in": 69.0,
     "id": "18d01f7f8338ae72",
@@ -3206,7 +3206,7 @@
   "25f9a5f3e8a52618": {
     "best_win": {
       "date": "2024-08-10",
-      "elo": 1628,
+      "elo": 1629,
       "opponent": "Karl Williams",
       "opponent_id": "d35f734c56a89103"
     },
@@ -3897,7 +3897,7 @@
     },
     "details_fetched_at": "2026-10-28T08:08:48Z",
     "dob": "1988-09-22",
-    "elo": 1322,
+    "elo": 1323,
     "elo_inactive": false,
     "elo_peak": 1474,
     "elo_provisional": false,
@@ -4427,9 +4427,9 @@
     },
     "details_fetched_at": "2026-10-28T08:08:48Z",
     "dob": "1996-04-27",
-    "elo": 1612,
+    "elo": 1611,
     "elo_inactive": false,
-    "elo_peak": 1614,
+    "elo_peak": 1615,
     "elo_provisional": false,
     "height_in": 70.0,
     "id": "323d4ca260dfa0ba",
@@ -4612,7 +4612,7 @@
     },
     "details_fetched_at": "2026-11-25T06:00:07Z",
     "dob": "1996-01-14",
-    "elo": 1645,
+    "elo": 1644,
     "elo_inactive": false,
     "elo_peak": 1655,
     "elo_provisional": false,
@@ -8676,7 +8676,7 @@
   "6ac9bc2953c47345": {
     "best_win": {
       "date": "2021-08-28",
-      "elo": 1593,
+      "elo": 1594,
       "opponent": "Makhmud Muradov",
       "opponent_id": "ea7e5bc78d9de658"
     },
@@ -9866,7 +9866,7 @@
   "7674b836ce0698a0": {
     "best_win": {
       "date": "2026-03-28",
-      "elo": 1612,
+      "elo": 1613,
       "opponent": "Mansur Abdul-Malik",
       "opponent_id": "841695e02c99a521"
     },
@@ -9926,7 +9926,7 @@
   "76e2870ffafbe38f": {
     "best_win": {
       "date": "2026-03-21",
-      "elo": 1699,
+      "elo": 1700,
       "opponent": "Lerone Murphy",
       "opponent_id": "396fe87b84ac2e1c"
     },
@@ -11047,7 +11047,7 @@
     },
     "details_fetched_at": "2026-10-28T08:08:48Z",
     "dob": "1997-01-22",
-    "elo": 1467,
+    "elo": 1468,
     "elo_inactive": false,
     "elo_peak": null,
     "elo_provisional": true,
@@ -11518,7 +11518,7 @@
     "dob": "1986-12-31",
     "elo": 1533,
     "elo_inactive": false,
-    "elo_peak": 1670,
+    "elo_peak": 1671,
     "elo_provisional": false,
     "height_in": 73.0,
     "id": "8a1f3b5c526cd6e6",
@@ -12396,7 +12396,7 @@
     },
     "details_fetched_at": "2026-11-10T06:00:05Z",
     "dob": "2002-05-08",
-    "elo": 1543,
+    "elo": 1542,
     "elo_inactive": false,
     "elo_peak": null,
     "elo_provisional": true,
@@ -12496,7 +12496,7 @@
     },
     "details_fetched_at": "2026-11-15T06:00:05Z",
     "dob": "1997-11-12",
-    "elo": 1638,
+    "elo": 1637,
     "elo_inactive": false,
     "elo_peak": 1639,
     "elo_provisional": false,
@@ -15668,7 +15668,7 @@
     "dob": null,
     "elo": 1576,
     "elo_inactive": false,
-    "elo_peak": 1577,
+    "elo_peak": 1578,
     "elo_provisional": false,
     "height_in": 66.0,
     "id": "bb2c3c3a466224af",
@@ -16309,7 +16309,7 @@
       "opponent": "Mauricio Ruffy",
       "opponent_id": "9c393e836a852f30"
     },
-    "details_fetched_at": "2026-11-03T06:00:03Z",
+    "details_fetched_at": "2026-12-03T06:00:05Z",
     "dob": "1995-12-18",
     "elo": 1617,
     "elo_inactive": false,
@@ -16671,7 +16671,7 @@
     },
     "details_fetched_at": "2026-10-28T08:08:48Z",
     "dob": "1986-12-01",
-    "elo": 1346,
+    "elo": 1347,
     "elo_inactive": false,
     "elo_peak": 1387,
     "elo_provisional": false,
@@ -17011,7 +17011,7 @@
     },
     "details_fetched_at": "2026-10-28T08:08:48Z",
     "dob": "1992-04-24",
-    "elo": 1640,
+    "elo": 1639,
     "elo_inactive": false,
     "elo_peak": 1671,
     "elo_provisional": false,
@@ -17630,7 +17630,7 @@
   "d4270315cbcf2569": {
     "best_win": {
       "date": "2026-01-31",
-      "elo": 1560,
+      "elo": 1561,
       "opponent": "Torrez Finney",
       "opponent_id": "fbb60f24af5d5a02"
     },
@@ -17926,7 +17926,7 @@
     },
     "details_fetched_at": "2026-11-20T06:00:05Z",
     "dob": "1985-10-15",
-    "elo": 1398,
+    "elo": 1399,
     "elo_inactive": true,
     "elo_peak": 1546,
     "elo_provisional": false,
@@ -18624,7 +18624,7 @@
       "opponent": "Yoel Romero",
       "opponent_id": "f77c68bb4be8516d"
     },
-    "details_fetched_at": "2026-11-03T06:00:03Z",
+    "details_fetched_at": "2026-12-03T06:00:05Z",
     "dob": "1990-12-20",
     "elo": 1627,
     "elo_inactive": false,
@@ -19810,7 +19810,7 @@
   "eae48ff31db420c2": {
     "best_win": {
       "date": "2024-04-13",
-      "elo": 1697,
+      "elo": 1698,
       "opponent": "Charles Oliveira",
       "opponent_id": "07225ba28ae309b6"
     },
@@ -19818,7 +19818,7 @@
     "dob": "1996-10-11",
     "elo": 1706,
     "elo_inactive": false,
-    "elo_peak": 1711,
+    "elo_peak": 1712,
     "elo_provisional": false,
     "height_in": 67.0,
     "id": "eae48ff31db420c2",
@@ -20154,7 +20154,7 @@
       "opponent": "Nikita Krylov",
       "opponent_id": "1091d4d957141094"
     },
-    "details_fetched_at": "2026-11-03T06:00:03Z",
+    "details_fetched_at": "2026-12-03T06:00:05Z",
     "dob": "1992-09-12",
     "elo": 1547,
     "elo_inactive": false,
@@ -20448,7 +20448,7 @@
     "dob": null,
     "elo": 1602,
     "elo_inactive": false,
-    "elo_peak": 1606,
+    "elo_peak": 1607,
     "elo_provisional": false,
     "height_in": 67.0,
     "id": "f1ab6f37492c630a",
@@ -21350,7 +21350,7 @@
   "feedf3053472fe56": {
     "best_win": {
       "date": "2024-02-03",
-      "elo": 1463,
+      "elo": 1464,
       "opponent": "Gilbert Urbina",
       "opponent_id": "b12fb759e02378de"
     },
