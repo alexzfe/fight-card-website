@@ -2,9 +2,9 @@
   "date": "2026-12-05",
   "fights": [
     {
-      "blue": "06734ca9d88dec3a",
+      "blue": "9d83f6da776ff7d6",
       "elo": null,
-      "finish_tier": "medium",
+      "finish_tier": "high",
       "form": null,
       "id": "a1bf037613180253-1",
       "red": "1338e2c7480bdf9e",
@@ -186,7 +186,7 @@
   ],
   "id": "a1bf037613180253",
   "location": "Riyadh, Riyadh, Saudi Arabia",
-  "name": "UFC Fight Night: Adesanya vs. Magomedov",
-  "slug": "ufc-fight-night-adesanya-vs-magomedov",
+  "name": "UFC Fight Night: Adesanya vs. Kopylov",
+  "slug": "ufc-fight-night-adesanya-vs-kopylov",
   "status": "upcoming"
 }

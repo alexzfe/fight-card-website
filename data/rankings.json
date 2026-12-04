@@ -98,7 +98,7 @@
     },
     {
       "division": "Middleweight",
-      "elo": 1717,
+      "elo": 1716,
       "id": "767755fd74662dbf",
       "name": "Khamzat Chimaev",
       "p4p_rank": 12,
@@ -122,7 +122,7 @@
     },
     {
       "division": "Middleweight",
-      "elo": 1710,
+      "elo": 1709,
       "id": "a67d071163962af8",
       "name": "Michael Page",
       "p4p_rank": 15,
@@ -218,7 +218,7 @@
     },
     {
       "division": "Lightweight",
-      "elo": 1688,
+      "elo": 1687,
       "id": "6c3b2525436cf5d4",
       "name": "Tom Nolan",
       "p4p_rank": null,
@@ -330,7 +330,7 @@
     },
     {
       "division": "Middleweight",
-      "elo": 1672,
+      "elo": 1671,
       "id": "c1085e1701b13eca",
       "name": "Joe Pyfer",
       "p4p_rank": null,
@@ -426,7 +426,7 @@
     },
     {
       "division": "Bantamweight",
-      "elo": 1654,
+      "elo": 1653,
       "id": "6e743a33d56bdaa4",
       "name": "Payton Talbott",
       "p4p_rank": null,
@@ -434,7 +434,7 @@
     },
     {
       "division": "Featherweight",
-      "elo": 1654,
+      "elo": 1653,
       "id": "396fe87b84ac2e1c",
       "name": "Lerone Murphy",
       "p4p_rank": null,
@@ -474,7 +474,7 @@
     },
     {
       "division": "Flyweight",
-      "elo": 1649,
+      "elo": 1648,
       "id": "4461d7e47375a895",
       "name": "Tatsuro Taira",
       "p4p_rank": null,
@@ -690,7 +690,7 @@
     },
     {
       "division": "Lightweight",
-      "elo": 1624,
+      "elo": 1623,
       "id": "de83f920fd302871",
       "name": "Tommy Gantt",
       "p4p_rank": null,
@@ -4242,7 +4242,7 @@
     },
     {
       "division": "Lightweight",
-      "elo": 1394,
+      "elo": 1395,
       "id": "18968f97ad34f15c",
       "name": "Jeremy Stephens",
       "p4p_rank": null,
@@ -4722,7 +4722,7 @@
     },
     {
       "division": "Light Heavyweight",
-      "elo": 1356,
+      "elo": 1357,
       "id": "6ac9bc2953c47345",
       "name": "Gerald Meerschaert",
       "p4p_rank": null,
@@ -4866,7 +4866,7 @@
     },
     {
       "division": "Lightweight",
-      "elo": 1345,
+      "elo": 1346,
       "id": "f9b200db02b488d9",
       "name": "Lando Vannata",
       "p4p_rank": null,
@@ -5010,7 +5010,7 @@
     },
     {
       "division": "Welterweight",
-      "elo": 1323,
+      "elo": 1324,
       "id": "e0664abaa023fd6f",
       "name": "Ding Meng",
       "p4p_rank": null,
@@ -5058,7 +5058,7 @@
     },
     {
       "division": "Women's Strawweight",
-      "elo": 1316,
+      "elo": 1317,
       "id": "2cdb479a0ef0ee1d",
       "name": "Xiong Jingnan",
       "p4p_rank": null,
@@ -5106,7 +5106,7 @@
     },
     {
       "division": "Featherweight",
-      "elo": 1301,
+      "elo": 1302,
       "id": "cd3d7e37ff2d679c",
       "name": "Ricky Turcios",
       "p4p_rank": null,
@@ -5169,7 +5169,7 @@
       "provisional": false
     }
   ],
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "p4p": {
     "men": [
       {
@@ -5262,7 +5262,7 @@
       },
       {
         "division": "Middleweight",
-        "elo": 1717,
+        "elo": 1716,
         "id": "767755fd74662dbf",
         "image": "images/767755fd74662dbf.webp",
         "name": "Khamzat Chimaev",
@@ -5286,7 +5286,7 @@
       },
       {
         "division": "Middleweight",
-        "elo": 1710,
+        "elo": 1709,
         "id": "a67d071163962af8",
         "image": "images/a67d071163962af8.webp",
         "name": "Michael Page",
