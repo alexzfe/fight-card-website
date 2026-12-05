@@ -48,7 +48,7 @@
       "id": "fa2fca260beeb9c0-4",
       "red": "fdd22e895a70e4a8",
       "result": null,
-      "segment": null,
+      "segment": "main",
       "tier_frozen_at": null,
       "title_fight": false,
       "weight_class": "Middleweight"
@@ -100,7 +100,7 @@
       "id": "fa2fca260beeb9c0-8",
       "red": "15b1f83a90302adf",
       "result": null,
-      "segment": "prelims",
+      "segment": "early_prelims",
       "tier_frozen_at": null,
       "title_fight": false,
       "weight_class": "Light Heavyweight"
