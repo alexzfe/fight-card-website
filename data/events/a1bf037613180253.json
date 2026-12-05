@@ -10,7 +10,7 @@
       "red": "1338e2c7480bdf9e",
       "result": null,
       "segment": "main",
-      "tier_frozen_at": null,
+      "tier_frozen_at": "2026-12-05T00:17:47Z",
       "title_fight": false,
       "weight_class": "Middleweight"
     },
@@ -23,7 +23,7 @@
       "red": "442c9011034ae1fd",
       "result": null,
       "segment": "main",
-      "tier_frozen_at": null,
+      "tier_frozen_at": "2026-12-05T00:17:47Z",
       "title_fight": false,
       "weight_class": "Welterweight"
     },
@@ -36,7 +36,7 @@
       "red": "b1de86d835638319",
       "result": null,
       "segment": "main",
-      "tier_frozen_at": null,
+      "tier_frozen_at": "2026-12-05T00:17:47Z",
       "title_fight": false,
       "weight_class": "Featherweight"
     },
@@ -49,7 +49,7 @@
       "red": "a69a7120cf26669d",
       "result": null,
       "segment": "main",
-      "tier_frozen_at": null,
+      "tier_frozen_at": "2026-12-05T00:17:47Z",
       "title_fight": false,
       "weight_class": "Welterweight"
     },
@@ -62,7 +62,7 @@
       "red": "480779d7f9a424d3",
       "result": null,
       "segment": "main",
-      "tier_frozen_at": null,
+      "tier_frozen_at": "2026-12-05T00:17:47Z",
       "title_fight": false,
       "weight_class": "Lightweight"
     },
@@ -75,7 +75,7 @@
       "red": "bc5a51159ec2fdf2",
       "result": null,
       "segment": "main",
-      "tier_frozen_at": null,
+      "tier_frozen_at": "2026-12-05T00:17:47Z",
       "title_fight": false,
       "weight_class": "Light Heavyweight"
     },
@@ -88,7 +88,7 @@
       "red": "02f484417a6fa69d",
       "result": null,
       "segment": "prelims",
-      "tier_frozen_at": null,
+      "tier_frozen_at": "2026-12-05T00:17:47Z",
       "title_fight": false,
       "weight_class": "Light Heavyweight"
     },
@@ -101,7 +101,7 @@
       "red": "0e6bc8d1d6c0ad90",
       "result": null,
       "segment": "prelims",
-      "tier_frozen_at": null,
+      "tier_frozen_at": "2026-12-05T00:17:47Z",
       "title_fight": false,
       "weight_class": "Bantamweight"
     },
@@ -114,7 +114,7 @@
       "red": "849c5d9979df5357",
       "result": null,
       "segment": "prelims",
-      "tier_frozen_at": null,
+      "tier_frozen_at": "2026-12-05T00:17:47Z",
       "title_fight": false,
       "weight_class": "Lightweight"
     },
@@ -127,7 +127,7 @@
       "red": "48e43b65f7838878",
       "result": null,
       "segment": "prelims",
-      "tier_frozen_at": null,
+      "tier_frozen_at": "2026-12-05T00:17:47Z",
       "title_fight": false,
       "weight_class": "Middleweight"
     },
@@ -140,7 +140,7 @@
       "red": "294aa73dbf37d281",
       "result": null,
       "segment": "prelims",
-      "tier_frozen_at": null,
+      "tier_frozen_at": "2026-12-05T00:17:47Z",
       "title_fight": false,
       "weight_class": "Flyweight"
     },
@@ -153,7 +153,7 @@
       "red": "93f9c19ae41d2a97",
       "result": null,
       "segment": null,
-      "tier_frozen_at": null,
+      "tier_frozen_at": "2026-12-05T00:17:47Z",
       "title_fight": false,
       "weight_class": "Bantamweight"
     },
@@ -166,7 +166,7 @@
       "red": "9384e71bca6c409d",
       "result": null,
       "segment": "prelims",
-      "tier_frozen_at": null,
+      "tier_frozen_at": "2026-12-05T00:17:47Z",
       "title_fight": false,
       "weight_class": "Middleweight"
     },
@@ -179,7 +179,7 @@
       "red": "859e0dafd04fe1ca",
       "result": null,
       "segment": "prelims",
-      "tier_frozen_at": null,
+      "tier_frozen_at": "2026-12-05T00:17:47Z",
       "title_fight": false,
       "weight_class": "Middleweight"
     }

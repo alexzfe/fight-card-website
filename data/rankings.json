@@ -170,7 +170,7 @@
     },
     {
       "division": "Featherweight",
-      "elo": 1696,
+      "elo": 1695,
       "id": "52ef95b5860fb28c",
       "name": "Jean Silva",
       "p4p_rank": null,
@@ -178,7 +178,7 @@
     },
     {
       "division": "Middleweight",
-      "elo": 1695,
+      "elo": 1694,
       "id": "b07aed698fba8624",
       "name": "Ikram Aliskerov",
       "p4p_rank": null,
@@ -506,7 +506,7 @@
     },
     {
       "division": "Middleweight",
-      "elo": 1645,
+      "elo": 1644,
       "id": "36b8f265bcd1b7a4",
       "name": "Abus Magomedov",
       "p4p_rank": null,
@@ -738,7 +738,7 @@
     },
     {
       "division": "Middleweight",
-      "elo": 1618,
+      "elo": 1617,
       "id": "f1b2aa7853d1ed6e",
       "name": "Kamaru Usman",
       "p4p_rank": null,
@@ -882,7 +882,7 @@
     },
     {
       "division": "Women's Flyweight",
-      "elo": 1610,
+      "elo": 1609,
       "id": "2997e7fe3c9d3d4a",
       "name": "Wang Cong",
       "p4p_rank": null,
@@ -1338,7 +1338,7 @@
     },
     {
       "division": "Lightweight",
-      "elo": 1575,
+      "elo": 1574,
       "id": "1d2d98ddd05b38fb",
       "name": "Axel Sola",
       "p4p_rank": null,
@@ -1386,7 +1386,7 @@
     },
     {
       "division": "Flyweight",
-      "elo": 1571,
+      "elo": 1570,
       "id": "b1f21ce050035d58",
       "name": "Andre Lima",
       "p4p_rank": null,
@@ -1570,7 +1570,7 @@
     },
     {
       "division": "Lightweight",
-      "elo": 1557,
+      "elo": 1556,
       "id": "04ff3a711504d6b3",
       "name": "Magomed Zaynukov",
       "p4p_rank": null,
@@ -4002,7 +4002,7 @@
     },
     {
       "division": "Flyweight",
-      "elo": 1413,
+      "elo": 1414,
       "id": "53c10176e3bc7416",
       "name": "Felipe Bunes",
       "p4p_rank": null,
@@ -4218,7 +4218,7 @@
     },
     {
       "division": "Heavyweight",
-      "elo": 1396,
+      "elo": 1397,
       "id": "140567899d98978a",
       "name": "Robelis Despaigne",
       "p4p_rank": null,
@@ -4266,7 +4266,7 @@
     },
     {
       "division": "Heavyweight",
-      "elo": 1393,
+      "elo": 1394,
       "id": "20e04625a5395a06",
       "name": "Lucas Armand",
       "p4p_rank": null,
@@ -4434,7 +4434,7 @@
     },
     {
       "division": "Middleweight",
-      "elo": 1379,
+      "elo": 1380,
       "id": "6967153c7edb4d87",
       "name": "Ozzy Diaz",
       "p4p_rank": null,
@@ -4482,7 +4482,7 @@
     },
     {
       "division": "Flyweight",
-      "elo": 1375,
+      "elo": 1376,
       "id": "67c1d46f4ed16f9e",
       "name": "Matt Schnell",
       "p4p_rank": null,
@@ -4498,7 +4498,7 @@
     },
     {
       "division": "Light Heavyweight",
-      "elo": 1374,
+      "elo": 1375,
       "id": "c15fa95b9a12fde4",
       "name": "Junior Tafa",
       "p4p_rank": null,
@@ -4562,7 +4562,7 @@
     },
     {
       "division": "Lightweight",
-      "elo": 1370,
+      "elo": 1371,
       "id": "dfcadfcbd3a3f097",
       "name": "Milos Janicic",
       "p4p_rank": null,
@@ -4738,7 +4738,7 @@
     },
     {
       "division": "Light Heavyweight",
-      "elo": 1355,
+      "elo": 1356,
       "id": "e564146b9cf6dbef",
       "name": "Felipe Franco",
       "p4p_rank": null,
@@ -4986,7 +4986,7 @@
     },
     {
       "division": "Featherweight",
-      "elo": 1328,
+      "elo": 1329,
       "id": "7d4d7583df7eebf9",
       "name": "Carlos Calderon",
       "p4p_rank": null,
@@ -5138,7 +5138,7 @@
     },
     {
       "division": "Lightweight",
-      "elo": 1283,
+      "elo": 1284,
       "id": "873626e5547b5235",
       "name": "Kyle Prepolec",
       "p4p_rank": null,
@@ -5169,7 +5169,7 @@
       "provisional": false
     }
   ],
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-05",
   "p4p": {
     "men": [
       {
