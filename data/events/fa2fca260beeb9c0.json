@@ -51,7 +51,7 @@
       "segment": "main",
       "tier_frozen_at": null,
       "title_fight": false,
-      "weight_class": "Middleweight"
+      "weight_class": "Light Heavyweight"
     },
     {
       "blue": "d776b5814f2400b4",
@@ -61,7 +61,7 @@
       "id": "fa2fca260beeb9c0-5",
       "red": "60425d07ef4b91a7",
       "result": null,
-      "segment": "main",
+      "segment": "prelims",
       "tier_frozen_at": null,
       "title_fight": false,
       "weight_class": "Bantamweight"
@@ -100,7 +100,7 @@
       "id": "fa2fca260beeb9c0-8",
       "red": "15b1f83a90302adf",
       "result": null,
-      "segment": "early_prelims",
+      "segment": "prelims",
       "tier_frozen_at": null,
       "title_fight": false,
       "weight_class": "Light Heavyweight"
