@@ -119,11 +119,24 @@
       "weight_class": "Women's Bantamweight"
     },
     {
+      "blue": "450bcab0968562c4",
+      "elo": null,
+      "finish_tier": "high",
+      "form": null,
+      "id": "fa2fca260beeb9c0-10",
+      "red": "2e45d08b3f2f02c8",
+      "result": null,
+      "segment": null,
+      "tier_frozen_at": null,
+      "title_fight": false,
+      "weight_class": "Featherweight"
+    },
+    {
       "blue": "bf60dd3256801649",
       "elo": null,
       "finish_tier": null,
       "form": null,
-      "id": "fa2fca260beeb9c0-10",
+      "id": "fa2fca260beeb9c0-11",
       "red": "b4ebc1539a08054b",
       "result": null,
       "segment": "early_prelims",

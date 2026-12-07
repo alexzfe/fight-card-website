@@ -170,7 +170,7 @@
     },
     {
       "division": "Welterweight",
-      "elo": 1696,
+      "elo": 1695,
       "id": "dd6103dd7127db1d",
       "name": "Mike Malott",
       "p4p_rank": null,
@@ -370,7 +370,7 @@
     },
     {
       "division": "Heavyweight",
-      "elo": 1665,
+      "elo": 1664,
       "id": "e5549c82bfb5582d",
       "name": "Alex Pereira",
       "p4p_rank": null,
@@ -490,7 +490,7 @@
     },
     {
       "division": "Women's Strawweight",
-      "elo": 1647,
+      "elo": 1646,
       "id": "cffb87059e645bd1",
       "name": "Denise Gomes",
       "p4p_rank": 6,
@@ -730,7 +730,7 @@
     },
     {
       "division": "Lightweight",
-      "elo": 1622,
+      "elo": 1621,
       "id": "a13d755965a4ec9f",
       "name": "Rongzhu",
       "p4p_rank": null,
@@ -874,7 +874,7 @@
     },
     {
       "division": "Featherweight",
-      "elo": 1611,
+      "elo": 1610,
       "id": "040a74bb0a465c54",
       "name": "Arnold Allen",
       "p4p_rank": null,
@@ -1322,7 +1322,7 @@
     },
     {
       "division": "Welterweight",
-      "elo": 1575,
+      "elo": 1574,
       "id": "4a07b1988477502c",
       "name": "Seokhyeon Ko",
       "p4p_rank": null,
@@ -1874,7 +1874,7 @@
     },
     {
       "division": "Featherweight",
-      "elo": 1541,
+      "elo": 1540,
       "id": "7d6ceff6747f2de2",
       "name": "Jose Delgado",
       "p4p_rank": null,
@@ -2647,14 +2647,6 @@
       "name": "Sebastian Szalay",
       "p4p_rank": null,
       "provisional": true
-    },
-    {
-      "division": "Bantamweight",
-      "elo": 1502,
-      "id": "056c493bbd76a918",
-      "name": "Henry Cejudo",
-      "p4p_rank": null,
-      "provisional": false
     },
     {
       "division": "Middleweight",
@@ -3594,7 +3586,7 @@
     },
     {
       "division": "Lightweight",
-      "elo": 1450,
+      "elo": 1451,
       "id": "7026eca45f65377b",
       "name": "Jared Gordon",
       "p4p_rank": null,
@@ -3874,7 +3866,7 @@
     },
     {
       "division": "Middleweight",
-      "elo": 1430,
+      "elo": 1431,
       "id": "d6c0cdd7e467c440",
       "name": "Kyle Daukaus",
       "p4p_rank": null,
@@ -4114,7 +4106,7 @@
     },
     {
       "division": "Welterweight",
-      "elo": 1410,
+      "elo": 1411,
       "id": "64b12fe31be7560c",
       "name": "Eric Nolan",
       "p4p_rank": null,
@@ -4465,14 +4457,6 @@
       "provisional": false
     },
     {
-      "division": "Light Heavyweight",
-      "elo": 1382,
-      "id": "6e8f1bcdda94ff45",
-      "name": "Ibo Aslan",
-      "p4p_rank": null,
-      "provisional": false
-    },
-    {
       "division": "Lightweight",
       "elo": 1382,
       "id": "33a8708747b7f943",
@@ -4530,7 +4514,7 @@
     },
     {
       "division": "Lightweight",
-      "elo": 1376,
+      "elo": 1377,
       "id": "b2a78df161bd67f9",
       "name": "Gauge Young",
       "p4p_rank": null,
@@ -4818,7 +4802,7 @@
     },
     {
       "division": "Women's Flyweight",
-      "elo": 1353,
+      "elo": 1354,
       "id": "2c5f5749569eef66",
       "name": "Tainara Lisboa",
       "p4p_rank": null,
@@ -4930,7 +4914,7 @@
     },
     {
       "division": "Bantamweight",
-      "elo": 1344,
+      "elo": 1345,
       "id": "0e6b611451a9a7d8",
       "name": "Mark Vologdin",
       "p4p_rank": null,
@@ -5074,7 +5058,7 @@
     },
     {
       "division": "Women's Strawweight",
-      "elo": 1322,
+      "elo": 1323,
       "id": "2c483cf443f38ece",
       "name": "Vanessa Demopoulos",
       "p4p_rank": null,
@@ -5106,7 +5090,7 @@
     },
     {
       "division": "Middleweight",
-      "elo": 1319,
+      "elo": 1320,
       "id": "cd0dfd9846bd03b9",
       "name": "Julien Leblanc",
       "p4p_rank": null,
@@ -5233,7 +5217,7 @@
       "provisional": false
     }
   ],
-  "as_of": "2026-12-06",
+  "as_of": "2026-12-07",
   "p4p": {
     "men": [
       {
@@ -5400,7 +5384,7 @@
       },
       {
         "division": "Women's Strawweight",
-        "elo": 1647,
+        "elo": 1646,
         "id": "cffb87059e645bd1",
         "image": "images/cffb87059e645bd1.webp",
         "name": "Denise Gomes",
