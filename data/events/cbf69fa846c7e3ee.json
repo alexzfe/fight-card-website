@@ -191,7 +191,7 @@
         "blue_pre": 1493,
         "red_delta": 39,
         "red_p4p_rank": null,
-        "red_pre": 1460
+        "red_pre": 1461
       },
       "finish_tier": null,
       "form": {
@@ -461,7 +461,7 @@
       "elo": {
         "blue_delta": -26,
         "blue_p4p_rank": null,
-        "blue_pre": 1555,
+        "blue_pre": 1556,
         "red_delta": 25,
         "red_p4p_rank": null,
         "red_pre": 1481
@@ -633,7 +633,7 @@
       "elo": {
         "blue_delta": -56,
         "blue_p4p_rank": null,
-        "blue_pre": 1536,
+        "blue_pre": 1537,
         "red_delta": 59,
         "red_p4p_rank": null,
         "red_pre": 1478
