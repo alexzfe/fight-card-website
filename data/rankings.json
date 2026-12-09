@@ -42,7 +42,7 @@
     },
     {
       "division": "Light Heavyweight",
-      "elo": 1742,
+      "elo": 1741,
       "id": "b4b496ec2197ee3e",
       "name": "Navajo Stirling",
       "p4p_rank": 5,
@@ -114,7 +114,7 @@
     },
     {
       "division": "Middleweight",
-      "elo": 1713,
+      "elo": 1712,
       "id": "4126a78111c0855a",
       "name": "Caio Borralho",
       "p4p_rank": 14,
@@ -370,7 +370,7 @@
     },
     {
       "division": "Heavyweight",
-      "elo": 1665,
+      "elo": 1664,
       "id": "e5549c82bfb5582d",
       "name": "Alex Pereira",
       "p4p_rank": null,
@@ -490,7 +490,7 @@
     },
     {
       "division": "Women's Strawweight",
-      "elo": 1647,
+      "elo": 1646,
       "id": "cffb87059e645bd1",
       "name": "Denise Gomes",
       "p4p_rank": 6,
@@ -874,7 +874,7 @@
     },
     {
       "division": "Featherweight",
-      "elo": 1611,
+      "elo": 1610,
       "id": "040a74bb0a465c54",
       "name": "Arnold Allen",
       "p4p_rank": null,
@@ -4762,7 +4762,7 @@
     },
     {
       "division": "Light Heavyweight",
-      "elo": 1356,
+      "elo": 1357,
       "id": "6ac9bc2953c47345",
       "name": "Gerald Meerschaert",
       "p4p_rank": null,
@@ -5026,7 +5026,7 @@
     },
     {
       "division": "Featherweight",
-      "elo": 1328,
+      "elo": 1329,
       "id": "7d4d7583df7eebf9",
       "name": "Carlos Calderon",
       "p4p_rank": null,
@@ -5217,7 +5217,7 @@
       "provisional": false
     }
   ],
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "p4p": {
     "men": [
       {
@@ -5254,7 +5254,7 @@
       },
       {
         "division": "Light Heavyweight",
-        "elo": 1742,
+        "elo": 1741,
         "id": "b4b496ec2197ee3e",
         "image": "images/b4b496ec2197ee3e.webp",
         "name": "Navajo Stirling",
@@ -5326,7 +5326,7 @@
       },
       {
         "division": "Middleweight",
-        "elo": 1713,
+        "elo": 1712,
         "id": "4126a78111c0855a",
         "image": "images/4126a78111c0855a.webp",
         "name": "Caio Borralho",
@@ -5384,7 +5384,7 @@
       },
       {
         "division": "Women's Strawweight",
-        "elo": 1647,
+        "elo": 1646,
         "id": "cffb87059e645bd1",
         "image": "images/cffb87059e645bd1.webp",
         "name": "Denise Gomes",
