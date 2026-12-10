@@ -18,7 +18,7 @@
     },
     {
       "division": "Bantamweight",
-      "elo": 1760,
+      "elo": 1759,
       "id": "d661ce4da776fc20",
       "name": "Petr Yan",
       "p4p_rank": 3,
@@ -34,7 +34,7 @@
     },
     {
       "division": "Light Heavyweight",
-      "elo": 1748,
+      "elo": 1747,
       "id": "9014c02eff8b3d62",
       "name": "Carlos Ulberg",
       "p4p_rank": 4,
@@ -58,7 +58,7 @@
     },
     {
       "division": "Heavyweight",
-      "elo": 1726,
+      "elo": 1725,
       "id": "787bb1f087ccff8a",
       "name": "Ciryl Gane",
       "p4p_rank": 7,
@@ -218,7 +218,7 @@
     },
     {
       "division": "Featherweight",
-      "elo": 1688,
+      "elo": 1687,
       "id": "239d8e5359022f3b",
       "name": "Kevin Vallejos",
       "p4p_rank": null,
@@ -1018,7 +1018,7 @@
     },
     {
       "division": "Bantamweight",
-      "elo": 1596,
+      "elo": 1595,
       "id": "ffd3224638c01b57",
       "name": "Jean Matsumoto",
       "p4p_rank": null,
@@ -1322,7 +1322,7 @@
     },
     {
       "division": "Welterweight",
-      "elo": 1575,
+      "elo": 1574,
       "id": "4a07b1988477502c",
       "name": "Seokhyeon Ko",
       "p4p_rank": null,
@@ -1626,7 +1626,7 @@
     },
     {
       "division": "Middleweight",
-      "elo": 1553,
+      "elo": 1552,
       "id": "ec322adbabbfa6e7",
       "name": "Matthieu Letho-Duclos",
       "p4p_rank": null,
@@ -3130,7 +3130,7 @@
     },
     {
       "division": "Flyweight",
-      "elo": 1480,
+      "elo": 1481,
       "id": "3fa97913cfd205d3",
       "name": "Alessandro Costa",
       "p4p_rank": null,
@@ -3402,7 +3402,7 @@
     },
     {
       "division": "Middleweight",
-      "elo": 1462,
+      "elo": 1463,
       "id": "71505842fb6455c3",
       "name": "Dustin Stoltzfus",
       "p4p_rank": null,
@@ -3650,7 +3650,7 @@
     },
     {
       "division": "Lightweight",
-      "elo": 1446,
+      "elo": 1447,
       "id": "def8166ff24bd237",
       "name": "Brian Ortega",
       "p4p_rank": null,
@@ -3738,7 +3738,7 @@
     },
     {
       "division": "Lightweight",
-      "elo": 1438,
+      "elo": 1439,
       "id": "31f8081c7600da93",
       "name": "Kyle Nelson",
       "p4p_rank": null,
@@ -3930,7 +3930,7 @@
     },
     {
       "division": "Flyweight",
-      "elo": 1425,
+      "elo": 1426,
       "id": "62f3039da2f92a8c",
       "name": "Eduardo Chapolin",
       "p4p_rank": null,
@@ -4290,7 +4290,7 @@
     },
     {
       "division": "Lightweight",
-      "elo": 1394,
+      "elo": 1395,
       "id": "18968f97ad34f15c",
       "name": "Jeremy Stephens",
       "p4p_rank": null,
@@ -4618,7 +4618,7 @@
     },
     {
       "division": "Lightweight",
-      "elo": 1370,
+      "elo": 1371,
       "id": "dfcadfcbd3a3f097",
       "name": "Milos Janicic",
       "p4p_rank": null,
@@ -4778,7 +4778,7 @@
     },
     {
       "division": "Light Heavyweight",
-      "elo": 1355,
+      "elo": 1356,
       "id": "e564146b9cf6dbef",
       "name": "Felipe Franco",
       "p4p_rank": null,
@@ -4794,7 +4794,7 @@
     },
     {
       "division": "Featherweight",
-      "elo": 1354,
+      "elo": 1355,
       "id": "92aed9d16794f42b",
       "name": "Robert Ruchala",
       "p4p_rank": null,
@@ -4986,7 +4986,7 @@
     },
     {
       "division": "Lightweight",
-      "elo": 1336,
+      "elo": 1337,
       "id": "eb393afdbe3293d5",
       "name": "Ismael Bonfim",
       "p4p_rank": null,
@@ -5138,7 +5138,7 @@
     },
     {
       "division": "Middleweight",
-      "elo": 1304,
+      "elo": 1305,
       "id": "6d48a2df51749d91",
       "name": "Antonio Trocoli",
       "p4p_rank": null,
@@ -5217,7 +5217,7 @@
       "provisional": false
     }
   ],
-  "as_of": "2026-12-09",
+  "as_of": "2026-12-10",
   "p4p": {
     "men": [
       {
@@ -5238,7 +5238,7 @@
       },
       {
         "division": "Bantamweight",
-        "elo": 1760,
+        "elo": 1759,
         "id": "d661ce4da776fc20",
         "image": "images/d661ce4da776fc20.webp",
         "name": "Petr Yan",
@@ -5246,7 +5246,7 @@
       },
       {
         "division": "Light Heavyweight",
-        "elo": 1748,
+        "elo": 1747,
         "id": "9014c02eff8b3d62",
         "image": "images/9014c02eff8b3d62.webp",
         "name": "Carlos Ulberg",
@@ -5270,7 +5270,7 @@
       },
       {
         "division": "Heavyweight",
-        "elo": 1726,
+        "elo": 1725,
         "id": "787bb1f087ccff8a",
         "image": "images/787bb1f087ccff8a.webp",
         "name": "Ciryl Gane",

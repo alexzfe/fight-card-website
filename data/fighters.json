@@ -772,7 +772,7 @@
   "07047eb7d17fb0a2": {
     "best_win": {
       "date": "2025-06-21",
-      "elo": 1509,
+      "elo": 1510,
       "opponent": "Melissa Mullins",
       "opponent_id": "bd532e9a2b93870c"
     },
@@ -2988,7 +2988,7 @@
     },
     "details_fetched_at": "2026-11-21T21:17:04Z",
     "dob": "2001-12-08",
-    "elo": 1688,
+    "elo": 1687,
     "elo_inactive": false,
     "elo_peak": 1689,
     "elo_provisional": false,
@@ -3495,7 +3495,7 @@
     "dob": null,
     "elo": 1717,
     "elo_inactive": false,
-    "elo_peak": 1720,
+    "elo_peak": 1721,
     "elo_provisional": false,
     "height_in": 79.0,
     "id": "279566840aa55bf2",
@@ -4418,7 +4418,7 @@
     },
     "details_fetched_at": "2026-10-28T08:08:48Z",
     "dob": "1991-04-20",
-    "elo": 1438,
+    "elo": 1439,
     "elo_inactive": false,
     "elo_peak": 1557,
     "elo_provisional": false,
@@ -5313,7 +5313,7 @@
     },
     "details_fetched_at": "2026-11-21T17:17:04Z",
     "dob": "1996-01-28",
-    "elo": 1480,
+    "elo": 1481,
     "elo_inactive": false,
     "elo_peak": 1540,
     "elo_provisional": false,
@@ -6107,7 +6107,7 @@
   "48e43b65f7838878": {
     "best_win": {
       "date": "2026-09-01",
-      "elo": 1365,
+      "elo": 1366,
       "opponent": "Brandon Holmes",
       "opponent_id": "f295d50c56339ab6"
     },
@@ -6223,7 +6223,7 @@
     },
     "details_fetched_at": "2026-11-08T20:17:04Z",
     "dob": "1993-09-24",
-    "elo": 1575,
+    "elo": 1574,
     "elo_inactive": false,
     "elo_peak": null,
     "elo_provisional": false,
@@ -8532,7 +8532,7 @@
   "6967153c7edb4d87": {
     "best_win": {
       "date": "2025-03-08",
-      "elo": 1508,
+      "elo": 1509,
       "opponent": "Djorden Santos",
       "opponent_id": "312f7d7b2b2f7de4"
     },
@@ -10148,7 +10148,7 @@
     },
     "details_fetched_at": "2026-11-15T06:00:05Z",
     "dob": "1990-04-12",
-    "elo": 1726,
+    "elo": 1725,
     "elo_inactive": false,
     "elo_peak": 1784,
     "elo_provisional": false,
@@ -10727,7 +10727,7 @@
   "7ee0fd831c0fe7c3": {
     "best_win": {
       "date": "2026-05-02",
-      "elo": 1664,
+      "elo": 1665,
       "opponent": "Jack Della Maddalena",
       "opponent_id": "6b453bc35a823c3f"
     },
@@ -12152,7 +12152,7 @@
   "8ebc3a8da015d70c": {
     "best_win": {
       "date": "2025-09-27",
-      "elo": 1531,
+      "elo": 1532,
       "opponent": "Andre Petroski",
       "opponent_id": "5f61780fe5e9b6d0"
     },
@@ -13890,7 +13890,7 @@
     "dob": "1987-10-18",
     "elo": 1567,
     "elo_inactive": false,
-    "elo_peak": 1629,
+    "elo_peak": 1630,
     "elo_provisional": false,
     "height_in": 72.0,
     "id": "a495f599e787614f",
@@ -18018,7 +18018,7 @@
     },
     "details_fetched_at": "2026-10-25T18:18:58Z",
     "dob": null,
-    "elo": 1760,
+    "elo": 1759,
     "elo_inactive": false,
     "elo_peak": 1764,
     "elo_provisional": false,
@@ -18542,7 +18542,7 @@
   "dd6103dd7127db1d": {
     "best_win": {
       "date": "2026-10-17",
-      "elo": 1581,
+      "elo": 1582,
       "opponent": "Joaquin Buckley",
       "opponent_id": "b9437600497350f3"
     },
@@ -18668,7 +18668,7 @@
     },
     "details_fetched_at": "2026-11-21T20:17:03Z",
     "dob": "1991-02-21",
-    "elo": 1446,
+    "elo": 1447,
     "elo_inactive": false,
     "elo_peak": 1752,
     "elo_provisional": false,
@@ -19538,7 +19538,7 @@
     },
     "details_fetched_at": "2026-10-28T08:08:48Z",
     "dob": "2001-01-22",
-    "elo": 1355,
+    "elo": 1356,
     "elo_inactive": false,
     "elo_peak": null,
     "elo_provisional": false,
@@ -20148,9 +20148,9 @@
     },
     "details_fetched_at": "2026-10-28T08:08:48Z",
     "dob": "1995-12-28",
-    "elo": 1336,
+    "elo": 1337,
     "elo_inactive": false,
-    "elo_peak": 1445,
+    "elo_peak": 1446,
     "elo_provisional": false,
     "height_in": 68.0,
     "id": "eb393afdbe3293d5",
@@ -20208,7 +20208,7 @@
     },
     "details_fetched_at": "2026-12-05T17:17:03Z",
     "dob": "1995-04-04",
-    "elo": 1553,
+    "elo": 1552,
     "elo_inactive": false,
     "elo_peak": null,
     "elo_provisional": true,
