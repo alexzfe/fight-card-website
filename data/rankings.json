@@ -74,7 +74,7 @@
     },
     {
       "division": "Featherweight",
-      "elo": 1720,
+      "elo": 1719,
       "id": "e1248941344b3288",
       "name": "Alexander Volkanovski",
       "p4p_rank": 9,
@@ -210,7 +210,7 @@
     },
     {
       "division": "Welterweight",
-      "elo": 1689,
+      "elo": 1688,
       "id": "01641ba5df0c69b0",
       "name": "Gabriel Bonfim",
       "p4p_rank": null,
@@ -410,7 +410,7 @@
     },
     {
       "division": "Lightweight",
-      "elo": 1659,
+      "elo": 1658,
       "id": "7826923b47f8d72a",
       "name": "Paddy Pimblett",
       "p4p_rank": null,
@@ -650,7 +650,7 @@
     },
     {
       "division": "Welterweight",
-      "elo": 1629,
+      "elo": 1628,
       "id": "681399317dbf4701",
       "name": "Uros Medic",
       "p4p_rank": null,
@@ -1130,7 +1130,7 @@
     },
     {
       "division": "Welterweight",
-      "elo": 1589,
+      "elo": 1588,
       "id": "e047d3b541afd4a7",
       "name": "Tahir Abdullayev",
       "p4p_rank": null,
@@ -1362,7 +1362,7 @@
     },
     {
       "division": "Bantamweight",
-      "elo": 1573,
+      "elo": 1572,
       "id": "0e6bc8d1d6c0ad90",
       "name": "Abdul Hussein",
       "p4p_rank": null,
@@ -1962,7 +1962,7 @@
     },
     {
       "division": "Featherweight",
-      "elo": 1537,
+      "elo": 1536,
       "id": "7facc9c45d792985",
       "name": "Kaan Ofli",
       "p4p_rank": null,
@@ -3146,7 +3146,7 @@
     },
     {
       "division": "Heavyweight",
-      "elo": 1479,
+      "elo": 1480,
       "id": "bc7f4b2d4c2724a2",
       "name": "Tyrell Fortune",
       "p4p_rank": null,
@@ -3354,7 +3354,7 @@
     },
     {
       "division": "Middleweight",
-      "elo": 1466,
+      "elo": 1467,
       "id": "33a86e839ad202d8",
       "name": "Luis Felipe Dias",
       "p4p_rank": null,
@@ -3610,7 +3610,7 @@
     },
     {
       "division": "Light Heavyweight",
-      "elo": 1448,
+      "elo": 1449,
       "id": "69898645d600abdb",
       "name": "Rodolfo Bellato",
       "p4p_rank": null,
@@ -3922,7 +3922,7 @@
     },
     {
       "division": "Women's Flyweight",
-      "elo": 1426,
+      "elo": 1427,
       "id": "59c438c81fbf3ece",
       "name": "Tereza Bleda",
       "p4p_rank": null,
@@ -4482,7 +4482,7 @@
     },
     {
       "division": "Middleweight",
-      "elo": 1379,
+      "elo": 1380,
       "id": "6967153c7edb4d87",
       "name": "Ozzy Diaz",
       "p4p_rank": null,
@@ -4530,7 +4530,7 @@
     },
     {
       "division": "Flyweight",
-      "elo": 1375,
+      "elo": 1376,
       "id": "67c1d46f4ed16f9e",
       "name": "Matt Schnell",
       "p4p_rank": null,
@@ -4546,7 +4546,7 @@
     },
     {
       "division": "Light Heavyweight",
-      "elo": 1374,
+      "elo": 1375,
       "id": "c15fa95b9a12fde4",
       "name": "Junior Tafa",
       "p4p_rank": null,
@@ -4690,7 +4690,7 @@
     },
     {
       "division": "Women's Strawweight",
-      "elo": 1364,
+      "elo": 1365,
       "id": "8b1b051038354655",
       "name": "Sofia Montenegro",
       "p4p_rank": null,
@@ -4730,7 +4730,7 @@
     },
     {
       "division": "Heavyweight",
-      "elo": 1360,
+      "elo": 1361,
       "id": "56bf3ed155bd0fcd",
       "name": "Alexander Poppeck",
       "p4p_rank": null,
@@ -5066,7 +5066,7 @@
     },
     {
       "division": "Light Heavyweight",
-      "elo": 1321,
+      "elo": 1322,
       "id": "4e6738062d469256",
       "name": "Sedriques Dumas",
       "p4p_rank": null,
@@ -5217,7 +5217,7 @@
       "provisional": false
     }
   ],
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-11",
   "p4p": {
     "men": [
       {
@@ -5286,7 +5286,7 @@
       },
       {
         "division": "Featherweight",
-        "elo": 1720,
+        "elo": 1719,
         "id": "e1248941344b3288",
         "image": "images/e1248941344b3288.webp",
         "name": "Alexander Volkanovski",
