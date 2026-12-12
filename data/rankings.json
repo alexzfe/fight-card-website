@@ -138,7 +138,7 @@
     },
     {
       "division": "Lightweight",
-      "elo": 1705,
+      "elo": 1704,
       "id": "9e8f6c728eb01124",
       "name": "Justin Gaethje",
       "p4p_rank": null,
@@ -258,7 +258,7 @@
     },
     {
       "division": "Flyweight",
-      "elo": 1682,
+      "elo": 1681,
       "id": "5d1b7e3dd9e11074",
       "name": "Manel Kape",
       "p4p_rank": null,
@@ -346,7 +346,7 @@
     },
     {
       "division": "Heavyweight",
-      "elo": 1671,
+      "elo": 1670,
       "id": "f14cf73e51b29254",
       "name": "Sergei Pavlovich",
       "p4p_rank": null,
@@ -1122,7 +1122,7 @@
     },
     {
       "division": "Middleweight",
-      "elo": 1590,
+      "elo": 1589,
       "id": "f7adc1fd115f8fdd",
       "name": "Abubakar Vagaev",
       "p4p_rank": null,
@@ -1226,7 +1226,7 @@
     },
     {
       "division": "Welterweight",
-      "elo": 1582,
+      "elo": 1581,
       "id": "0859524157a19045",
       "name": "Ty Miller",
       "p4p_rank": null,
@@ -1450,7 +1450,7 @@
     },
     {
       "division": "Lightweight",
-      "elo": 1567,
+      "elo": 1566,
       "id": "b6452706b373eea1",
       "name": "Renato Moicano",
       "p4p_rank": null,
@@ -1634,7 +1634,7 @@
     },
     {
       "division": "Welterweight",
-      "elo": 1551,
+      "elo": 1550,
       "id": "3a46b268013afede",
       "name": "Kevin Holland",
       "p4p_rank": null,
@@ -1874,7 +1874,7 @@
     },
     {
       "division": "Featherweight",
-      "elo": 1541,
+      "elo": 1540,
       "id": "7d6ceff6747f2de2",
       "name": "Jose Delgado",
       "p4p_rank": null,
@@ -2282,7 +2282,7 @@
     },
     {
       "division": "Light Heavyweight",
-      "elo": 1519,
+      "elo": 1518,
       "id": "02f484417a6fa69d",
       "name": "Uran Satybaldiev",
       "p4p_rank": null,
@@ -2346,7 +2346,7 @@
     },
     {
       "division": "Heavyweight",
-      "elo": 1516,
+      "elo": 1515,
       "id": "e2f6b2769aaedd6c",
       "name": "Serghei Spivac",
       "p4p_rank": null,
@@ -3498,7 +3498,7 @@
     },
     {
       "division": "Featherweight",
-      "elo": 1455,
+      "elo": 1456,
       "id": "92a9aa9c93192871",
       "name": "Darren Elkins",
       "p4p_rank": null,
@@ -3746,7 +3746,7 @@
     },
     {
       "division": "Lightweight",
-      "elo": 1438,
+      "elo": 1439,
       "id": "37f560436d745c18",
       "name": "Nikolas Motta",
       "p4p_rank": null,
@@ -4050,7 +4050,7 @@
     },
     {
       "division": "Flyweight",
-      "elo": 1413,
+      "elo": 1414,
       "id": "53c10176e3bc7416",
       "name": "Felipe Bunes",
       "p4p_rank": null,
@@ -4266,7 +4266,7 @@
     },
     {
       "division": "Heavyweight",
-      "elo": 1396,
+      "elo": 1397,
       "id": "140567899d98978a",
       "name": "Robelis Despaigne",
       "p4p_rank": null,
@@ -4314,7 +4314,7 @@
     },
     {
       "division": "Heavyweight",
-      "elo": 1393,
+      "elo": 1394,
       "id": "20e04625a5395a06",
       "name": "Lucas Armand",
       "p4p_rank": null,
@@ -4506,7 +4506,7 @@
     },
     {
       "division": "Women's Bantamweight",
-      "elo": 1377,
+      "elo": 1378,
       "id": "60193e707634e560",
       "name": "Montse Rendon",
       "p4p_rank": null,
@@ -4674,7 +4674,7 @@
     },
     {
       "division": "Welterweight",
-      "elo": 1365,
+      "elo": 1366,
       "id": "a01a62132460a98d",
       "name": "Adam Fugitt",
       "p4p_rank": null,
@@ -4874,7 +4874,7 @@
     },
     {
       "division": "Flyweight",
-      "elo": 1347,
+      "elo": 1348,
       "id": "e8fe9c15d348e778",
       "name": "Daniel Barez",
       "p4p_rank": null,
@@ -4962,7 +4962,7 @@
     },
     {
       "division": "Heavyweight",
-      "elo": 1339,
+      "elo": 1340,
       "id": "ab2a4b5e04dc5fe9",
       "name": "Alvin Hines",
       "p4p_rank": null,
@@ -5034,7 +5034,7 @@
     },
     {
       "division": "Welterweight",
-      "elo": 1324,
+      "elo": 1325,
       "id": "feef5f8f5629e5e7",
       "name": "Theodor Berggren",
       "p4p_rank": null,
@@ -5162,7 +5162,7 @@
     },
     {
       "division": "Lightweight",
-      "elo": 1296,
+      "elo": 1297,
       "id": "e99eb0ef25885de5",
       "name": "Mitch Ramirez",
       "p4p_rank": null,
@@ -5210,14 +5210,14 @@
     },
     {
       "division": "Middleweight",
-      "elo": 1256,
+      "elo": 1257,
       "id": "baa9be02c3e3e038",
       "name": "Jose Daniel Medina",
       "p4p_rank": null,
       "provisional": false
     }
   ],
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-12",
   "p4p": {
     "men": [
       {

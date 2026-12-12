@@ -10,7 +10,7 @@
       "red": "07225ba28ae309b6",
       "result": null,
       "segment": "main",
-      "tier_frozen_at": null,
+      "tier_frozen_at": "2026-12-12T00:02:26Z",
       "title_fight": true,
       "weight_class": "Lightweight"
     },
@@ -23,7 +23,7 @@
       "red": "e5549c82bfb5582d",
       "result": null,
       "segment": "main",
-      "tier_frozen_at": null,
+      "tier_frozen_at": "2026-12-12T00:02:26Z",
       "title_fight": false,
       "weight_class": "Heavyweight"
     },
@@ -36,7 +36,7 @@
       "red": "792be9a24df82ed6",
       "result": null,
       "segment": "main",
-      "tier_frozen_at": null,
+      "tier_frozen_at": "2026-12-12T00:02:26Z",
       "title_fight": false,
       "weight_class": "Flyweight"
     },
@@ -49,7 +49,7 @@
       "red": "887961364be5ceb3",
       "result": null,
       "segment": "main",
-      "tier_frozen_at": null,
+      "tier_frozen_at": "2026-12-12T00:02:26Z",
       "title_fight": false,
       "weight_class": "Catch Weight"
     },
@@ -62,7 +62,7 @@
       "red": "fdd22e895a70e4a8",
       "result": null,
       "segment": "main",
-      "tier_frozen_at": null,
+      "tier_frozen_at": "2026-12-12T00:02:26Z",
       "title_fight": false,
       "weight_class": "Light Heavyweight"
     },
@@ -75,7 +75,7 @@
       "red": "60425d07ef4b91a7",
       "result": null,
       "segment": "prelims",
-      "tier_frozen_at": null,
+      "tier_frozen_at": "2026-12-12T00:02:26Z",
       "title_fight": false,
       "weight_class": "Bantamweight"
     },
@@ -88,7 +88,7 @@
       "red": "971246648e162f0d",
       "result": null,
       "segment": "prelims",
-      "tier_frozen_at": null,
+      "tier_frozen_at": "2026-12-12T00:02:26Z",
       "title_fight": false,
       "weight_class": "Lightweight"
     },
@@ -101,7 +101,7 @@
       "red": "45f0cc9d18f35137",
       "result": null,
       "segment": "prelims",
-      "tier_frozen_at": null,
+      "tier_frozen_at": "2026-12-12T00:02:26Z",
       "title_fight": false,
       "weight_class": "Bantamweight"
     },
@@ -114,9 +114,9 @@
       "red": "15b1f83a90302adf",
       "result": null,
       "segment": "prelims",
-      "tier_frozen_at": null,
+      "tier_frozen_at": "2026-12-12T00:02:26Z",
       "title_fight": false,
-      "weight_class": "Light Heavyweight"
+      "weight_class": "Catch Weight"
     },
     {
       "blue": "ca80d72da81d7224",
@@ -127,7 +127,7 @@
       "red": "e3964ece586e0635",
       "result": null,
       "segment": "early_prelims",
-      "tier_frozen_at": null,
+      "tier_frozen_at": "2026-12-12T00:02:26Z",
       "title_fight": false,
       "weight_class": "Women's Bantamweight"
     },
@@ -140,7 +140,7 @@
       "red": "2e45d08b3f2f02c8",
       "result": null,
       "segment": "early_prelims",
-      "tier_frozen_at": null,
+      "tier_frozen_at": "2026-12-12T00:02:26Z",
       "title_fight": false,
       "weight_class": "Featherweight"
     },
@@ -153,7 +153,7 @@
       "red": "f0feeb2192937424",
       "result": null,
       "segment": "early_prelims",
-      "tier_frozen_at": null,
+      "tier_frozen_at": "2026-12-12T00:02:26Z",
       "title_fight": false,
       "weight_class": "Women's Strawweight"
     },
@@ -166,7 +166,7 @@
       "red": "b4ebc1539a08054b",
       "result": null,
       "segment": "early_prelims",
-      "tier_frozen_at": null,
+      "tier_frozen_at": "2026-12-12T00:02:26Z",
       "title_fight": false,
       "weight_class": "Flyweight"
     }
