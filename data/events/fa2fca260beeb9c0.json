@@ -3,12 +3,90 @@
   "fights": [
     {
       "blue": "f166e93d04a8c274",
-      "elo": null,
+      "elo": {
+        "blue_delta": 49,
+        "blue_p4p_rank": null,
+        "blue_pre": 1649,
+        "red_delta": -34,
+        "red_p4p_rank": null,
+        "red_pre": 1680
+      },
       "finish_tier": "high",
-      "form": null,
+      "form": {
+        "blue": [
+          {
+            "date": "2026-06-14",
+            "event": "UFC Freedom 250",
+            "method": "KO/TKO",
+            "opponent": "Steve Garcia",
+            "opponent_id": "97cf1a2c7c5e7889",
+            "result": "win",
+            "round": 2,
+            "time": "2:42"
+          },
+          {
+            "date": "2026-01-31",
+            "event": "UFC 325: Volkanovski vs. Lopes 2",
+            "method": "U-DEC",
+            "opponent": "Alexander Volkanovski",
+            "opponent_id": "e1248941344b3288",
+            "result": "loss",
+            "round": 5,
+            "time": "5:00"
+          },
+          {
+            "date": "2025-09-13",
+            "event": "Noche UFC: Lopes vs. Silva",
+            "method": "KO/TKO",
+            "opponent": "Jean Silva",
+            "opponent_id": "52ef95b5860fb28c",
+            "result": "win",
+            "round": 2,
+            "time": "4:48"
+          }
+        ],
+        "red": [
+          {
+            "date": "2026-03-07",
+            "event": "UFC 326: Holloway vs. Oliveira 2",
+            "method": "U-DEC",
+            "opponent": "Max Holloway",
+            "opponent_id": "150ff4cc642270b9",
+            "result": "win",
+            "round": 5,
+            "time": "5:00"
+          },
+          {
+            "date": "2025-10-11",
+            "event": "UFC Fight Night: Oliveira vs. Gamrot",
+            "method": "SUB",
+            "opponent": "Mateusz Gamrot",
+            "opponent_id": "72db2a14ffa73ece",
+            "result": "win",
+            "round": 2,
+            "time": "2:48"
+          },
+          {
+            "date": "2025-06-28",
+            "event": "UFC 317: Topuria vs. Oliveira",
+            "method": "KO/TKO",
+            "opponent": "Ilia Topuria",
+            "opponent_id": "54f64b5e283b0ce7",
+            "result": "loss",
+            "round": 1,
+            "time": "2:27"
+          }
+        ]
+      },
       "id": "fa2fca260beeb9c0-1",
       "red": "07225ba28ae309b6",
-      "result": null,
+      "result": {
+        "method": "KO/TKO",
+        "outcome": "win",
+        "round": 1,
+        "time": "0:58",
+        "winner": "f166e93d04a8c274"
+      },
       "segment": "main",
       "tier_frozen_at": "2026-12-12T00:02:26Z",
       "title_fight": true,

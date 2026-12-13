@@ -1,0 +1,36 @@
+{
+  "date": "2027-02-20",
+  "fights": [
+    {
+      "blue": "881bf86d4cba8578",
+      "elo": null,
+      "finish_tier": "low",
+      "form": null,
+      "id": "84c43f0d25f15b0b-1",
+      "red": "0d8011111be000b2",
+      "result": null,
+      "segment": null,
+      "tier_frozen_at": null,
+      "title_fight": true,
+      "weight_class": "Middleweight"
+    },
+    {
+      "blue": "f2b6fdb20675b11c",
+      "elo": null,
+      "finish_tier": "medium",
+      "form": null,
+      "id": "84c43f0d25f15b0b-2",
+      "red": "47b9e0e7703a4868",
+      "result": null,
+      "segment": null,
+      "tier_frozen_at": null,
+      "title_fight": false,
+      "weight_class": "Welterweight"
+    }
+  ],
+  "id": "84c43f0d25f15b0b",
+  "location": "Orlando, Florida, USA",
+  "name": "UFC 337: Strickland vs. Imavov",
+  "slug": "ufc-337-strickland-vs-imavov",
+  "status": "upcoming"
+}

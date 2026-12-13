@@ -1,6 +1,6 @@
 {
   "contract_version": "1.4",
-  "generated_at": "2026-12-13T04:32:57Z",
+  "generated_at": "2026-12-13T09:17:03Z",
   "model": {
     "as_of": "2026-11-23",
     "importance": [
@@ -81,6 +81,7 @@
     "16044bd8762cf794",
     "64be3dc99eaa42b6",
     "18944a1a6ac1becf",
-    "09f8c233de88998d"
+    "09f8c233de88998d",
+    "84c43f0d25f15b0b"
   ]
 }

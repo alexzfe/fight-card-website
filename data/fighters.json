@@ -871,9 +871,9 @@
       "opponent": "Dustin Poirier",
       "opponent_id": "029eaff01e6bb8f0"
     },
-    "details_fetched_at": "2026-11-25T06:00:07Z",
+    "details_fetched_at": "2026-12-13T05:17:03Z",
     "dob": "1989-10-17",
-    "elo": 1680,
+    "elo": 1647,
     "elo_inactive": false,
     "elo_peak": 1753,
     "elo_provisional": false,
@@ -885,6 +885,16 @@
     "p4p_rank": null,
     "reach_in": 74.0,
     "recent_fights": [
+      {
+        "date": "2026-12-12",
+        "event": "UFC 335: Oliveira vs. Lopes",
+        "method": "KO/TKO",
+        "opponent": "Diego Lopes",
+        "opponent_id": "f166e93d04a8c274",
+        "result": "loss",
+        "round": 1,
+        "time": "0:58"
+      },
       {
         "date": "2026-03-07",
         "event": "UFC 326: Holloway vs. Oliveira 2",
@@ -904,21 +914,11 @@
         "result": "win",
         "round": 2,
         "time": "2:48"
-      },
-      {
-        "date": "2025-06-28",
-        "event": "UFC 317: Topuria vs. Oliveira",
-        "method": "KO/TKO",
-        "opponent": "Ilia Topuria",
-        "opponent_id": "54f64b5e283b0ce7",
-        "result": "loss",
-        "round": 1,
-        "time": "2:27"
       }
     ],
     "record": {
       "d": 0,
-      "l": 11,
+      "l": 12,
       "nc": 1,
       "w": 37
     },
@@ -1371,6 +1371,66 @@
       "l": 2,
       "nc": 0,
       "w": 10
+    },
+    "stance": "Orthodox"
+  },
+  "0d8011111be000b2": {
+    "best_win": {
+      "date": "2026-05-09",
+      "elo": 1757,
+      "opponent": "Khamzat Chimaev",
+      "opponent_id": "767755fd74662dbf"
+    },
+    "details_fetched_at": "2026-12-13T05:17:03Z",
+    "dob": "1991-02-27",
+    "elo": 1654,
+    "elo_inactive": false,
+    "elo_peak": 1699,
+    "elo_provisional": false,
+    "height_in": 73.0,
+    "id": "0d8011111be000b2",
+    "image": "images/0d8011111be000b2.webp",
+    "name": "Sean Strickland",
+    "nickname": null,
+    "p4p_rank": null,
+    "reach_in": 76.0,
+    "recent_fights": [
+      {
+        "date": "2026-05-09",
+        "event": "UFC 328: Chimaev vs. Strickland",
+        "method": "S-DEC",
+        "opponent": "Khamzat Chimaev",
+        "opponent_id": "767755fd74662dbf",
+        "result": "win",
+        "round": 5,
+        "time": "5:00"
+      },
+      {
+        "date": "2026-02-21",
+        "event": "UFC Fight Night: Strickland vs. Hernandez",
+        "method": "KO/TKO",
+        "opponent": "Anthony Hernandez",
+        "opponent_id": "093e1f5bb73850be",
+        "result": "win",
+        "round": 3,
+        "time": "2:23"
+      },
+      {
+        "date": "2025-02-08",
+        "event": "UFC 312: Du Plessis vs. Strickland 2",
+        "method": "U-DEC",
+        "opponent": "Dricus Du Plessis",
+        "opponent_id": "0d7b51c9d2649a6e",
+        "result": "loss",
+        "round": 5,
+        "time": "5:00"
+      }
+    ],
+    "record": {
+      "d": 0,
+      "l": 7,
+      "nc": 0,
+      "w": 31
     },
     "stance": "Orthodox"
   },
@@ -3143,7 +3203,7 @@
     "best_win": null,
     "details_fetched_at": "2026-11-20T06:00:05Z",
     "dob": "1997-08-21",
-    "elo": 1370,
+    "elo": 1369,
     "elo_inactive": false,
     "elo_peak": null,
     "elo_provisional": true,
@@ -3185,7 +3245,7 @@
     "dob": "2001-12-08",
     "elo": 1687,
     "elo_inactive": false,
-    "elo_peak": 1689,
+    "elo_peak": 1688,
     "elo_provisional": false,
     "height_in": 67.0,
     "id": "239d8e5359022f3b",
@@ -3280,7 +3340,7 @@
     "dob": "1994-03-24",
     "elo": 1497,
     "elo_inactive": false,
-    "elo_peak": 1531,
+    "elo_peak": 1530,
     "elo_provisional": false,
     "height_in": 76.0,
     "id": "23dec7c47cb418f8",
@@ -3982,7 +4042,7 @@
   "2997e7fe3c9d3d4a": {
     "best_win": {
       "date": "2026-02-07",
-      "elo": 1606,
+      "elo": 1605,
       "opponent": "Eduarda Moura",
       "opponent_id": "de594b35c45c2e9a"
     },
@@ -4427,7 +4487,7 @@
   "2f181c0467965b98": {
     "best_win": {
       "date": "2023-02-25",
-      "elo": 1702,
+      "elo": 1701,
       "opponent": "Andre Muniz",
       "opponent_id": "886264a0c9f4ea5e"
     },
@@ -4980,7 +5040,7 @@
     "dob": null,
     "elo": 1644,
     "elo_inactive": false,
-    "elo_peak": 1647,
+    "elo_peak": 1646,
     "elo_provisional": false,
     "height_in": 74.0,
     "id": "36b8f265bcd1b7a4",
@@ -5040,7 +5100,7 @@
     "dob": "1993-02-08",
     "elo": 1438,
     "elo_inactive": false,
-    "elo_peak": 1534,
+    "elo_peak": 1533,
     "elo_provisional": false,
     "height_in": 69.0,
     "id": "37f560436d745c18",
@@ -6219,6 +6279,66 @@
     },
     "stance": "Orthodox"
   },
+  "47b9e0e7703a4868": {
+    "best_win": {
+      "date": "2017-01-28",
+      "elo": 1766,
+      "opponent": "Donald Cerrone",
+      "opponent_id": "1d00756835ca67c9"
+    },
+    "details_fetched_at": "2026-12-13T05:17:03Z",
+    "dob": "1984-11-12",
+    "elo": 1505,
+    "elo_inactive": true,
+    "elo_peak": 1711,
+    "elo_provisional": false,
+    "height_in": 71.0,
+    "id": "47b9e0e7703a4868",
+    "image": "images/47b9e0e7703a4868.webp",
+    "name": "Jorge Masvidal",
+    "nickname": "Gamebred",
+    "p4p_rank": null,
+    "reach_in": 74.0,
+    "recent_fights": [
+      {
+        "date": "2023-04-08",
+        "event": "UFC 287: Pereira vs. Adesanya 2",
+        "method": "U-DEC",
+        "opponent": "Gilbert Burns",
+        "opponent_id": "23024fdfc966410a",
+        "result": "loss",
+        "round": 3,
+        "time": "5:00"
+      },
+      {
+        "date": "2022-03-05",
+        "event": "UFC 272: Covington vs. Masvidal",
+        "method": "U-DEC",
+        "opponent": "Colby Covington",
+        "opponent_id": "dc9572dd6ec74859",
+        "result": "loss",
+        "round": 5,
+        "time": "5:00"
+      },
+      {
+        "date": "2021-04-24",
+        "event": "UFC 261: Usman vs. Masvidal 2",
+        "method": "KO/TKO",
+        "opponent": "Kamaru Usman",
+        "opponent_id": "f1b2aa7853d1ed6e",
+        "result": "loss",
+        "round": 2,
+        "time": "1:02"
+      }
+    ],
+    "record": {
+      "d": 0,
+      "l": 17,
+      "nc": 0,
+      "w": 35
+    },
+    "stance": "Orthodox"
+  },
   "480779d7f9a424d3": {
     "best_win": {
       "date": "2025-12-06",
@@ -7323,7 +7443,7 @@
     },
     "details_fetched_at": "2026-11-21T16:17:03Z",
     "dob": "2000-03-19",
-    "elo": 1575,
+    "elo": 1574,
     "elo_inactive": false,
     "elo_peak": null,
     "elo_provisional": false,
@@ -7672,7 +7792,7 @@
   "5987b2458f4b5290": {
     "best_win": {
       "date": "2022-07-16",
-      "elo": 1621,
+      "elo": 1620,
       "opponent": "Jack Shore",
       "opponent_id": "b8a85389d115e35a"
     },
@@ -8657,7 +8777,7 @@
   "6747ccd6d1acd266": {
     "best_win": {
       "date": "2023-12-16",
-      "elo": 1609,
+      "elo": 1608,
       "opponent": "Martin Buday",
       "opponent_id": "8eb046f83e82bf26"
     },
@@ -9298,7 +9418,7 @@
     },
     "details_fetched_at": "2026-11-21T17:17:04Z",
     "dob": "1993-10-27",
-    "elo": 1537,
+    "elo": 1536,
     "elo_inactive": false,
     "elo_peak": 1612,
     "elo_provisional": false,
@@ -10447,7 +10567,7 @@
   "791c8437b341fba5": {
     "best_win": {
       "date": "2023-11-18",
-      "elo": 1644,
+      "elo": 1643,
       "opponent": "Jonathan Pearce",
       "opponent_id": "87c0b1c696ddfb43"
     },
@@ -10455,7 +10575,7 @@
     "dob": "1995-02-11",
     "elo": 1641,
     "elo_inactive": false,
-    "elo_peak": 1673,
+    "elo_peak": 1672,
     "elo_provisional": false,
     "height_in": 68.0,
     "id": "791c8437b341fba5",
@@ -10513,7 +10633,7 @@
     },
     "details_fetched_at": "2026-12-13T04:17:04Z",
     "dob": "1993-12-07",
-    "elo": 1590,
+    "elo": 1589,
     "elo_inactive": false,
     "elo_peak": 1692,
     "elo_provisional": false,
@@ -11152,13 +11272,13 @@
   "809bd1a871491508": {
     "best_win": {
       "date": "2026-03-28",
-      "elo": 1543,
+      "elo": 1542,
       "opponent": "Kyle Nelson",
       "opponent_id": "31f8081c7600da93"
     },
     "details_fetched_at": "2026-11-15T01:17:04Z",
     "dob": "1994-09-15",
-    "elo": 1534,
+    "elo": 1533,
     "elo_inactive": false,
     "elo_peak": 1534,
     "elo_provisional": false,
@@ -11814,6 +11934,66 @@
     },
     "stance": "Orthodox"
   },
+  "881bf86d4cba8578": {
+    "best_win": {
+      "date": "2025-09-06",
+      "elo": 1714,
+      "opponent": "Caio Borralho",
+      "opponent_id": "4126a78111c0855a"
+    },
+    "details_fetched_at": "2026-12-13T05:17:03Z",
+    "dob": "1996-03-01",
+    "elo": 1712,
+    "elo_inactive": true,
+    "elo_peak": 1751,
+    "elo_provisional": false,
+    "height_in": 75.0,
+    "id": "881bf86d4cba8578",
+    "image": "images/881bf86d4cba8578.webp",
+    "name": "Nassourdine Imavov",
+    "nickname": "The Sniper",
+    "p4p_rank": null,
+    "reach_in": 75.0,
+    "recent_fights": [
+      {
+        "date": "2025-09-06",
+        "event": "UFC Fight Night: Imavov vs. Borralho",
+        "method": "U-DEC",
+        "opponent": "Caio Borralho",
+        "opponent_id": "4126a78111c0855a",
+        "result": "win",
+        "round": 5,
+        "time": "5:00"
+      },
+      {
+        "date": "2025-02-01",
+        "event": "UFC Fight Night: Adesanya vs. Imavov",
+        "method": "KO/TKO",
+        "opponent": "Israel Adesanya",
+        "opponent_id": "1338e2c7480bdf9e",
+        "result": "win",
+        "round": 2,
+        "time": "0:30"
+      },
+      {
+        "date": "2024-09-28",
+        "event": "UFC Fight Night: Moicano vs. Saint Denis",
+        "method": "U-DEC",
+        "opponent": "Brendan Allen",
+        "opponent_id": "2f181c0467965b98",
+        "result": "win",
+        "round": 3,
+        "time": "5:00"
+      }
+    ],
+    "record": {
+      "d": 0,
+      "l": 4,
+      "nc": 1,
+      "w": 17
+    },
+    "stance": "Orthodox"
+  },
   "887961364be5ceb3": {
     "best_win": {
       "date": "2023-10-07",
@@ -12157,7 +12337,7 @@
   "8d3273573b85be09": {
     "best_win": {
       "date": "2026-06-27",
-      "elo": 1517,
+      "elo": 1516,
       "opponent": "Charles Johnson",
       "opponent_id": "814e5233e2acf2ee"
     },
@@ -12983,7 +13163,7 @@
     },
     "details_fetched_at": "2026-10-28T08:08:48Z",
     "dob": "1988-08-25",
-    "elo": 1443,
+    "elo": 1442,
     "elo_inactive": false,
     "elo_peak": 1674,
     "elo_provisional": false,
@@ -14067,7 +14247,7 @@
   "a474aade8eb3a8f0": {
     "best_win": {
       "date": "2024-11-23",
-      "elo": 1558,
+      "elo": 1557,
       "opponent": "Baergeng Jieleyisi",
       "opponent_id": "8677e67a75d65b8e"
     },
@@ -15157,7 +15337,7 @@
   "b12fb759e02378de": {
     "best_win": {
       "date": "2023-05-20",
-      "elo": 1477,
+      "elo": 1476,
       "opponent": "Orion Cosce",
       "opponent_id": "2c010b26a3306969"
     },
@@ -17422,7 +17602,7 @@
   "cb696ebfb6598724": {
     "best_win": {
       "date": "2021-03-06",
-      "elo": 1726,
+      "elo": 1725,
       "opponent": "Petr Yan",
       "opponent_id": "d661ce4da776fc20"
     },
@@ -17548,7 +17728,7 @@
     },
     "details_fetched_at": "2026-10-28T08:08:48Z",
     "dob": "1992-04-24",
-    "elo": 1639,
+    "elo": 1638,
     "elo_inactive": false,
     "elo_peak": 1671,
     "elo_provisional": false,
@@ -17643,7 +17823,7 @@
     "best_win": null,
     "details_fetched_at": "2026-11-29T03:32:13Z",
     "dob": "1992-01-21",
-    "elo": 1320,
+    "elo": 1319,
     "elo_inactive": false,
     "elo_peak": null,
     "elo_provisional": true,
@@ -17813,7 +17993,7 @@
     },
     "details_fetched_at": "2026-12-12T23:17:04Z",
     "dob": "2001-04-23",
-    "elo": 1431,
+    "elo": 1430,
     "elo_inactive": false,
     "elo_peak": null,
     "elo_provisional": false,
@@ -18107,7 +18287,7 @@
   "d3f5d33d61cd00c9": {
     "best_win": {
       "date": "2021-10-16",
-      "elo": 1570,
+      "elo": 1569,
       "opponent": "Aspen Ladd",
       "opponent_id": "d4691518d012b9e7"
     },
@@ -18415,7 +18595,7 @@
     "dob": null,
     "elo": 1759,
     "elo_inactive": false,
-    "elo_peak": 1764,
+    "elo_peak": 1763,
     "elo_provisional": false,
     "height_in": 67.0,
     "id": "d661ce4da776fc20",
@@ -19941,7 +20121,7 @@
       "opponent": "Israel Adesanya",
       "opponent_id": "1338e2c7480bdf9e"
     },
-    "details_fetched_at": "2026-11-25T06:00:07Z",
+    "details_fetched_at": "2026-12-13T05:17:03Z",
     "dob": "1987-07-07",
     "elo": 1708,
     "elo_inactive": false,
@@ -19955,6 +20135,16 @@
     "p4p_rank": null,
     "reach_in": 79.0,
     "recent_fights": [
+      {
+        "date": "2026-12-12",
+        "event": "UFC 335: Oliveira vs. Lopes",
+        "method": "KO/TKO",
+        "opponent": "Sergei Pavlovich",
+        "opponent_id": "f14cf73e51b29254",
+        "result": "win",
+        "round": 2,
+        "time": "2:28"
+      },
       {
         "date": "2026-06-14",
         "event": "UFC Freedom 250",
@@ -19974,23 +20164,13 @@
         "result": "win",
         "round": 1,
         "time": "1:20"
-      },
-      {
-        "date": "2025-03-08",
-        "event": "UFC 313: Pereira vs. Ankalaev",
-        "method": "U-DEC",
-        "opponent": "Magomed Ankalaev",
-        "opponent_id": "d802174b0c0c1f4e",
-        "result": "loss",
-        "round": 5,
-        "time": "5:00"
       }
     ],
     "record": {
       "d": 0,
       "l": 4,
       "nc": 0,
-      "w": 13
+      "w": 14
     },
     "stance": "Orthodox"
   },
@@ -20553,7 +20733,7 @@
     },
     "details_fetched_at": "2026-10-28T08:08:48Z",
     "dob": "1996-10-11",
-    "elo": 1705,
+    "elo": 1704,
     "elo_inactive": false,
     "elo_peak": 1711,
     "elo_provisional": false,
@@ -21151,7 +21331,7 @@
       "opponent": "Curtis Blaydes",
       "opponent_id": "fa6796c55d6c5440"
     },
-    "details_fetched_at": "2026-11-25T06:00:07Z",
+    "details_fetched_at": "2026-12-13T05:17:03Z",
     "dob": "1992-05-13",
     "elo": 1625,
     "elo_inactive": false,
@@ -21165,6 +21345,16 @@
     "p4p_rank": null,
     "reach_in": 84.0,
     "recent_fights": [
+      {
+        "date": "2026-12-12",
+        "event": "UFC 335: Oliveira vs. Lopes",
+        "method": "KO/TKO",
+        "opponent": "Alex Pereira",
+        "opponent_id": "e5549c82bfb5582d",
+        "result": "loss",
+        "round": 2,
+        "time": "2:28"
+      },
       {
         "date": "2026-05-30",
         "event": "UFC Fight Night: Song vs. Figueiredo",
@@ -21184,21 +21374,11 @@
         "result": "win",
         "round": 3,
         "time": "5:00"
-      },
-      {
-        "date": "2025-02-01",
-        "event": "UFC Fight Night: Adesanya vs. Imavov",
-        "method": "U-DEC",
-        "opponent": "Jairzinho Rozenstruik",
-        "opponent_id": "2cd428e9606856fd",
-        "result": "win",
-        "round": 3,
-        "time": "5:00"
       }
     ],
     "record": {
       "d": 0,
-      "l": 3,
+      "l": 4,
       "nc": 0,
       "w": 21
     },
@@ -21211,11 +21391,11 @@
       "opponent": "Jean Silva",
       "opponent_id": "52ef95b5860fb28c"
     },
-    "details_fetched_at": "2026-11-25T06:00:07Z",
+    "details_fetched_at": "2026-12-13T05:17:03Z",
     "dob": "1994-12-30",
-    "elo": 1649,
+    "elo": 1698,
     "elo_inactive": false,
-    "elo_peak": 1679,
+    "elo_peak": 1699,
     "elo_provisional": false,
     "height_in": 71.0,
     "id": "f166e93d04a8c274",
@@ -21225,6 +21405,16 @@
     "p4p_rank": null,
     "reach_in": 72.0,
     "recent_fights": [
+      {
+        "date": "2026-12-12",
+        "event": "UFC 335: Oliveira vs. Lopes",
+        "method": "KO/TKO",
+        "opponent": "Charles Oliveira",
+        "opponent_id": "07225ba28ae309b6",
+        "result": "win",
+        "round": 1,
+        "time": "0:58"
+      },
       {
         "date": "2026-06-14",
         "event": "UFC Freedom 250",
@@ -21244,23 +21434,13 @@
         "result": "loss",
         "round": 5,
         "time": "5:00"
-      },
-      {
-        "date": "2025-09-13",
-        "event": "Noche UFC: Lopes vs. Silva",
-        "method": "KO/TKO",
-        "opponent": "Jean Silva",
-        "opponent_id": "52ef95b5860fb28c",
-        "result": "win",
-        "round": 2,
-        "time": "4:48"
       }
     ],
     "record": {
       "d": 0,
       "l": 8,
       "nc": 0,
-      "w": 28
+      "w": 29
     },
     "stance": "Orthodox"
   },
@@ -21383,6 +21563,66 @@
       "w": 18
     },
     "stance": "Switch"
+  },
+  "f2b6fdb20675b11c": {
+    "best_win": {
+      "date": "2018-07-07",
+      "elo": 1621,
+      "opponent": "Paul Felder",
+      "opponent_id": "e5010b1b94ca5755"
+    },
+    "details_fetched_at": "2026-12-13T05:17:03Z",
+    "dob": "1991-09-15",
+    "elo": 1453,
+    "elo_inactive": true,
+    "elo_peak": 1611,
+    "elo_provisional": false,
+    "height_in": 70.0,
+    "id": "f2b6fdb20675b11c",
+    "image": "images/f2b6fdb20675b11c.webp",
+    "name": "Mike Perry",
+    "nickname": "Platinum",
+    "p4p_rank": null,
+    "reach_in": 71.0,
+    "recent_fights": [
+      {
+        "date": "2021-04-10",
+        "event": "UFC Fight Night: Vettori vs. Holland",
+        "method": "U-DEC",
+        "opponent": "Daniel Rodriguez",
+        "opponent_id": "8a1f3b5c526cd6e6",
+        "result": "loss",
+        "round": 3,
+        "time": "5:00"
+      },
+      {
+        "date": "2020-11-21",
+        "event": "UFC 255: Figueiredo vs. Perez",
+        "method": "U-DEC",
+        "opponent": "Tim Means",
+        "opponent_id": "4b47e71384a9522f",
+        "result": "loss",
+        "round": 3,
+        "time": "5:00"
+      },
+      {
+        "date": "2020-06-27",
+        "event": "UFC Fight Night: Poirier vs. Hooker",
+        "method": "U-DEC",
+        "opponent": "Mickey Gall",
+        "opponent_id": "9e50097a89442158",
+        "result": "win",
+        "round": 3,
+        "time": "5:00"
+      }
+    ],
+    "record": {
+      "d": 0,
+      "l": 8,
+      "nc": 0,
+      "w": 14
+    },
+    "stance": "Orthodox"
   },
   "f2f140ce7532e327": {
     "best_win": {
