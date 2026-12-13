@@ -6,7 +6,7 @@
       "elo": {
         "blue_delta": -40,
         "blue_p4p_rank": 5,
-        "blue_pre": 1653,
+        "blue_pre": 1652,
         "red_delta": 39,
         "red_p4p_rank": 1,
         "red_pre": 1726
@@ -342,7 +342,7 @@
         "blue_pre": 1658,
         "red_delta": 59,
         "red_p4p_rank": null,
-        "red_pre": 1537
+        "red_pre": 1536
       },
       "finish_tier": null,
       "form": {
@@ -605,7 +605,7 @@
         "blue_pre": 1440,
         "red_delta": 30,
         "red_p4p_rank": null,
-        "red_pre": 1597
+        "red_pre": 1596
       },
       "finish_tier": null,
       "form": {
@@ -712,10 +712,10 @@
       "elo": {
         "blue_delta": -59,
         "blue_p4p_rank": null,
-        "blue_pre": 1585,
+        "blue_pre": 1584,
         "red_delta": 45,
         "red_p4p_rank": null,
-        "red_pre": 1540
+        "red_pre": 1539
       },
       "finish_tier": null,
       "form": {
@@ -1048,7 +1048,7 @@
         "blue_pre": 1418,
         "red_delta": 79,
         "red_p4p_rank": null,
-        "red_pre": 1332
+        "red_pre": 1331
       },
       "finish_tier": null,
       "form": {

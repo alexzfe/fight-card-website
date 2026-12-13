@@ -6,7 +6,7 @@
       "elo": {
         "blue_delta": -35,
         "blue_p4p_rank": null,
-        "blue_pre": 1608,
+        "blue_pre": 1607,
         "red_delta": 37,
         "red_p4p_rank": null,
         "red_pre": 1706
@@ -100,7 +100,7 @@
         "blue_pre": 1656,
         "red_delta": 56,
         "red_p4p_rank": null,
-        "red_pre": 1633
+        "red_pre": 1632
       },
       "finish_tier": null,
       "form": {
@@ -188,10 +188,10 @@
       "elo": {
         "blue_delta": -46,
         "blue_p4p_rank": null,
-        "blue_pre": 1493,
+        "blue_pre": 1492,
         "red_delta": 39,
         "red_p4p_rank": null,
-        "red_pre": 1461
+        "red_pre": 1460
       },
       "finish_tier": null,
       "form": {
@@ -279,10 +279,10 @@
       "elo": {
         "blue_delta": -61,
         "blue_p4p_rank": null,
-        "blue_pre": 1655,
+        "blue_pre": 1654,
         "red_delta": 56,
         "red_p4p_rank": null,
-        "red_pre": 1569
+        "red_pre": 1568
       },
       "finish_tier": null,
       "form": {
@@ -373,7 +373,7 @@
         "blue_pre": 1511,
         "red_delta": 30,
         "red_p4p_rank": null,
-        "red_pre": 1666
+        "red_pre": 1665
       },
       "finish_tier": null,
       "form": {
@@ -461,7 +461,7 @@
       "elo": {
         "blue_delta": -26,
         "blue_p4p_rank": null,
-        "blue_pre": 1556,
+        "blue_pre": 1555,
         "red_delta": 25,
         "red_p4p_rank": null,
         "red_pre": 1481
@@ -633,7 +633,7 @@
       "elo": {
         "blue_delta": -56,
         "blue_p4p_rank": null,
-        "blue_pre": 1537,
+        "blue_pre": 1536,
         "red_delta": 59,
         "red_p4p_rank": null,
         "red_pre": 1478
@@ -724,7 +724,7 @@
       "elo": {
         "blue_delta": -43,
         "blue_p4p_rank": null,
-        "blue_pre": 1577,
+        "blue_pre": 1576,
         "red_delta": 80,
         "red_p4p_rank": null,
         "red_pre": 1509
@@ -795,7 +795,7 @@
       "elo": {
         "blue_delta": -43,
         "blue_p4p_rank": null,
-        "blue_pre": 1482,
+        "blue_pre": 1481,
         "red_delta": 50,
         "red_p4p_rank": null,
         "red_pre": 1526

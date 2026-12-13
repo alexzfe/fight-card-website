@@ -16,12 +16,90 @@
     },
     {
       "blue": "f14cf73e51b29254",
-      "elo": null,
+      "elo": {
+        "blue_delta": -45,
+        "blue_p4p_rank": null,
+        "blue_pre": 1670,
+        "red_delta": 44,
+        "red_p4p_rank": null,
+        "red_pre": 1664
+      },
       "finish_tier": "high",
-      "form": null,
+      "form": {
+        "blue": [
+          {
+            "date": "2026-05-30",
+            "event": "UFC Fight Night: Song vs. Figueiredo",
+            "method": "KO/TKO",
+            "opponent": "Tallison Teixeira",
+            "opponent_id": "17923f676f100e16",
+            "result": "win",
+            "round": 1,
+            "time": "0:39"
+          },
+          {
+            "date": "2025-08-23",
+            "event": "UFC Fight Night: Walker vs. Zhang",
+            "method": "U-DEC",
+            "opponent": "Waldo Cortes Acosta",
+            "opponent_id": "fc08099550072fe4",
+            "result": "win",
+            "round": 3,
+            "time": "5:00"
+          },
+          {
+            "date": "2025-02-01",
+            "event": "UFC Fight Night: Adesanya vs. Imavov",
+            "method": "U-DEC",
+            "opponent": "Jairzinho Rozenstruik",
+            "opponent_id": "2cd428e9606856fd",
+            "result": "win",
+            "round": 3,
+            "time": "5:00"
+          }
+        ],
+        "red": [
+          {
+            "date": "2026-06-14",
+            "event": "UFC Freedom 250",
+            "method": "KO/TKO",
+            "opponent": "Ciryl Gane",
+            "opponent_id": "787bb1f087ccff8a",
+            "result": "loss",
+            "round": 2,
+            "time": "1:27"
+          },
+          {
+            "date": "2025-10-04",
+            "event": "UFC 320: Ankalaev vs. Pereira 2",
+            "method": "KO/TKO",
+            "opponent": "Magomed Ankalaev",
+            "opponent_id": "d802174b0c0c1f4e",
+            "result": "win",
+            "round": 1,
+            "time": "1:20"
+          },
+          {
+            "date": "2025-03-08",
+            "event": "UFC 313: Pereira vs. Ankalaev",
+            "method": "U-DEC",
+            "opponent": "Magomed Ankalaev",
+            "opponent_id": "d802174b0c0c1f4e",
+            "result": "loss",
+            "round": 5,
+            "time": "5:00"
+          }
+        ]
+      },
       "id": "fa2fca260beeb9c0-2",
       "red": "e5549c82bfb5582d",
-      "result": null,
+      "result": {
+        "method": "KO/TKO",
+        "outcome": "win",
+        "round": 2,
+        "time": "2:28",
+        "winner": "e5549c82bfb5582d"
+      },
       "segment": "main",
       "tier_frozen_at": "2026-12-12T00:02:26Z",
       "title_fight": false,
@@ -29,12 +107,90 @@
     },
     {
       "blue": "814e5233e2acf2ee",
-      "elo": null,
+      "elo": {
+        "blue_delta": -37,
+        "blue_p4p_rank": null,
+        "blue_pre": 1526,
+        "red_delta": 34,
+        "red_p4p_rank": null,
+        "red_pre": 1555
+      },
       "finish_tier": "low",
-      "form": null,
+      "form": {
+        "blue": [
+          {
+            "date": "2026-08-15",
+            "event": "UFC 330: Makhachev vs. Machado Garry",
+            "method": "SUB",
+            "opponent": "Eduardo Chapolin",
+            "opponent_id": "62f3039da2f92a8c",
+            "result": "win",
+            "round": 3,
+            "time": "1:36"
+          },
+          {
+            "date": "2026-06-27",
+            "event": "UFC Fight Night: Fiziev vs. Torres",
+            "method": "SUB",
+            "opponent": "Asu Almabayev",
+            "opponent_id": "8d3273573b85be09",
+            "result": "loss",
+            "round": 3,
+            "time": "3:33"
+          },
+          {
+            "date": "2026-03-14",
+            "event": "UFC Fight Night: Emmett vs. Vallejos",
+            "method": "S-DEC",
+            "opponent": "Bruno Silva",
+            "opponent_id": "294aa73dbf37d281",
+            "result": "win",
+            "round": 3,
+            "time": "5:00"
+          }
+        ],
+        "red": [
+          {
+            "date": "2026-09-12",
+            "event": "Noche UFC: Silva vs. Delgado",
+            "method": "S-DEC",
+            "opponent": "Joseph Morales",
+            "opponent_id": "2fe9032955c2e013",
+            "result": "win",
+            "round": 3,
+            "time": "5:00"
+          },
+          {
+            "date": "2026-02-28",
+            "event": "UFC Fight Night: Moreno vs. Kavanagh",
+            "method": "U-DEC",
+            "opponent": "Lone'er Kavanagh",
+            "opponent_id": "bb2c3c3a466224af",
+            "result": "loss",
+            "round": 5,
+            "time": "5:00"
+          },
+          {
+            "date": "2025-12-06",
+            "event": "UFC 323: Dvalishvili vs. Yan 2",
+            "method": "KO/TKO",
+            "opponent": "Tatsuro Taira",
+            "opponent_id": "4461d7e47375a895",
+            "result": "loss",
+            "round": 2,
+            "time": "2:24"
+          }
+        ]
+      },
       "id": "fa2fca260beeb9c0-3",
       "red": "792be9a24df82ed6",
-      "result": null,
+      "result": {
+        "method": "U-DEC",
+        "outcome": "win",
+        "round": 3,
+        "time": "5:00",
+        "winner": "792be9a24df82ed6"
+      },
       "segment": "main",
       "tier_frozen_at": "2026-12-12T00:02:26Z",
       "title_fight": false,
@@ -42,12 +198,90 @@
     },
     {
       "blue": "7026eca45f65377b",
-      "elo": null,
+      "elo": {
+        "blue_delta": 49,
+        "blue_p4p_rank": null,
+        "blue_pre": 1450,
+        "red_delta": -39,
+        "red_p4p_rank": null,
+        "red_pre": 1543
+      },
       "finish_tier": "medium",
-      "form": null,
+      "form": {
+        "blue": [
+          {
+            "date": "2026-11-14",
+            "event": "UFC 334: Gane vs. Hokit",
+            "method": "U-DEC",
+            "opponent": "Melquizael Costa",
+            "opponent_id": "20bccc9bb4ceb23e",
+            "result": "loss",
+            "round": 3,
+            "time": "5:00"
+          },
+          {
+            "date": "2026-05-09",
+            "event": "UFC 328: Chimaev vs. Strickland",
+            "method": "SUB",
+            "opponent": "Jim Miller",
+            "opponent_id": "d1941565abf50b16",
+            "result": "loss",
+            "round": 1,
+            "time": "3:29"
+          },
+          {
+            "date": "2025-09-13",
+            "event": "Noche UFC: Lopes vs. Silva",
+            "method": "KO/TKO",
+            "opponent": "Rafa Garcia",
+            "opponent_id": "e132d47bd9efbbe0",
+            "result": "loss",
+            "round": 3,
+            "time": "2:27"
+          }
+        ],
+        "red": [
+          {
+            "date": "2026-10-03",
+            "event": "UFC 332: Silva vs. Wang",
+            "method": "KO/TKO",
+            "opponent": "Esteban Ribovics",
+            "opponent_id": "323d4ca260dfa0ba",
+            "result": "loss",
+            "round": 1,
+            "time": "4:08"
+          },
+          {
+            "date": "2026-07-11",
+            "event": "UFC 329: McGregor vs. Holloway 2",
+            "method": "KO/TKO",
+            "opponent": "Terrance McKinney",
+            "opponent_id": "809bd1a871491508",
+            "result": "win",
+            "round": 1,
+            "time": "4:59"
+          },
+          {
+            "date": "2026-05-09",
+            "event": "UFC 328: Chimaev vs. Strickland",
+            "method": "SUB",
+            "opponent": "Jeremy Stephens",
+            "opponent_id": "18968f97ad34f15c",
+            "result": "win",
+            "round": 1,
+            "time": "4:20"
+          }
+        ]
+      },
       "id": "fa2fca260beeb9c0-4",
       "red": "887961364be5ceb3",
-      "result": null,
+      "result": {
+        "method": "U-DEC",
+        "outcome": "win",
+        "round": 3,
+        "time": "5:00",
+        "winner": "7026eca45f65377b"
+      },
       "segment": "main",
       "tier_frozen_at": "2026-12-12T00:02:26Z",
       "title_fight": false,
@@ -55,12 +289,70 @@
     },
     {
       "blue": "54c2576b7f2f1f57",
-      "elo": null,
+      "elo": {
+        "blue_delta": -23,
+        "blue_p4p_rank": null,
+        "blue_pre": 1366,
+        "red_delta": 20,
+        "red_p4p_rank": null,
+        "red_pre": 1640
+      },
       "finish_tier": null,
-      "form": null,
+      "form": {
+        "blue": [
+          {
+            "date": "2025-08-12",
+            "event": "DWCS 9.1",
+            "method": "U-DEC",
+            "opponent": "Yuri Panferov",
+            "opponent_id": "36d811b015635b67",
+            "result": "loss",
+            "round": 3,
+            "time": "5:00"
+          }
+        ],
+        "red": [
+          {
+            "date": "2026-10-03",
+            "event": "UFC 332: Silva vs. Wang",
+            "method": "KO/TKO",
+            "opponent": "Andrey Pulyaev",
+            "opponent_id": "22e07d3da1aa3475",
+            "result": "win",
+            "round": 1,
+            "time": "1:15"
+          },
+          {
+            "date": "2026-07-11",
+            "event": "UFC 329: McGregor vs. Holloway 2",
+            "method": "KO/TKO",
+            "opponent": "Cesar Almeida",
+            "opponent_id": "64d47ef881a437a4",
+            "result": "win",
+            "round": 1,
+            "time": "4:44"
+          },
+          {
+            "date": "2026-02-28",
+            "event": "UFC Fight Night: Moreno vs. Kavanagh",
+            "method": "KO/TKO",
+            "opponent": "Wes Schultz",
+            "opponent_id": "b4443fae47e7eb9d",
+            "result": "win",
+            "round": 1,
+            "time": "2:30"
+          }
+        ]
+      },
       "id": "fa2fca260beeb9c0-5",
       "red": "fdd22e895a70e4a8",
-      "result": null,
+      "result": {
+        "method": "KO/TKO",
+        "outcome": "win",
+        "round": 1,
+        "time": "2:31",
+        "winner": "fdd22e895a70e4a8"
+      },
       "segment": "main",
       "tier_frozen_at": "2026-12-12T00:02:26Z",
       "title_fight": false,
@@ -68,12 +360,80 @@
     },
     {
       "blue": "d776b5814f2400b4",
-      "elo": null,
+      "elo": {
+        "blue_delta": 40,
+        "blue_p4p_rank": null,
+        "blue_pre": 1607,
+        "red_delta": -29,
+        "red_p4p_rank": null,
+        "red_pre": 1475
+      },
       "finish_tier": "low",
-      "form": null,
+      "form": {
+        "blue": [
+          {
+            "date": "2026-04-04",
+            "event": "UFC Fight Night: Moicano vs. Duncan",
+            "method": "KO/TKO",
+            "opponent": "Rafael Estevam",
+            "opponent_id": "83455a9d17f57dae",
+            "result": "win",
+            "round": 3,
+            "time": "1:44"
+          },
+          {
+            "date": "2025-11-15",
+            "event": "UFC 322: Della Maddalena vs. Makhachev",
+            "method": "U-DEC",
+            "opponent": "Malcolm Wellmaker",
+            "opponent_id": "2e45d08b3f2f02c8",
+            "result": "win",
+            "round": 3,
+            "time": "5:00"
+          }
+        ],
+        "red": [
+          {
+            "date": "2026-04-18",
+            "event": "UFC Fight Night: Burns vs. Malott",
+            "method": "U-DEC",
+            "opponent": "Charles Jourdain",
+            "opponent_id": "f1d64ae34e088832",
+            "result": "loss",
+            "round": 3,
+            "time": "5:00"
+          },
+          {
+            "date": "2025-07-19",
+            "event": "UFC 318: Holloway vs. Poirier 3",
+            "method": "U-DEC",
+            "opponent": "Vinicius Oliveira",
+            "opponent_id": "18d01f7f8338ae72",
+            "result": "loss",
+            "round": 3,
+            "time": "5:00"
+          },
+          {
+            "date": "2024-10-19",
+            "event": "UFC Fight Night: Hernandez vs. Pereira",
+            "method": "U-DEC",
+            "opponent": "Rob Font",
+            "opponent_id": "05339613bf8e9808",
+            "result": "loss",
+            "round": 3,
+            "time": "5:00"
+          }
+        ]
+      },
       "id": "fa2fca260beeb9c0-6",
       "red": "60425d07ef4b91a7",
-      "result": null,
+      "result": {
+        "method": "U-DEC",
+        "outcome": "win",
+        "round": 3,
+        "time": "5:00",
+        "winner": "d776b5814f2400b4"
+      },
       "segment": "prelims",
       "tier_frozen_at": "2026-12-12T00:02:26Z",
       "title_fight": false,
@@ -81,12 +441,90 @@
     },
     {
       "blue": "06626b6287e1ae1e",
-      "elo": null,
+      "elo": {
+        "blue_delta": 0,
+        "blue_p4p_rank": null,
+        "blue_pre": 1628,
+        "red_delta": 0,
+        "red_p4p_rank": null,
+        "red_pre": 1511
+      },
       "finish_tier": "high",
-      "form": null,
+      "form": {
+        "blue": [
+          {
+            "date": "2026-08-22",
+            "event": "UFC Fight Night: Hernandez vs. Rodrigues",
+            "method": "SUB",
+            "opponent": "Nasrat Haqparast",
+            "opponent_id": "b7b84ccd221be298",
+            "result": "win",
+            "round": 3,
+            "time": "4:59"
+          },
+          {
+            "date": "2026-04-11",
+            "event": "UFC 327: Prochazka vs. Ulberg",
+            "method": "M-DEC",
+            "opponent": "MarQuel Mederos",
+            "opponent_id": "e2be0c1a9b886d92",
+            "result": "draw",
+            "round": 3,
+            "time": "5:00"
+          },
+          {
+            "date": "2025-11-08",
+            "event": "UFC Fight Night: Bonfim vs. Brown",
+            "method": "KO/TKO",
+            "opponent": "Ismael Bonfim",
+            "opponent_id": "eb393afdbe3293d5",
+            "result": "win",
+            "round": 2,
+            "time": "4:30"
+          }
+        ],
+        "red": [
+          {
+            "date": "2026-07-18",
+            "event": "UFC Fight Night: Du Plessis vs. Usman",
+            "method": "SUB",
+            "opponent": "Mitch Ramirez",
+            "opponent_id": "e99eb0ef25885de5",
+            "result": "win",
+            "round": 1,
+            "time": "2:15"
+          },
+          {
+            "date": "2026-03-28",
+            "event": "UFC Fight Night: Adesanya vs. Pyfer",
+            "method": "KO/TKO",
+            "opponent": "Lance Gibson Jr.",
+            "opponent_id": "07bc580bdf3eb9c8",
+            "result": "loss",
+            "round": 1,
+            "time": "2:56"
+          },
+          {
+            "date": "2025-08-16",
+            "event": "UFC 319: Du Plessis vs. Chimaev",
+            "method": "KO/TKO",
+            "opponent": "Alexander Hernandez",
+            "opponent_id": "262a7d06203657e6",
+            "result": "loss",
+            "round": 1,
+            "time": "4:58"
+          }
+        ]
+      },
       "id": "fa2fca260beeb9c0-7",
       "red": "971246648e162f0d",
-      "result": null,
+      "result": {
+        "method": "CNC",
+        "outcome": "nc",
+        "round": 2,
+        "time": "1:28",
+        "winner": null
+      },
       "segment": "prelims",
       "tier_frozen_at": "2026-12-12T00:02:26Z",
       "title_fight": false,
@@ -94,12 +532,90 @@
     },
     {
       "blue": "8e6654e9f0461b8f",
-      "elo": null,
+      "elo": {
+        "blue_delta": 49,
+        "blue_p4p_rank": null,
+        "blue_pre": 1582,
+        "red_delta": -34,
+        "red_p4p_rank": null,
+        "red_pre": 1517
+      },
       "finish_tier": "low",
-      "form": null,
+      "form": {
+        "blue": [
+          {
+            "date": "2026-05-30",
+            "event": "UFC Fight Night: Song vs. Figueiredo",
+            "method": "KO/TKO",
+            "opponent": "Aoriqileng",
+            "opponent_id": "7d420039bbfe7c1a",
+            "result": "win",
+            "round": 2,
+            "time": "2:11"
+          },
+          {
+            "date": "2024-10-12",
+            "event": "UFC Fight Night: Royval vs. Taira",
+            "method": "U-DEC",
+            "opponent": "Dan Argueta",
+            "opponent_id": "e4ba58725825412d",
+            "result": "win",
+            "round": 3,
+            "time": "5:00"
+          },
+          {
+            "date": "2024-08-20",
+            "event": "DWCS 8.2",
+            "method": "SUB",
+            "opponent": "Billy Brand",
+            "opponent_id": "edae6db2b3453632",
+            "result": "win",
+            "round": 1,
+            "time": "3:09"
+          }
+        ],
+        "red": [
+          {
+            "date": "2025-10-04",
+            "event": "UFC 320: Ankalaev vs. Pereira 2",
+            "method": "U-DEC",
+            "opponent": "Farid Basharat",
+            "opponent_id": "a09ed60aa67a3f67",
+            "result": "loss",
+            "round": 3,
+            "time": "5:00"
+          },
+          {
+            "date": "2025-04-26",
+            "event": "UFC Fight Night: Machado Garry vs. Prates",
+            "method": "S-DEC",
+            "opponent": "John Castaneda",
+            "opponent_id": "5fa2974cbd18e05c",
+            "result": "win",
+            "round": 3,
+            "time": "5:00"
+          },
+          {
+            "date": "2024-08-10",
+            "event": "UFC Fight Night: Tybura vs. Spivac 2",
+            "method": "U-DEC",
+            "opponent": "Quang Le",
+            "opponent_id": "32feae6d9a1e5047",
+            "result": "win",
+            "round": 3,
+            "time": "5:00"
+          }
+        ]
+      },
       "id": "fa2fca260beeb9c0-8",
       "red": "45f0cc9d18f35137",
-      "result": null,
+      "result": {
+        "method": "SUB",
+        "outcome": "win",
+        "round": 2,
+        "time": "1:36",
+        "winner": "8e6654e9f0461b8f"
+      },
       "segment": "prelims",
       "tier_frozen_at": "2026-12-12T00:02:26Z",
       "title_fight": false,
@@ -107,12 +623,70 @@
     },
     {
       "blue": "c15fa95b9a12fde4",
-      "elo": null,
+      "elo": {
+        "blue_delta": 66,
+        "blue_p4p_rank": null,
+        "blue_pre": 1374,
+        "red_delta": -92,
+        "red_p4p_rank": null,
+        "red_pre": 1510
+      },
       "finish_tier": null,
-      "form": null,
+      "form": {
+        "blue": [
+          {
+            "date": "2026-06-06",
+            "event": "UFC Fight Night: Muhammad vs. Bonfim",
+            "method": "KO/TKO",
+            "opponent": "Iwo Baraniewski",
+            "opponent_id": "1c23ec2f1b71be40",
+            "result": "loss",
+            "round": 1,
+            "time": "1:25"
+          },
+          {
+            "date": "2026-05-02",
+            "event": "UFC Fight Night: Della Maddalena vs. Prates",
+            "method": "KO/TKO",
+            "opponent": "Kevin Christian",
+            "opponent_id": "7e9b36a9847db116",
+            "result": "win",
+            "round": 1,
+            "time": "2:42"
+          },
+          {
+            "date": "2026-01-31",
+            "event": "UFC 325: Volkanovski vs. Lopes 2",
+            "method": "SUB",
+            "opponent": "Billy Elekana",
+            "opponent_id": "07a74004d964c7f4",
+            "result": "loss",
+            "round": 2,
+            "time": "3:18"
+          }
+        ],
+        "red": [
+          {
+            "date": "2026-09-08",
+            "event": "DWCS 10.5",
+            "method": "KO/TKO",
+            "opponent": "Arlind Berisha",
+            "opponent_id": "364e7a7a1ea5e200",
+            "result": "win",
+            "round": 1,
+            "time": "4:41"
+          }
+        ]
+      },
       "id": "fa2fca260beeb9c0-9",
       "red": "15b1f83a90302adf",
-      "result": null,
+      "result": {
+        "method": "KO/TKO",
+        "outcome": "win",
+        "round": 1,
+        "time": "3:54",
+        "winner": "c15fa95b9a12fde4"
+      },
       "segment": "prelims",
       "tier_frozen_at": "2026-12-12T00:02:26Z",
       "title_fight": false,
@@ -120,12 +694,80 @@
     },
     {
       "blue": "ca80d72da81d7224",
-      "elo": null,
+      "elo": {
+        "blue_delta": 55,
+        "blue_p4p_rank": null,
+        "blue_pre": 1564,
+        "red_delta": -46,
+        "red_p4p_rank": null,
+        "red_pre": 1521
+      },
       "finish_tier": "low",
-      "form": null,
+      "form": {
+        "blue": [
+          {
+            "date": "2026-04-25",
+            "event": "UFC Fight Night: Sterling vs. Zalal",
+            "method": "U-DEC",
+            "opponent": "Mayra Bueno Silva",
+            "opponent_id": "cc8c623cca88f54f",
+            "result": "win",
+            "round": 3,
+            "time": "5:00"
+          },
+          {
+            "date": "2025-09-27",
+            "event": "UFC Fight Night: Ulberg vs. Reyes",
+            "method": "U-DEC",
+            "opponent": "Luana Carolina",
+            "opponent_id": "528b071cf3da7c56",
+            "result": "win",
+            "round": 3,
+            "time": "5:00"
+          }
+        ],
+        "red": [
+          {
+            "date": "2026-05-16",
+            "event": "UFC Fight Night: Allen vs. Costa",
+            "method": "U-DEC",
+            "opponent": "Ketlen Vieira",
+            "opponent_id": "b9706f80d005036c",
+            "result": "loss",
+            "round": 3,
+            "time": "5:00"
+          },
+          {
+            "date": "2025-11-08",
+            "event": "UFC Fight Night: Bonfim vs. Brown",
+            "method": "U-DEC",
+            "opponent": "Mayra Bueno Silva",
+            "opponent_id": "cc8c623cca88f54f",
+            "result": "win",
+            "round": 3,
+            "time": "5:00"
+          },
+          {
+            "date": "2025-02-15",
+            "event": "UFC Fight Night: Cannonier vs. Rodrigues",
+            "method": "U-DEC",
+            "opponent": "Julia Avila",
+            "opponent_id": "86d9dbe1bfcbade7",
+            "result": "win",
+            "round": 3,
+            "time": "5:00"
+          }
+        ]
+      },
       "id": "fa2fca260beeb9c0-10",
       "red": "e3964ece586e0635",
-      "result": null,
+      "result": {
+        "method": "SUB",
+        "outcome": "win",
+        "round": 2,
+        "time": "2:20",
+        "winner": "ca80d72da81d7224"
+      },
       "segment": "early_prelims",
       "tier_frozen_at": "2026-12-12T00:02:26Z",
       "title_fight": false,
@@ -133,12 +775,90 @@
     },
     {
       "blue": "450bcab0968562c4",
-      "elo": null,
+      "elo": {
+        "blue_delta": 6,
+        "blue_p4p_rank": null,
+        "blue_pre": 1411,
+        "red_delta": -6,
+        "red_p4p_rank": null,
+        "red_pre": 1379
+      },
       "finish_tier": "high",
-      "form": null,
+      "form": {
+        "blue": [
+          {
+            "date": "2026-06-06",
+            "event": "UFC Fight Night: Muhammad vs. Bonfim",
+            "method": "U-DEC",
+            "opponent": "Marcus McGhee",
+            "opponent_id": "c0ac37a4a1133da9",
+            "result": "loss",
+            "round": 3,
+            "time": "5:00"
+          },
+          {
+            "date": "2026-04-18",
+            "event": "UFC Fight Night: Burns vs. Malott",
+            "method": "KO/TKO",
+            "opponent": "Jamie Siraj",
+            "opponent_id": "e6679e38e7fab7a8",
+            "result": "win",
+            "round": 1,
+            "time": "2:43"
+          },
+          {
+            "date": "2025-08-02",
+            "event": "UFC Fight Night: Taira vs. Park",
+            "method": "SUB",
+            "opponent": "Austin Bashi",
+            "opponent_id": "d3f89fa685bd8420",
+            "result": "loss",
+            "round": 1,
+            "time": "3:39"
+          }
+        ],
+        "red": [
+          {
+            "date": "2026-10-10",
+            "event": "UFC Fight Night: Allen vs. Duncan",
+            "method": "KO/TKO",
+            "opponent": "Otari Tanzilovi",
+            "opponent_id": "b9124c308671e303",
+            "result": "loss",
+            "round": 2,
+            "time": "2:39"
+          },
+          {
+            "date": "2026-05-16",
+            "event": "UFC Fight Night: Allen vs. Costa",
+            "method": "SUB",
+            "opponent": "Juan Diaz",
+            "opponent_id": "74939a16c7b56f33",
+            "result": "loss",
+            "round": 2,
+            "time": "4:08"
+          },
+          {
+            "date": "2025-11-15",
+            "event": "UFC 322: Della Maddalena vs. Makhachev",
+            "method": "U-DEC",
+            "opponent": "Ethyn Ewing",
+            "opponent_id": "d776b5814f2400b4",
+            "result": "loss",
+            "round": 3,
+            "time": "5:00"
+          }
+        ]
+      },
       "id": "fa2fca260beeb9c0-11",
       "red": "2e45d08b3f2f02c8",
-      "result": null,
+      "result": {
+        "method": "S-DEC",
+        "outcome": "win",
+        "round": 3,
+        "time": "5:00",
+        "winner": "450bcab0968562c4"
+      },
       "segment": "early_prelims",
       "tier_frozen_at": "2026-12-12T00:02:26Z",
       "title_fight": false,
@@ -146,12 +866,90 @@
     },
     {
       "blue": "cfbb3edab781dfd2",
-      "elo": null,
+      "elo": {
+        "blue_delta": -61,
+        "blue_p4p_rank": null,
+        "blue_pre": 1492,
+        "red_delta": 34,
+        "red_p4p_rank": null,
+        "red_pre": 1485
+      },
       "finish_tier": "low",
-      "form": null,
+      "form": {
+        "blue": [
+          {
+            "date": "2026-08-22",
+            "event": "UFC Fight Night: Hernandez vs. Rodrigues",
+            "method": "KO/TKO",
+            "opponent": "Elise Reed",
+            "opponent_id": "ac7c765882f2c68c",
+            "result": "win",
+            "round": 3,
+            "time": "1:42"
+          },
+          {
+            "date": "2026-03-21",
+            "event": "UFC Fight Night: Evloev vs. Murphy",
+            "method": "KO/TKO",
+            "opponent": "Ravena Oliveira",
+            "opponent_id": "4948e412fa6ab67d",
+            "result": "win",
+            "round": 2,
+            "time": "1:17"
+          },
+          {
+            "date": "2025-09-09",
+            "event": "DWCS 9.5",
+            "method": "U-DEC",
+            "opponent": "Carol Foro",
+            "opponent_id": "77ba5b2939c4018b",
+            "result": "loss",
+            "round": 3,
+            "time": "5:00"
+          }
+        ],
+        "red": [
+          {
+            "date": "2026-05-30",
+            "event": "UFC Fight Night: Song vs. Figueiredo",
+            "method": "U-DEC",
+            "opponent": "Xiong Jingnan",
+            "opponent_id": "2cdb479a0ef0ee1d",
+            "result": "win",
+            "round": 3,
+            "time": "5:00"
+          },
+          {
+            "date": "2025-11-15",
+            "event": "UFC 322: Della Maddalena vs. Makhachev",
+            "method": "U-DEC",
+            "opponent": "Fatima Kline",
+            "opponent_id": "745fa7b605f8e2da",
+            "result": "loss",
+            "round": 3,
+            "time": "5:00"
+          },
+          {
+            "date": "2025-08-09",
+            "event": "UFC Fight Night: Dolidze vs. Hernandez",
+            "method": "U-DEC",
+            "opponent": "Iasmin Lucindo",
+            "opponent_id": "abcf2cc6efc42031",
+            "result": "loss",
+            "round": 3,
+            "time": "5:00"
+          }
+        ]
+      },
       "id": "fa2fca260beeb9c0-12",
       "red": "f0feeb2192937424",
-      "result": null,
+      "result": {
+        "method": "U-DEC",
+        "outcome": "win",
+        "round": 3,
+        "time": "5:00",
+        "winner": "f0feeb2192937424"
+      },
       "segment": "early_prelims",
       "tier_frozen_at": "2026-12-12T00:02:26Z",
       "title_fight": false,
@@ -159,12 +957,60 @@
     },
     {
       "blue": "bf60dd3256801649",
-      "elo": null,
+      "elo": {
+        "blue_delta": -53,
+        "blue_p4p_rank": null,
+        "blue_pre": 1381,
+        "red_delta": 50,
+        "red_p4p_rank": null,
+        "red_pre": 1454
+      },
       "finish_tier": null,
-      "form": null,
+      "form": {
+        "blue": [
+          {
+            "date": "2026-08-29",
+            "event": "UFC Fight Night: Nurmagomedov vs. Song",
+            "method": "KO/TKO",
+            "opponent": "Bilal Hasan",
+            "opponent_id": "5182316da3c1d891",
+            "result": "loss",
+            "round": 2,
+            "time": "2:28"
+          }
+        ],
+        "red": [
+          {
+            "date": "2026-10-06",
+            "event": "DWCS 10.9",
+            "method": "SUB",
+            "opponent": "Alexander Chavez",
+            "opponent_id": "8c86155e6f380129",
+            "result": "win",
+            "round": 1,
+            "time": "3:37"
+          },
+          {
+            "date": "2025-10-07",
+            "event": "DWCS 9.9",
+            "method": "KO/TKO",
+            "opponent": "Imanol Rodriguez",
+            "opponent_id": "6e8349a0a0476d60",
+            "result": "loss",
+            "round": 1,
+            "time": "2:12"
+          }
+        ]
+      },
       "id": "fa2fca260beeb9c0-13",
       "red": "b4ebc1539a08054b",
-      "result": null,
+      "result": {
+        "method": "U-DEC",
+        "outcome": "win",
+        "round": 3,
+        "time": "5:00",
+        "winner": "b4ebc1539a08054b"
+      },
       "segment": "early_prelims",
       "tier_frozen_at": "2026-12-12T00:02:26Z",
       "title_fight": false,
@@ -175,5 +1021,5 @@
   "location": "Las Vegas, Nevada, USA",
   "name": "UFC 335: Oliveira vs. Lopes",
   "slug": "ufc-335-oliveira-vs-lopes",
-  "status": "upcoming"
+  "status": "completed"
 }
