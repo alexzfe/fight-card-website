@@ -9,7 +9,7 @@
       "id": "18944a1a6ac1becf-1",
       "red": "17734443a833cdf7",
       "result": null,
-      "segment": null,
+      "segment": "main",
       "tier_frozen_at": null,
       "title_fight": false,
       "weight_class": "Lightweight"
@@ -22,7 +22,7 @@
       "id": "18944a1a6ac1becf-2",
       "red": "ef5dcb10d2bd4b0f",
       "result": null,
-      "segment": null,
+      "segment": "main",
       "tier_frozen_at": null,
       "title_fight": false,
       "weight_class": "Light Heavyweight"
@@ -35,7 +35,7 @@
       "id": "18944a1a6ac1becf-3",
       "red": "6eedb757f13b9978",
       "result": null,
-      "segment": null,
+      "segment": "main",
       "tier_frozen_at": null,
       "title_fight": false,
       "weight_class": "Featherweight"
@@ -48,7 +48,7 @@
       "id": "18944a1a6ac1becf-4",
       "red": "7facc9c45d792985",
       "result": null,
-      "segment": null,
+      "segment": "main",
       "tier_frozen_at": null,
       "title_fight": false,
       "weight_class": "Featherweight"
@@ -61,7 +61,7 @@
       "id": "18944a1a6ac1becf-5",
       "red": "122ae3b34275fbb2",
       "result": null,
-      "segment": null,
+      "segment": "main",
       "tier_frozen_at": null,
       "title_fight": false,
       "weight_class": "Featherweight"
@@ -74,7 +74,7 @@
       "id": "18944a1a6ac1becf-6",
       "red": "9f8bd85aaeec2f56",
       "result": null,
-      "segment": null,
+      "segment": "main",
       "tier_frozen_at": null,
       "title_fight": false,
       "weight_class": "Bantamweight"
@@ -87,7 +87,7 @@
       "id": "18944a1a6ac1becf-7",
       "red": "c14a683dac2ebc4c",
       "result": null,
-      "segment": null,
+      "segment": "prelims",
       "tier_frozen_at": null,
       "title_fight": false,
       "weight_class": "Flyweight"
@@ -113,7 +113,7 @@
       "id": "18944a1a6ac1becf-9",
       "red": "f782f953bfe7b5f2",
       "result": null,
-      "segment": null,
+      "segment": "prelims",
       "tier_frozen_at": null,
       "title_fight": false,
       "weight_class": "Welterweight"

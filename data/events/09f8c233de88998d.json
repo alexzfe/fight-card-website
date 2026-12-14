@@ -9,7 +9,7 @@
       "id": "09f8c233de88998d-1",
       "red": "c1085e1701b13eca",
       "result": null,
-      "segment": null,
+      "segment": "main",
       "tier_frozen_at": null,
       "title_fight": false,
       "weight_class": "Middleweight"
@@ -22,7 +22,7 @@
       "id": "09f8c233de88998d-2",
       "red": "d8c7c61b176e3994",
       "result": null,
-      "segment": null,
+      "segment": "main",
       "tier_frozen_at": null,
       "title_fight": false,
       "weight_class": "Bantamweight"
@@ -35,7 +35,7 @@
       "id": "09f8c233de88998d-3",
       "red": "182a73d5b4e57871",
       "result": null,
-      "segment": null,
+      "segment": "main",
       "tier_frozen_at": null,
       "title_fight": false,
       "weight_class": "Heavyweight"
@@ -48,7 +48,7 @@
       "id": "09f8c233de88998d-4",
       "red": "00b8dd0fbe2fbfd9",
       "result": null,
-      "segment": null,
+      "segment": "main",
       "tier_frozen_at": null,
       "title_fight": false,
       "weight_class": "Featherweight"
@@ -61,7 +61,7 @@
       "id": "09f8c233de88998d-5",
       "red": "0be6776db31d98ec",
       "result": null,
-      "segment": null,
+      "segment": "main",
       "tier_frozen_at": null,
       "title_fight": false,
       "weight_class": "Flyweight"
@@ -74,7 +74,7 @@
       "id": "09f8c233de88998d-6",
       "red": "41523699f37d400c",
       "result": null,
-      "segment": null,
+      "segment": "main",
       "tier_frozen_at": null,
       "title_fight": false,
       "weight_class": "Featherweight"
@@ -87,7 +87,7 @@
       "id": "09f8c233de88998d-7",
       "red": "084532da3d25f3b8",
       "result": null,
-      "segment": null,
+      "segment": "prelims",
       "tier_frozen_at": null,
       "title_fight": false,
       "weight_class": "Middleweight"

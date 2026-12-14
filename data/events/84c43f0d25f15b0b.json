@@ -9,7 +9,7 @@
       "id": "84c43f0d25f15b0b-1",
       "red": "0d8011111be000b2",
       "result": null,
-      "segment": null,
+      "segment": "main",
       "tier_frozen_at": null,
       "title_fight": true,
       "weight_class": "Middleweight"
@@ -22,7 +22,7 @@
       "id": "84c43f0d25f15b0b-2",
       "red": "47b9e0e7703a4868",
       "result": null,
-      "segment": null,
+      "segment": "main",
       "tier_frozen_at": null,
       "title_fight": false,
       "weight_class": "Welterweight"
