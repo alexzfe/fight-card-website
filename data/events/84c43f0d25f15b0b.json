@@ -26,6 +26,19 @@
       "tier_frozen_at": null,
       "title_fight": false,
       "weight_class": "Welterweight"
+    },
+    {
+      "blue": "05339613bf8e9808",
+      "elo": null,
+      "finish_tier": "low",
+      "form": null,
+      "id": "84c43f0d25f15b0b-3",
+      "red": "f1d64ae34e088832",
+      "result": null,
+      "segment": "main",
+      "tier_frozen_at": null,
+      "title_fight": false,
+      "weight_class": "Bantamweight"
     }
   ],
   "id": "84c43f0d25f15b0b",

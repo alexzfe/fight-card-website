@@ -217,7 +217,7 @@
   "0232cabbc30a2372": {
     "best_win": {
       "date": "2022-06-18",
-      "elo": 1503,
+      "elo": 1504,
       "opponent": "Tony Kelley",
       "opponent_id": "1a08b01fdabb6ae2"
     },
@@ -278,7 +278,7 @@
     "best_win": null,
     "details_fetched_at": "2026-11-25T06:00:07Z",
     "dob": "1995-01-25",
-    "elo": 1356,
+    "elo": 1357,
     "elo_inactive": false,
     "elo_peak": null,
     "elo_provisional": true,
@@ -536,6 +536,66 @@
       "l": 0,
       "nc": 0,
       "w": 9
+    },
+    "stance": "Orthodox"
+  },
+  "05339613bf8e9808": {
+    "best_win": {
+      "date": "2024-10-19",
+      "elo": 1634,
+      "opponent": "Kyler Phillips",
+      "opponent_id": "60425d07ef4b91a7"
+    },
+    "details_fetched_at": "2026-12-16T06:00:04Z",
+    "dob": "1987-06-25",
+    "elo": 1486,
+    "elo_inactive": false,
+    "elo_peak": 1667,
+    "elo_provisional": false,
+    "height_in": 68.0,
+    "id": "05339613bf8e9808",
+    "image": "images/05339613bf8e9808.webp",
+    "name": "Rob Font",
+    "nickname": null,
+    "p4p_rank": null,
+    "reach_in": 71.0,
+    "recent_fights": [
+      {
+        "date": "2026-03-07",
+        "event": "UFC 326: Holloway vs. Oliveira 2",
+        "method": "U-DEC",
+        "opponent": "Raul Rosas Jr.",
+        "opponent_id": "fe2babf95de24fb1",
+        "result": "loss",
+        "round": 3,
+        "time": "5:00"
+      },
+      {
+        "date": "2025-09-13",
+        "event": "Noche UFC: Lopes vs. Silva",
+        "method": "U-DEC",
+        "opponent": "David Martinez",
+        "opponent_id": "9a97acbfd5a08bfa",
+        "result": "loss",
+        "round": 3,
+        "time": "5:00"
+      },
+      {
+        "date": "2025-02-22",
+        "event": "UFC Fight Night: Cejudo vs. Song",
+        "method": "S-DEC",
+        "opponent": "Jean Matsumoto",
+        "opponent_id": "ffd3224638c01b57",
+        "result": "win",
+        "round": 3,
+        "time": "5:00"
+      }
+    ],
+    "record": {
+      "d": 0,
+      "l": 10,
+      "nc": 0,
+      "w": 22
     },
     "stance": "Orthodox"
   },
@@ -3810,7 +3870,7 @@
     "dob": "1991-02-27",
     "elo": 1534,
     "elo_inactive": false,
-    "elo_peak": 1596,
+    "elo_peak": 1597,
     "elo_provisional": false,
     "height_in": 70.0,
     "id": "285ae0b4a68221f4",
@@ -4547,7 +4607,7 @@
   "2f815ed5f8278ba6": {
     "best_win": {
       "date": "2026-01-24",
-      "elo": 1499,
+      "elo": 1500,
       "opponent": "Andrey Pulyaev",
       "opponent_id": "22e07d3da1aa3475"
     },
@@ -6348,7 +6408,7 @@
     },
     "details_fetched_at": "2026-12-05T19:17:04Z",
     "dob": "2000-06-10",
-    "elo": 1648,
+    "elo": 1647,
     "elo_inactive": false,
     "elo_peak": 1648,
     "elo_provisional": false,
@@ -6907,7 +6967,7 @@
   "4dcfb28c011c11b2": {
     "best_win": {
       "date": "2022-02-26",
-      "elo": 1481,
+      "elo": 1482,
       "opponent": "Misha Cirkunov",
       "opponent_id": "67f272324a030d00"
     },
@@ -9890,7 +9950,7 @@
     "dob": "1997-04-22",
     "elo": 1543,
     "elo_inactive": false,
-    "elo_peak": 1543,
+    "elo_peak": 1544,
     "elo_provisional": false,
     "height_in": 74.0,
     "id": "709fadb644ee3f51",
@@ -10393,7 +10453,7 @@
     },
     "details_fetched_at": "2026-11-15T04:17:03Z",
     "dob": "1992-06-02",
-    "elo": 1580,
+    "elo": 1579,
     "elo_inactive": false,
     "elo_peak": null,
     "elo_provisional": false,
@@ -14187,7 +14247,7 @@
   "a44020ea2e8cd026": {
     "best_win": {
       "date": "2025-06-07",
-      "elo": 1449,
+      "elo": 1450,
       "opponent": "Jeka Saragih",
       "opponent_id": "57186c150c645200"
     },
@@ -17608,7 +17668,7 @@
     },
     "details_fetched_at": "2026-11-21T21:17:04Z",
     "dob": "1989-07-31",
-    "elo": 1616,
+    "elo": 1615,
     "elo_inactive": false,
     "elo_peak": 1759,
     "elo_provisional": false,
@@ -17722,7 +17782,7 @@
   "cc1a8b4b38b92c6d": {
     "best_win": {
       "date": "2025-05-03",
-      "elo": 1591,
+      "elo": 1592,
       "opponent": "Daniel Marcos",
       "opponent_id": "850266b3dc4e506e"
     },
@@ -18593,7 +18653,7 @@
     },
     "details_fetched_at": "2026-10-25T18:18:58Z",
     "dob": null,
-    "elo": 1759,
+    "elo": 1758,
     "elo_inactive": false,
     "elo_peak": 1763,
     "elo_provisional": false,
@@ -19193,7 +19253,7 @@
     },
     "details_fetched_at": "2026-10-28T08:08:48Z",
     "dob": "1991-11-07",
-    "elo": 1695,
+    "elo": 1694,
     "elo_inactive": false,
     "elo_peak": 1699,
     "elo_provisional": false,
@@ -19433,7 +19493,7 @@
     },
     "details_fetched_at": "2026-10-28T08:08:48Z",
     "dob": "1998-10-01",
-    "elo": 1410,
+    "elo": 1411,
     "elo_inactive": false,
     "elo_peak": null,
     "elo_provisional": true,
@@ -20063,7 +20123,7 @@
     },
     "details_fetched_at": "2026-10-28T08:08:48Z",
     "dob": "1998-07-05",
-    "elo": 1393,
+    "elo": 1394,
     "elo_inactive": false,
     "elo_peak": null,
     "elo_provisional": false,
@@ -20402,7 +20462,7 @@
   "e872e9a9a902c045": {
     "best_win": {
       "date": "2020-11-21",
-      "elo": 1620,
+      "elo": 1621,
       "opponent": "Cynthia Calvillo",
       "opponent_id": "98215d037be5bcb7"
     },
@@ -20410,7 +20470,7 @@
     "dob": "1988-12-28",
     "elo": 1550,
     "elo_inactive": false,
-    "elo_peak": 1665,
+    "elo_peak": 1666,
     "elo_provisional": false,
     "height_in": 69.0,
     "id": "e872e9a9a902c045",
@@ -21453,7 +21513,7 @@
     },
     "details_fetched_at": "2026-10-25T18:18:58Z",
     "dob": null,
-    "elo": 1601,
+    "elo": 1600,
     "elo_inactive": false,
     "elo_peak": 1606,
     "elo_provisional": false,
@@ -21511,7 +21571,7 @@
       "opponent": "Davey Grant",
       "opponent_id": "113df4fde64735c6"
     },
-    "details_fetched_at": "2026-10-28T08:08:48Z",
+    "details_fetched_at": "2026-12-16T06:00:04Z",
     "dob": "1995-11-27",
     "elo": 1544,
     "elo_inactive": false,
