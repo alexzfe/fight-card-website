@@ -58,7 +58,7 @@
     },
     {
       "division": "Heavyweight",
-      "elo": 1725,
+      "elo": 1724,
       "id": "787bb1f087ccff8a",
       "name": "Ciryl Gane",
       "p4p_rank": 7,
@@ -74,7 +74,7 @@
     },
     {
       "division": "Featherweight",
-      "elo": 1719,
+      "elo": 1718,
       "id": "e1248941344b3288",
       "name": "Alexander Volkanovski",
       "p4p_rank": 9,
@@ -130,7 +130,7 @@
     },
     {
       "division": "Heavyweight",
-      "elo": 1708,
+      "elo": 1707,
       "id": "e5549c82bfb5582d",
       "name": "Alex Pereira",
       "p4p_rank": null,
@@ -506,7 +506,7 @@
     },
     {
       "division": "Light Heavyweight",
-      "elo": 1646,
+      "elo": 1645,
       "id": "95aff2fd8d09a5f0",
       "name": "Abdul Rakhman Yakhyaev",
       "p4p_rank": null,
@@ -994,7 +994,7 @@
     },
     {
       "division": "Heavyweight",
-      "elo": 1602,
+      "elo": 1601,
       "id": "b34976c022b24568",
       "name": "Anthony Wint",
       "p4p_rank": null,
@@ -1882,7 +1882,7 @@
     },
     {
       "division": "Flyweight",
-      "elo": 1539,
+      "elo": 1538,
       "id": "6e15f63b6c2e2c15",
       "name": "Brandon Royval",
       "p4p_rank": null,
@@ -3434,7 +3434,7 @@
     },
     {
       "division": "Lightweight",
-      "elo": 1459,
+      "elo": 1460,
       "id": "72f890c5d421e705",
       "name": "Matheus Camilo",
       "p4p_rank": null,
@@ -3618,7 +3618,7 @@
     },
     {
       "division": "Bantamweight",
-      "elo": 1446,
+      "elo": 1447,
       "id": "a54660deb6a8489c",
       "name": "Muin Gafurov",
       "p4p_rank": null,
@@ -3706,7 +3706,7 @@
     },
     {
       "division": "Bantamweight",
-      "elo": 1442,
+      "elo": 1443,
       "id": "b9124c308671e303",
       "name": "Otari Tanzilovi",
       "p4p_rank": null,
@@ -3914,7 +3914,7 @@
     },
     {
       "division": "Featherweight",
-      "elo": 1427,
+      "elo": 1428,
       "id": "fb37795db81f93f3",
       "name": "Bogdan Grad",
       "p4p_rank": null,
@@ -3922,7 +3922,7 @@
     },
     {
       "division": "Middleweight",
-      "elo": 1426,
+      "elo": 1427,
       "id": "48e43b65f7838878",
       "name": "Modestino Rodrigues",
       "p4p_rank": null,
@@ -4410,7 +4410,7 @@
     },
     {
       "division": "Middleweight",
-      "elo": 1384,
+      "elo": 1385,
       "id": "e6666480a830f764",
       "name": "YiSak Lee",
       "p4p_rank": null,
@@ -4578,7 +4578,7 @@
     },
     {
       "division": "Light Heavyweight",
-      "elo": 1371,
+      "elo": 1372,
       "id": "057a241e4ba90c4d",
       "name": "Ivan Gnizditskiy",
       "p4p_rank": null,
@@ -4810,7 +4810,7 @@
     },
     {
       "division": "Middleweight",
-      "elo": 1352,
+      "elo": 1353,
       "id": "7eaa5e31c2dd86aa",
       "name": "Nick Klein",
       "p4p_rank": null,
@@ -4874,7 +4874,7 @@
     },
     {
       "division": "Women's Strawweight",
-      "elo": 1346,
+      "elo": 1347,
       "id": "9673a497a9da119a",
       "name": "Polyana Viana",
       "p4p_rank": null,
@@ -5098,7 +5098,7 @@
     },
     {
       "division": "Middleweight",
-      "elo": 1319,
+      "elo": 1320,
       "id": "cd0dfd9846bd03b9",
       "name": "Julien Leblanc",
       "p4p_rank": null,
@@ -5225,7 +5225,7 @@
       "provisional": false
     }
   ],
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-17",
   "p4p": {
     "men": [
       {
@@ -5278,7 +5278,7 @@
       },
       {
         "division": "Heavyweight",
-        "elo": 1725,
+        "elo": 1724,
         "id": "787bb1f087ccff8a",
         "image": "images/787bb1f087ccff8a.webp",
         "name": "Ciryl Gane",
@@ -5294,7 +5294,7 @@
       },
       {
         "division": "Featherweight",
-        "elo": 1719,
+        "elo": 1718,
         "id": "e1248941344b3288",
         "image": "images/e1248941344b3288.webp",
         "name": "Alexander Volkanovski",

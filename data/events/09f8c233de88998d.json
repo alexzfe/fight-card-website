@@ -91,6 +91,19 @@
       "tier_frozen_at": null,
       "title_fight": false,
       "weight_class": "Middleweight"
+    },
+    {
+      "blue": "2997e7fe3c9d3d4a",
+      "elo": null,
+      "finish_tier": "low",
+      "form": null,
+      "id": "09f8c233de88998d-8",
+      "red": "34ff304266360297",
+      "result": null,
+      "segment": "main",
+      "tier_frozen_at": null,
+      "title_fight": false,
+      "weight_class": "Women's Flyweight"
     }
   ],
   "id": "09f8c233de88998d",

@@ -143,6 +143,19 @@
       "tier_frozen_at": null,
       "title_fight": false,
       "weight_class": "Women's Bantamweight"
+    },
+    {
+      "blue": "e564146b9cf6dbef",
+      "elo": null,
+      "finish_tier": null,
+      "form": null,
+      "id": "16044bd8762cf794-12",
+      "red": "30b7ef4026bd7c15",
+      "result": null,
+      "segment": null,
+      "tier_frozen_at": null,
+      "title_fight": false,
+      "weight_class": "Light Heavyweight"
     }
   ],
   "id": "16044bd8762cf794",

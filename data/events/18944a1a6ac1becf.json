@@ -117,6 +117,45 @@
       "tier_frozen_at": null,
       "title_fight": false,
       "weight_class": "Welterweight"
+    },
+    {
+      "blue": "70e1f8a821b72c8b",
+      "elo": null,
+      "finish_tier": "high",
+      "form": null,
+      "id": "18944a1a6ac1becf-10",
+      "red": "476fe566d2df676e",
+      "result": null,
+      "segment": "prelims",
+      "tier_frozen_at": null,
+      "title_fight": false,
+      "weight_class": "Light Heavyweight"
+    },
+    {
+      "blue": "68d35296f566792b",
+      "elo": null,
+      "finish_tier": "medium",
+      "form": null,
+      "id": "18944a1a6ac1becf-11",
+      "red": "eabece0edc2d62ca",
+      "result": null,
+      "segment": "prelims",
+      "tier_frozen_at": null,
+      "title_fight": false,
+      "weight_class": "Women's Bantamweight"
+    },
+    {
+      "blue": "93666034ca7c65be",
+      "elo": null,
+      "finish_tier": null,
+      "form": null,
+      "id": "18944a1a6ac1becf-12",
+      "red": "3261aa79bf6caa64",
+      "result": null,
+      "segment": null,
+      "tier_frozen_at": null,
+      "title_fight": false,
+      "weight_class": "Middleweight"
     }
   ],
   "id": "18944a1a6ac1becf",
