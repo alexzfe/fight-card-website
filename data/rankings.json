@@ -226,7 +226,7 @@
     },
     {
       "division": "Welterweight",
-      "elo": 1688,
+      "elo": 1687,
       "id": "01641ba5df0c69b0",
       "name": "Gabriel Bonfim",
       "p4p_rank": null,
@@ -234,7 +234,7 @@
     },
     {
       "division": "Featherweight",
-      "elo": 1687,
+      "elo": 1686,
       "id": "239d8e5359022f3b",
       "name": "Kevin Vallejos",
       "p4p_rank": null,
@@ -498,7 +498,7 @@
     },
     {
       "division": "Women's Strawweight",
-      "elo": 1646,
+      "elo": 1645,
       "id": "cffb87059e645bd1",
       "name": "Denise Gomes",
       "p4p_rank": 6,
@@ -810,7 +810,7 @@
     },
     {
       "division": "Lightweight",
-      "elo": 1616,
+      "elo": 1615,
       "id": "c2299ec916bc7c56",
       "name": "Benoit Saint Denis",
       "p4p_rank": null,
@@ -962,7 +962,7 @@
     },
     {
       "division": "Heavyweight",
-      "elo": 1604,
+      "elo": 1603,
       "id": "d0fd0d9ee560dae7",
       "name": "Brando Pericic",
       "p4p_rank": null,
@@ -1018,7 +1018,7 @@
     },
     {
       "division": "Heavyweight",
-      "elo": 1598,
+      "elo": 1597,
       "id": "739fd4fbb5d862f4",
       "name": "Rizvan Kuniev",
       "p4p_rank": null,
@@ -1826,7 +1826,7 @@
     },
     {
       "division": "Featherweight",
-      "elo": 1542,
+      "elo": 1541,
       "id": "4682bc59d5f55145",
       "name": "Sean Woodson",
       "p4p_rank": null,
@@ -3018,7 +3018,7 @@
     },
     {
       "division": "Lightweight",
-      "elo": 1485,
+      "elo": 1486,
       "id": "b7b84ccd221be298",
       "name": "Nasrat Haqparast",
       "p4p_rank": null,
@@ -3298,7 +3298,7 @@
     },
     {
       "division": "Middleweight",
-      "elo": 1469,
+      "elo": 1470,
       "id": "595db60957de51d3",
       "name": "Michel Pereira",
       "p4p_rank": null,
@@ -3666,7 +3666,7 @@
     },
     {
       "division": "Lightweight",
-      "elo": 1445,
+      "elo": 1446,
       "id": "6266abf6e4245c72",
       "name": "Noah Gugnon",
       "p4p_rank": null,
@@ -3930,7 +3930,7 @@
     },
     {
       "division": "Women's Strawweight",
-      "elo": 1426,
+      "elo": 1427,
       "id": "fc0a4053eb8a3a59",
       "name": "Nicolle Caliari",
       "p4p_rank": null,
@@ -4330,7 +4330,7 @@
     },
     {
       "division": "Lightweight",
-      "elo": 1392,
+      "elo": 1393,
       "id": "abde3388a589103c",
       "name": "Richie Miranda",
       "p4p_rank": null,
@@ -4378,7 +4378,7 @@
     },
     {
       "division": "Bantamweight",
-      "elo": 1386,
+      "elo": 1387,
       "id": "2bbdbc925f4323ac",
       "name": "Mahammadali Osmanli",
       "p4p_rank": null,
@@ -4618,7 +4618,7 @@
     },
     {
       "division": "Flyweight",
-      "elo": 1369,
+      "elo": 1370,
       "id": "22e3458965d5d08a",
       "name": "Michael Aljarouj",
       "p4p_rank": null,
@@ -4882,7 +4882,7 @@
     },
     {
       "division": "Lightweight",
-      "elo": 1346,
+      "elo": 1347,
       "id": "65db4065e2bc107d",
       "name": "Darrius Flowers",
       "p4p_rank": null,
@@ -5066,7 +5066,7 @@
     },
     {
       "division": "Women's Strawweight",
-      "elo": 1322,
+      "elo": 1323,
       "id": "2c483cf443f38ece",
       "name": "Vanessa Demopoulos",
       "p4p_rank": null,
@@ -5114,7 +5114,7 @@
     },
     {
       "division": "Women's Strawweight",
-      "elo": 1316,
+      "elo": 1317,
       "id": "2cdb479a0ef0ee1d",
       "name": "Xiong Jingnan",
       "p4p_rank": null,
@@ -5162,7 +5162,7 @@
     },
     {
       "division": "Featherweight",
-      "elo": 1301,
+      "elo": 1302,
       "id": "cd3d7e37ff2d679c",
       "name": "Ricky Turcios",
       "p4p_rank": null,
@@ -5194,7 +5194,7 @@
     },
     {
       "division": "Lightweight",
-      "elo": 1283,
+      "elo": 1284,
       "id": "873626e5547b5235",
       "name": "Kyle Prepolec",
       "p4p_rank": null,
@@ -5225,7 +5225,7 @@
       "provisional": false
     }
   ],
-  "as_of": "2026-12-17",
+  "as_of": "2026-12-18",
   "p4p": {
     "men": [
       {
@@ -5392,7 +5392,7 @@
       },
       {
         "division": "Women's Strawweight",
-        "elo": 1646,
+        "elo": 1645,
         "id": "cffb87059e645bd1",
         "image": "images/cffb87059e645bd1.webp",
         "name": "Denise Gomes",

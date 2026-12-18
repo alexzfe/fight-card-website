@@ -103,7 +103,7 @@
     },
     "details_fetched_at": "2026-11-25T06:00:07Z",
     "dob": "1997-08-20",
-    "elo": 1688,
+    "elo": 1687,
     "elo_inactive": false,
     "elo_peak": 1702,
     "elo_provisional": false,
@@ -1047,11 +1047,11 @@
   "07bc580bdf3eb9c8": {
     "best_win": {
       "date": "2026-03-28",
-      "elo": 1549,
+      "elo": 1550,
       "opponent": "Chase Hooper",
       "opponent_id": "971246648e162f0d"
     },
-    "details_fetched_at": "2026-11-17T06:00:05Z",
+    "details_fetched_at": "2026-12-18T06:00:04Z",
     "dob": "1995-02-02",
     "elo": 1520,
     "elo_inactive": false,
@@ -2691,7 +2691,7 @@
       "opponent": "Garrett Armfield",
       "opponent_id": "1effd880e1f1bb30"
     },
-    "details_fetched_at": "2026-11-17T06:00:05Z",
+    "details_fetched_at": "2026-12-18T06:00:04Z",
     "dob": "1996-07-04",
     "elo": 1526,
     "elo_inactive": true,
@@ -3263,7 +3263,7 @@
     "best_win": null,
     "details_fetched_at": "2026-11-20T06:00:05Z",
     "dob": "1997-08-21",
-    "elo": 1369,
+    "elo": 1370,
     "elo_inactive": false,
     "elo_peak": null,
     "elo_provisional": true,
@@ -3303,7 +3303,7 @@
     },
     "details_fetched_at": "2026-11-21T21:17:04Z",
     "dob": "2001-12-08",
-    "elo": 1687,
+    "elo": 1686,
     "elo_inactive": false,
     "elo_peak": 1688,
     "elo_provisional": false,
@@ -3570,7 +3570,7 @@
     "dob": "1991-06-23",
     "elo": 1444,
     "elo_inactive": false,
-    "elo_peak": 1517,
+    "elo_peak": 1518,
     "elo_provisional": false,
     "height_in": 76.0,
     "id": "25f9a5f3e8a52618",
@@ -4213,7 +4213,7 @@
     "best_win": null,
     "details_fetched_at": "2026-12-05T17:17:03Z",
     "dob": "2004-08-05",
-    "elo": 1386,
+    "elo": 1387,
     "elo_inactive": false,
     "elo_peak": null,
     "elo_provisional": true,
@@ -4263,7 +4263,7 @@
     },
     "details_fetched_at": "2026-10-28T08:08:48Z",
     "dob": "1988-09-22",
-    "elo": 1322,
+    "elo": 1323,
     "elo_inactive": false,
     "elo_peak": 1474,
     "elo_provisional": false,
@@ -4961,7 +4961,7 @@
       "opponent": "Ding Meng",
       "opponent_id": "e0664abaa023fd6f"
     },
-    "details_fetched_at": "2026-11-17T06:00:05Z",
+    "details_fetched_at": "2026-12-18T06:00:04Z",
     "dob": "1998-07-28",
     "elo": 1496,
     "elo_inactive": false,
@@ -6076,7 +6076,7 @@
       "opponent": "Kaushik Saikumar",
       "opponent_id": "6a6c4709ebc5499a"
     },
-    "details_fetched_at": "2026-11-17T06:00:05Z",
+    "details_fetched_at": "2026-12-18T06:00:04Z",
     "dob": "2000-02-26",
     "elo": 1502,
     "elo_inactive": true,
@@ -7396,7 +7396,7 @@
       "opponent": "Dustin Poirier",
       "opponent_id": "029eaff01e6bb8f0"
     },
-    "details_fetched_at": "2026-11-17T06:00:05Z",
+    "details_fetched_at": "2026-12-18T06:00:04Z",
     "dob": "1986-06-04",
     "elo": 1489,
     "elo_inactive": false,
@@ -8798,7 +8798,7 @@
     },
     "details_fetched_at": "2026-10-25T18:18:58Z",
     "dob": null,
-    "elo": 1445,
+    "elo": 1446,
     "elo_inactive": false,
     "elo_peak": null,
     "elo_provisional": true,
@@ -10588,7 +10588,7 @@
     },
     "details_fetched_at": "2026-10-25T18:18:58Z",
     "dob": null,
-    "elo": 1598,
+    "elo": 1597,
     "elo_inactive": false,
     "elo_peak": null,
     "elo_provisional": false,
@@ -10992,7 +10992,7 @@
   "787bb1f087ccff8a": {
     "best_win": {
       "date": "2026-06-14",
-      "elo": 1731,
+      "elo": 1732,
       "opponent": "Alex Pereira",
       "opponent_id": "e5549c82bfb5582d"
     },
@@ -14780,7 +14780,7 @@
     "dob": "1995-12-11",
     "elo": 1600,
     "elo_inactive": false,
-    "elo_peak": 1602,
+    "elo_peak": 1603,
     "elo_provisional": false,
     "height_in": 66.0,
     "id": "a474aade8eb3a8f0",
@@ -15623,7 +15623,7 @@
     "best_win": null,
     "details_fetched_at": "2026-12-17T06:00:04Z",
     "dob": "1994-08-12",
-    "elo": 1392,
+    "elo": 1393,
     "elo_inactive": false,
     "elo_peak": null,
     "elo_provisional": true,
@@ -16967,7 +16967,7 @@
   "bb2c3c3a466224af": {
     "best_win": {
       "date": "2026-10-24",
-      "elo": 1623,
+      "elo": 1624,
       "opponent": "Ramazan Temirov",
       "opponent_id": "7d0a1968b38ca439"
     },
@@ -17186,7 +17186,7 @@
       "opponent": "Gary Balletto",
       "opponent_id": "623f2eed9e1495af"
     },
-    "details_fetched_at": "2026-11-17T06:00:05Z",
+    "details_fetched_at": "2026-12-18T06:00:04Z",
     "dob": "2002-11-25",
     "elo": 1509,
     "elo_inactive": false,
@@ -17638,7 +17638,7 @@
     },
     "details_fetched_at": "2026-12-03T06:00:05Z",
     "dob": "1995-12-18",
-    "elo": 1616,
+    "elo": 1615,
     "elo_inactive": false,
     "elo_peak": 1688,
     "elo_provisional": false,
@@ -17698,7 +17698,7 @@
     },
     "details_fetched_at": "2026-11-26T06:00:06Z",
     "dob": "1999-06-24",
-    "elo": 1722,
+    "elo": 1721,
     "elo_inactive": true,
     "elo_peak": 1756,
     "elo_provisional": false,
@@ -17992,7 +17992,7 @@
   "c7c39e2fb70248b3": {
     "best_win": {
       "date": "2024-03-16",
-      "elo": 1507,
+      "elo": 1508,
       "opponent": "Charalampos Grigoriou",
       "opponent_id": "68b8ebdfce9dbb61"
     },
@@ -18052,7 +18052,7 @@
   "c88f8a9c1ea7165d": {
     "best_win": {
       "date": "2026-06-27",
-      "elo": 1384,
+      "elo": 1385,
       "opponent": "Eric Nolan",
       "opponent_id": "64b12fe31be7560c"
     },
@@ -18907,7 +18907,7 @@
   "d35298b6df168456": {
     "best_win": {
       "date": "2025-11-01",
-      "elo": 1499,
+      "elo": 1500,
       "opponent": "Ariane Carnelossi",
       "opponent_id": "c0d5c0c95c59050b"
     },
@@ -20207,7 +20207,7 @@
   "e1147d3d2dabe1ce": {
     "best_win": {
       "date": "2017-07-08",
-      "elo": 1743,
+      "elo": 1744,
       "opponent": "Yoel Romero",
       "opponent_id": "f77c68bb4be8516d"
     },
@@ -22923,7 +22923,7 @@
     },
     "details_fetched_at": "2026-10-25T18:18:58Z",
     "dob": null,
-    "elo": 1426,
+    "elo": 1427,
     "elo_inactive": false,
     "elo_peak": null,
     "elo_provisional": false,

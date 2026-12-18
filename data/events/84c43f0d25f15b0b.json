@@ -48,7 +48,7 @@
       "id": "84c43f0d25f15b0b-4",
       "red": "4126a78111c0855a",
       "result": null,
-      "segment": null,
+      "segment": "main",
       "tier_frozen_at": null,
       "title_fight": false,
       "weight_class": "Middleweight"
@@ -61,7 +61,7 @@
       "id": "84c43f0d25f15b0b-5",
       "red": "b34976c022b24568",
       "result": null,
-      "segment": null,
+      "segment": "main",
       "tier_frozen_at": null,
       "title_fight": false,
       "weight_class": "Heavyweight"
@@ -74,7 +74,7 @@
       "id": "84c43f0d25f15b0b-6",
       "red": "6a740daf1b279661",
       "result": null,
-      "segment": null,
+      "segment": "prelims",
       "tier_frozen_at": null,
       "title_fight": false,
       "weight_class": "Women's Flyweight"
@@ -87,7 +87,7 @@
       "id": "84c43f0d25f15b0b-7",
       "red": "e463ce0a2ca474f4",
       "result": null,
-      "segment": null,
+      "segment": "prelims",
       "tier_frozen_at": null,
       "title_fight": false,
       "weight_class": "Middleweight"
@@ -100,7 +100,7 @@
       "id": "84c43f0d25f15b0b-8",
       "red": "6a1901c62ab3870f",
       "result": null,
-      "segment": null,
+      "segment": "prelims",
       "tier_frozen_at": null,
       "title_fight": false,
       "weight_class": "Women's Strawweight"
@@ -113,7 +113,7 @@
       "id": "84c43f0d25f15b0b-9",
       "red": "5dad1e8a516e6477",
       "result": null,
-      "segment": null,
+      "segment": "prelims",
       "tier_frozen_at": null,
       "title_fight": false,
       "weight_class": "Middleweight"
@@ -126,7 +126,7 @@
       "id": "84c43f0d25f15b0b-10",
       "red": "aa171d55d4b5208f",
       "result": null,
-      "segment": null,
+      "segment": "early_prelims",
       "tier_frozen_at": null,
       "title_fight": false,
       "weight_class": "Lightweight"
@@ -139,7 +139,7 @@
       "id": "84c43f0d25f15b0b-11",
       "red": "fb3e61720be4690c",
       "result": null,
-      "segment": null,
+      "segment": "early_prelims",
       "tier_frozen_at": null,
       "title_fight": false,
       "weight_class": "Lightweight"
