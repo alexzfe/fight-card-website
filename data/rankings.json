@@ -50,7 +50,7 @@
     },
     {
       "division": "Lightweight",
-      "elo": 1737,
+      "elo": 1736,
       "id": "17734443a833cdf7",
       "name": "Quillan Salkilld",
       "p4p_rank": 6,
@@ -146,7 +146,7 @@
     },
     {
       "division": "Lightweight",
-      "elo": 1704,
+      "elo": 1703,
       "id": "9e8f6c728eb01124",
       "name": "Justin Gaethje",
       "p4p_rank": null,
@@ -274,7 +274,7 @@
     },
     {
       "division": "Flyweight",
-      "elo": 1681,
+      "elo": 1680,
       "id": "5d1b7e3dd9e11074",
       "name": "Manel Kape",
       "p4p_rank": null,
@@ -1570,7 +1570,7 @@
     },
     {
       "division": "Flyweight",
-      "elo": 1556,
+      "elo": 1555,
       "id": "17cb6d8e8187f304",
       "name": "Nyamjargal Tumendemberel",
       "p4p_rank": null,
@@ -1578,7 +1578,7 @@
     },
     {
       "division": "Lightweight",
-      "elo": 1556,
+      "elo": 1555,
       "id": "04ff3a711504d6b3",
       "name": "Magomed Zaynukov",
       "p4p_rank": null,
@@ -3370,7 +3370,7 @@
     },
     {
       "division": "Featherweight",
-      "elo": 1464,
+      "elo": 1465,
       "id": "5b43d68174b6e2ab",
       "name": "Losene Keita",
       "p4p_rank": null,
@@ -3394,7 +3394,7 @@
     },
     {
       "division": "Welterweight",
-      "elo": 1463,
+      "elo": 1464,
       "id": "2558ae2e5671e318",
       "name": "Khaos Williams",
       "p4p_rank": null,
@@ -3810,7 +3810,7 @@
     },
     {
       "division": "Welterweight",
-      "elo": 1434,
+      "elo": 1435,
       "id": "a53d30163304aa6e",
       "name": "Carlston Harris",
       "p4p_rank": null,
@@ -3834,7 +3834,7 @@
     },
     {
       "division": "Lightweight",
-      "elo": 1433,
+      "elo": 1434,
       "id": "849c5d9979df5357",
       "name": "Mateusz Rebecki",
       "p4p_rank": null,
@@ -4098,7 +4098,7 @@
     },
     {
       "division": "Featherweight",
-      "elo": 1412,
+      "elo": 1413,
       "id": "d008d785f6347dc2",
       "name": "JeongYeong Lee",
       "p4p_rank": null,
@@ -4170,7 +4170,7 @@
     },
     {
       "division": "Women's Strawweight",
-      "elo": 1404,
+      "elo": 1405,
       "id": "c940b42df95bbd28",
       "name": "Feng Xiaocan",
       "p4p_rank": null,
@@ -4594,7 +4594,7 @@
     },
     {
       "division": "Featherweight",
-      "elo": 1370,
+      "elo": 1371,
       "id": "df619b9a86ce0a9a",
       "name": "Damien Anderson",
       "p4p_rank": null,
@@ -4602,7 +4602,7 @@
     },
     {
       "division": "Welterweight",
-      "elo": 1370,
+      "elo": 1371,
       "id": "fa07345cc9db5cc9",
       "name": "Billy Ray Goff",
       "p4p_rank": null,
@@ -4794,7 +4794,7 @@
     },
     {
       "division": "Women's Flyweight",
-      "elo": 1353,
+      "elo": 1354,
       "id": "2c5f5749569eef66",
       "name": "Tainara Lisboa",
       "p4p_rank": null,
@@ -4818,7 +4818,7 @@
     },
     {
       "division": "Featherweight",
-      "elo": 1352,
+      "elo": 1353,
       "id": "eee0ef3e2b14816b",
       "name": "Kai Kamaka III",
       "p4p_rank": null,
@@ -4906,7 +4906,7 @@
     },
     {
       "division": "Bantamweight",
-      "elo": 1344,
+      "elo": 1345,
       "id": "0e6b611451a9a7d8",
       "name": "Mark Vologdin",
       "p4p_rank": null,
@@ -5225,7 +5225,7 @@
       "provisional": false
     }
   ],
-  "as_of": "2026-12-18",
+  "as_of": "2026-12-19",
   "p4p": {
     "men": [
       {
@@ -5270,7 +5270,7 @@
       },
       {
         "division": "Lightweight",
-        "elo": 1737,
+        "elo": 1736,
         "id": "17734443a833cdf7",
         "image": "images/17734443a833cdf7.webp",
         "name": "Quillan Salkilld",

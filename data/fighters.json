@@ -97,7 +97,7 @@
   "01641ba5df0c69b0": {
     "best_win": {
       "date": "2025-11-08",
-      "elo": 1646,
+      "elo": 1647,
       "opponent": "Randy Brown",
       "opponent_id": "c6aee362c7a7d482"
     },
@@ -440,7 +440,7 @@
     "dob": "1991-08-02",
     "elo": 1478,
     "elo_inactive": false,
-    "elo_peak": 1525,
+    "elo_peak": 1526,
     "elo_provisional": false,
     "height_in": 74.0,
     "id": "04c8b08b16a5b99e",
@@ -498,7 +498,7 @@
     },
     "details_fetched_at": "2026-11-20T06:00:05Z",
     "dob": "1995-01-02",
-    "elo": 1556,
+    "elo": 1555,
     "elo_inactive": false,
     "elo_peak": null,
     "elo_provisional": true,
@@ -2243,7 +2243,7 @@
     },
     "details_fetched_at": "2026-12-03T06:00:05Z",
     "dob": "1999-12-28",
-    "elo": 1737,
+    "elo": 1736,
     "elo_inactive": false,
     "elo_peak": 1748,
     "elo_provisional": false,
@@ -3297,7 +3297,7 @@
   "239d8e5359022f3b": {
     "best_win": {
       "date": "2026-11-21",
-      "elo": 1655,
+      "elo": 1656,
       "opponent": "Aljamain Sterling",
       "opponent_id": "cb696ebfb6598724"
     },
@@ -3508,7 +3508,7 @@
     },
     "details_fetched_at": "2026-10-28T08:08:48Z",
     "dob": "1994-03-30",
-    "elo": 1463,
+    "elo": 1464,
     "elo_inactive": false,
     "elo_peak": 1621,
     "elo_provisional": false,
@@ -4323,7 +4323,7 @@
     },
     "details_fetched_at": "2026-11-01T06:00:04Z",
     "dob": "1991-03-02",
-    "elo": 1353,
+    "elo": 1354,
     "elo_inactive": false,
     "elo_peak": 1352,
     "elo_provisional": false,
@@ -8203,7 +8203,7 @@
     },
     "details_fetched_at": "2026-10-25T18:18:58Z",
     "dob": null,
-    "elo": 1464,
+    "elo": 1465,
     "elo_inactive": false,
     "elo_peak": null,
     "elo_provisional": false,
@@ -8263,7 +8263,7 @@
     },
     "details_fetched_at": "2026-11-26T06:00:06Z",
     "dob": "1993-11-14",
-    "elo": 1681,
+    "elo": 1680,
     "elo_inactive": false,
     "elo_peak": 1693,
     "elo_provisional": false,
@@ -9442,7 +9442,7 @@
   "6a2f7c151031653d": {
     "best_win": {
       "date": "2015-12-19",
-      "elo": 1762,
+      "elo": 1763,
       "opponent": "Donald Cerrone",
       "opponent_id": "1d00756835ca67c9"
     },
@@ -12103,7 +12103,7 @@
     },
     "details_fetched_at": "2026-12-05T18:17:04Z",
     "dob": "1992-10-03",
-    "elo": 1433,
+    "elo": 1434,
     "elo_inactive": false,
     "elo_peak": 1577,
     "elo_provisional": false,
@@ -18673,7 +18673,7 @@
     },
     "details_fetched_at": "2026-11-01T06:00:04Z",
     "dob": "1995-11-13",
-    "elo": 1412,
+    "elo": 1413,
     "elo_inactive": false,
     "elo_peak": 1412,
     "elo_provisional": false,
@@ -19807,7 +19807,7 @@
   "d9a56ecb6e94f02e": {
     "best_win": {
       "date": "2026-11-14",
-      "elo": 1491,
+      "elo": 1492,
       "opponent": "Samuel Sanches",
       "opponent_id": "438d497617ecb16e"
     },
@@ -20507,7 +20507,7 @@
   "e3964ece586e0635": {
     "best_win": {
       "date": "2024-09-28",
-      "elo": 1571,
+      "elo": 1572,
       "opponent": "Nora Cornolle",
       "opponent_id": "f2b3f4ef3f780168"
     },
@@ -21713,7 +21713,7 @@
     },
     "details_fetched_at": "2026-10-28T08:08:48Z",
     "dob": "1995-01-05",
-    "elo": 1352,
+    "elo": 1353,
     "elo_inactive": false,
     "elo_peak": 1436,
     "elo_provisional": false,
@@ -22015,7 +22015,7 @@
     "dob": "1992-05-13",
     "elo": 1625,
     "elo_inactive": false,
-    "elo_peak": 1722,
+    "elo_peak": 1723,
     "elo_provisional": false,
     "height_in": 75.0,
     "id": "f14cf73e51b29254",
