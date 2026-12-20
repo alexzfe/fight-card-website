@@ -90,7 +90,7 @@
     },
     {
       "division": "Middleweight",
-      "elo": 1716,
+      "elo": 1715,
       "id": "0d7b51c9d2649a6e",
       "name": "Dricus Du Plessis",
       "p4p_rank": 11,
@@ -162,7 +162,7 @@
     },
     {
       "division": "Middleweight",
-      "elo": 1699,
+      "elo": 1698,
       "id": "d1c65d2cf2925ddd",
       "name": "Gregory Rodrigues",
       "p4p_rank": null,
@@ -410,7 +410,7 @@
     },
     {
       "division": "Lightweight",
-      "elo": 1658,
+      "elo": 1657,
       "id": "7826923b47f8d72a",
       "name": "Paddy Pimblett",
       "p4p_rank": null,
@@ -642,7 +642,7 @@
     },
     {
       "division": "Bantamweight",
-      "elo": 1631,
+      "elo": 1630,
       "id": "8e6654e9f0461b8f",
       "name": "Cody Haddon",
       "p4p_rank": null,
@@ -746,7 +746,7 @@
     },
     {
       "division": "Lightweight",
-      "elo": 1621,
+      "elo": 1620,
       "id": "a13d755965a4ec9f",
       "name": "Rongzhu",
       "p4p_rank": null,
@@ -858,7 +858,7 @@
     },
     {
       "division": "Welterweight",
-      "elo": 1613,
+      "elo": 1612,
       "id": "d66a46de8d705353",
       "name": "Jeremiah Wells",
       "p4p_rank": null,
@@ -954,7 +954,7 @@
     },
     {
       "division": "Light Heavyweight",
-      "elo": 1605,
+      "elo": 1604,
       "id": "2e19380f34871c6a",
       "name": "Dominick Reyes",
       "p4p_rank": null,
@@ -986,7 +986,7 @@
     },
     {
       "division": "Flyweight",
-      "elo": 1602,
+      "elo": 1601,
       "id": "a0f0004aadf10b71",
       "name": "Alexandre Pantoja",
       "p4p_rank": null,
@@ -1290,7 +1290,7 @@
     },
     {
       "division": "Women's Strawweight",
-      "elo": 1576,
+      "elo": 1575,
       "id": "38c7f72747f4f712",
       "name": "Gillian Robertson",
       "p4p_rank": null,
@@ -1810,7 +1810,7 @@
     },
     {
       "division": "Women's Flyweight",
-      "elo": 1543,
+      "elo": 1542,
       "id": "9d62c2d8ee151f08",
       "name": "Karine Silva",
       "p4p_rank": null,
@@ -4050,7 +4050,7 @@
     },
     {
       "division": "Middleweight",
-      "elo": 1416,
+      "elo": 1417,
       "id": "9508cc6184cb2450",
       "name": "Eric McConico",
       "p4p_rank": null,
@@ -4346,7 +4346,7 @@
     },
     {
       "division": "Flyweight",
-      "elo": 1389,
+      "elo": 1390,
       "id": "29162be25ebef5f0",
       "name": "Luis Gurule",
       "p4p_rank": null,
@@ -4850,7 +4850,7 @@
     },
     {
       "division": "Light Heavyweight",
-      "elo": 1350,
+      "elo": 1351,
       "id": "d6a8edb7410223a0",
       "name": "Rafael Tobias",
       "p4p_rank": null,
@@ -4858,7 +4858,7 @@
     },
     {
       "division": "Lightweight",
-      "elo": 1348,
+      "elo": 1349,
       "id": "3e708ce33b6b18e6",
       "name": "Victor Martinez",
       "p4p_rank": null,
@@ -5058,7 +5058,7 @@
     },
     {
       "division": "Welterweight",
-      "elo": 1323,
+      "elo": 1324,
       "id": "e0664abaa023fd6f",
       "name": "Ding Meng",
       "p4p_rank": null,
@@ -5146,7 +5146,7 @@
     },
     {
       "division": "Middleweight",
-      "elo": 1304,
+      "elo": 1305,
       "id": "6d48a2df51749d91",
       "name": "Antonio Trocoli",
       "p4p_rank": null,
@@ -5225,7 +5225,7 @@
       "provisional": false
     }
   ],
-  "as_of": "2026-12-19",
+  "as_of": "2026-12-20",
   "p4p": {
     "men": [
       {
@@ -5310,7 +5310,7 @@
       },
       {
         "division": "Middleweight",
-        "elo": 1716,
+        "elo": 1715,
         "id": "0d7b51c9d2649a6e",
         "image": "images/0d7b51c9d2649a6e.webp",
         "name": "Dricus Du Plessis",
