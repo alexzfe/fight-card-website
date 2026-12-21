@@ -82,7 +82,7 @@
     },
     {
       "division": "Heavyweight",
-      "elo": 1716,
+      "elo": 1715,
       "id": "279566840aa55bf2",
       "name": "Alexander Volkov",
       "p4p_rank": 10,
@@ -898,7 +898,7 @@
     },
     {
       "division": "Featherweight",
-      "elo": 1610,
+      "elo": 1609,
       "id": "040a74bb0a465c54",
       "name": "Arnold Allen",
       "p4p_rank": null,
@@ -1162,7 +1162,7 @@
     },
     {
       "division": "Women's Bantamweight",
-      "elo": 1588,
+      "elo": 1587,
       "id": "b9706f80d005036c",
       "name": "Ketlen Vieira",
       "p4p_rank": null,
@@ -1226,7 +1226,7 @@
     },
     {
       "division": "Lightweight",
-      "elo": 1583,
+      "elo": 1582,
       "id": "9c393e836a852f30",
       "name": "Mauricio Ruffy",
       "p4p_rank": null,
@@ -3578,7 +3578,7 @@
     },
     {
       "division": "Flyweight",
-      "elo": 1450,
+      "elo": 1451,
       "id": "c051c2e12d692b8a",
       "name": "Jesus Aguilar",
       "p4p_rank": null,
@@ -4138,7 +4138,7 @@
     },
     {
       "division": "Middleweight",
-      "elo": 1407,
+      "elo": 1408,
       "id": "563a1d42bb0e3cef",
       "name": "Tre'ston Vines",
       "p4p_rank": null,
@@ -4442,7 +4442,7 @@
     },
     {
       "division": "Lightweight",
-      "elo": 1383,
+      "elo": 1384,
       "id": "99223fbb4a05326b",
       "name": "Damian Rzepecki",
       "p4p_rank": null,
@@ -4714,7 +4714,7 @@
     },
     {
       "division": "Women's Strawweight",
-      "elo": 1360,
+      "elo": 1361,
       "id": "71758ab9f337716c",
       "name": "Melissa Amaya",
       "p4p_rank": null,
@@ -4890,7 +4890,7 @@
     },
     {
       "division": "Bantamweight",
-      "elo": 1346,
+      "elo": 1347,
       "id": "c7c39e2fb70248b3",
       "name": "Chad Anheliger",
       "p4p_rank": null,
@@ -4898,7 +4898,7 @@
     },
     {
       "division": "Lightweight",
-      "elo": 1345,
+      "elo": 1346,
       "id": "f9b200db02b488d9",
       "name": "Lando Vannata",
       "p4p_rank": null,
@@ -5026,7 +5026,7 @@
     },
     {
       "division": "Featherweight",
-      "elo": 1328,
+      "elo": 1329,
       "id": "7d4d7583df7eebf9",
       "name": "Carlos Calderon",
       "p4p_rank": null,
@@ -5218,14 +5218,14 @@
     },
     {
       "division": "Middleweight",
-      "elo": 1256,
+      "elo": 1257,
       "id": "baa9be02c3e3e038",
       "name": "Jose Daniel Medina",
       "p4p_rank": null,
       "provisional": false
     }
   ],
-  "as_of": "2026-12-20",
+  "as_of": "2026-12-21",
   "p4p": {
     "men": [
       {
@@ -5302,7 +5302,7 @@
       },
       {
         "division": "Heavyweight",
-        "elo": 1716,
+        "elo": 1715,
         "id": "279566840aa55bf2",
         "image": "images/279566840aa55bf2.webp",
         "name": "Alexander Volkov",
