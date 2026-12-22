@@ -542,7 +542,7 @@
   "05339613bf8e9808": {
     "best_win": {
       "date": "2024-10-19",
-      "elo": 1634,
+      "elo": 1635,
       "opponent": "Kyler Phillips",
       "opponent_id": "60425d07ef4b91a7"
     },
@@ -2467,7 +2467,7 @@
   "184f6ec4ee712e9f": {
     "best_win": {
       "date": "2026-10-31",
-      "elo": 1403,
+      "elo": 1404,
       "opponent": "Tainara Lisboa",
       "opponent_id": "2c5f5749569eef66"
     },
@@ -2513,7 +2513,7 @@
     },
     "details_fetched_at": "2026-11-14T23:17:03Z",
     "dob": "1991-12-14",
-    "elo": 1443,
+    "elo": 1444,
     "elo_inactive": false,
     "elo_peak": 1547,
     "elo_provisional": false,
@@ -2893,7 +2893,7 @@
     },
     "details_fetched_at": "2026-10-28T08:08:48Z",
     "dob": "1998-11-20",
-    "elo": 1586,
+    "elo": 1585,
     "elo_inactive": false,
     "elo_peak": null,
     "elo_provisional": false,
@@ -3748,7 +3748,7 @@
     },
     "details_fetched_at": "2026-10-28T08:08:48Z",
     "dob": "1997-02-03",
-    "elo": 1758,
+    "elo": 1757,
     "elo_inactive": false,
     "elo_peak": 1765,
     "elo_provisional": false,
@@ -7048,7 +7048,7 @@
     },
     "details_fetched_at": "2026-10-25T18:18:58Z",
     "dob": null,
-    "elo": 1363,
+    "elo": 1364,
     "elo_inactive": false,
     "elo_peak": 1391,
     "elo_provisional": false,
@@ -8650,7 +8650,7 @@
     "dob": "1995-06-12",
     "elo": 1446,
     "elo_inactive": false,
-    "elo_peak": 1647,
+    "elo_peak": 1648,
     "elo_provisional": false,
     "height_in": 68.0,
     "id": "60425d07ef4b91a7",
@@ -9148,7 +9148,7 @@
     },
     "details_fetched_at": "2026-11-15T04:17:03Z",
     "dob": "1993-04-25",
-    "elo": 1628,
+    "elo": 1627,
     "elo_inactive": false,
     "elo_peak": 1648,
     "elo_provisional": false,
@@ -11585,7 +11585,7 @@
     "dob": "1993-08-17",
     "elo": 1722,
     "elo_inactive": false,
-    "elo_peak": 1741,
+    "elo_peak": 1742,
     "elo_provisional": false,
     "height_in": 73.0,
     "id": "7ee0fd831c0fe7c3",
@@ -12217,7 +12217,7 @@
   "85497ffd934ecf7e": {
     "best_win": {
       "date": "2026-10-31",
-      "elo": 1544,
+      "elo": 1545,
       "opponent": "Randy Brown",
       "opponent_id": "c6aee362c7a7d482"
     },
@@ -14170,7 +14170,7 @@
     "dob": "1991-07-27",
     "elo": 1405,
     "elo_inactive": false,
-    "elo_peak": 1560,
+    "elo_peak": 1561,
     "elo_provisional": false,
     "height_in": 71.0,
     "id": "9cdd2da1a9104a0b",
@@ -20267,7 +20267,7 @@
   "e1248941344b3288": {
     "best_win": {
       "date": "2019-12-14",
-      "elo": 1742,
+      "elo": 1743,
       "opponent": "Max Holloway",
       "opponent_id": "150ff4cc642270b9"
     },
@@ -22013,7 +22013,7 @@
     },
     "details_fetched_at": "2026-12-13T05:17:03Z",
     "dob": "1992-05-13",
-    "elo": 1625,
+    "elo": 1624,
     "elo_inactive": false,
     "elo_peak": 1723,
     "elo_provisional": false,
