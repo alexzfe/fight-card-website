@@ -98,7 +98,7 @@
     },
     {
       "division": "Middleweight",
-      "elo": 1715,
+      "elo": 1714,
       "id": "767755fd74662dbf",
       "name": "Khamzat Chimaev",
       "p4p_rank": 12,
@@ -210,7 +210,7 @@
     },
     {
       "division": "Women's Strawweight",
-      "elo": 1691,
+      "elo": 1690,
       "id": "b08012bbe542592a",
       "name": "Tatiana Suarez",
       "p4p_rank": 2,
@@ -250,7 +250,7 @@
     },
     {
       "division": "Bantamweight",
-      "elo": 1686,
+      "elo": 1685,
       "id": "c03520b5c88ed6b4",
       "name": "Merab Dvalishvili",
       "p4p_rank": null,
@@ -1010,7 +1010,7 @@
     },
     {
       "division": "Bantamweight",
-      "elo": 1600,
+      "elo": 1599,
       "id": "a474aade8eb3a8f0",
       "name": "SuYoung You",
       "p4p_rank": null,
@@ -1106,7 +1106,7 @@
     },
     {
       "division": "Flyweight",
-      "elo": 1592,
+      "elo": 1591,
       "id": "8d3273573b85be09",
       "name": "Asu Almabayev",
       "p4p_rank": null,
@@ -1210,7 +1210,7 @@
     },
     {
       "division": "Women's Strawweight",
-      "elo": 1584,
+      "elo": 1583,
       "id": "abcf2cc6efc42031",
       "name": "Iasmin Lucindo",
       "p4p_rank": null,
@@ -1386,7 +1386,7 @@
     },
     {
       "division": "Middleweight",
-      "elo": 1572,
+      "elo": 1571,
       "id": "4144798612ef96e5",
       "name": "Edmen Shahbazyan",
       "p4p_rank": null,
@@ -1474,7 +1474,7 @@
     },
     {
       "division": "Lightweight",
-      "elo": 1565,
+      "elo": 1564,
       "id": "2e7878927067fdca",
       "name": "Manuel Torres",
       "p4p_rank": null,
@@ -3562,7 +3562,7 @@
     },
     {
       "division": "Lightweight",
-      "elo": 1451,
+      "elo": 1452,
       "id": "6a2f7c151031653d",
       "name": "Rafael Dos Anjos",
       "p4p_rank": null,
@@ -3626,7 +3626,7 @@
     },
     {
       "division": "Bantamweight",
-      "elo": 1446,
+      "elo": 1447,
       "id": "e3b30b573e7f0d19",
       "name": "Adrian Luna Martinetti",
       "p4p_rank": null,
@@ -3682,7 +3682,7 @@
     },
     {
       "division": "Flyweight",
-      "elo": 1444,
+      "elo": 1445,
       "id": "5ef94841c4bc3f86",
       "name": "Edgar Chairez",
       "p4p_rank": null,
@@ -3874,7 +3874,7 @@
     },
     {
       "division": "Women's Strawweight",
-      "elo": 1430,
+      "elo": 1431,
       "id": "cfbb3edab781dfd2",
       "name": "Shanelle Dyer",
       "p4p_rank": null,
@@ -4274,7 +4274,7 @@
     },
     {
       "division": "Flyweight",
-      "elo": 1396,
+      "elo": 1397,
       "id": "b62d5280966b2460",
       "name": "Clayton Carpenter",
       "p4p_rank": null,
@@ -4554,7 +4554,7 @@
     },
     {
       "division": "Featherweight",
-      "elo": 1373,
+      "elo": 1374,
       "id": "2e45d08b3f2f02c8",
       "name": "Malcolm Wellmaker",
       "p4p_rank": null,
@@ -4754,7 +4754,7 @@
     },
     {
       "division": "Light Heavyweight",
-      "elo": 1356,
+      "elo": 1357,
       "id": "6ac9bc2953c47345",
       "name": "Gerald Meerschaert",
       "p4p_rank": null,
@@ -4922,7 +4922,7 @@
     },
     {
       "division": "Light Heavyweight",
-      "elo": 1343,
+      "elo": 1344,
       "id": "54c2576b7f2f1f57",
       "name": "Chris Ewert",
       "p4p_rank": null,
@@ -4986,7 +4986,7 @@
     },
     {
       "division": "Lightweight",
-      "elo": 1336,
+      "elo": 1337,
       "id": "eb393afdbe3293d5",
       "name": "Ismael Bonfim",
       "p4p_rank": null,
@@ -5042,7 +5042,7 @@
     },
     {
       "division": "Welterweight",
-      "elo": 1324,
+      "elo": 1325,
       "id": "feef5f8f5629e5e7",
       "name": "Theodor Berggren",
       "p4p_rank": null,
@@ -5074,7 +5074,7 @@
     },
     {
       "division": "Light Heavyweight",
-      "elo": 1321,
+      "elo": 1322,
       "id": "4e6738062d469256",
       "name": "Sedriques Dumas",
       "p4p_rank": null,
@@ -5138,7 +5138,7 @@
     },
     {
       "division": "Bantamweight",
-      "elo": 1308,
+      "elo": 1309,
       "id": "07797f10b9569cfc",
       "name": "Angel Pacheco",
       "p4p_rank": null,
@@ -5225,7 +5225,7 @@
       "provisional": false
     }
   ],
-  "as_of": "2026-12-22",
+  "as_of": "2026-12-23",
   "p4p": {
     "men": [
       {
@@ -5318,7 +5318,7 @@
       },
       {
         "division": "Middleweight",
-        "elo": 1715,
+        "elo": 1714,
         "id": "767755fd74662dbf",
         "image": "images/767755fd74662dbf.webp",
         "name": "Khamzat Chimaev",
@@ -5360,7 +5360,7 @@
       },
       {
         "division": "Women's Strawweight",
-        "elo": 1691,
+        "elo": 1690,
         "id": "b08012bbe542592a",
         "image": "images/b08012bbe542592a.webp",
         "name": "Tatiana Suarez",
