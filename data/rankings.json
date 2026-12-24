@@ -2,7 +2,7 @@
   "active": [
     {
       "division": "Welterweight",
-      "elo": 1812,
+      "elo": 1811,
       "id": "275aca31f61ba28c",
       "name": "Islam Makhachev",
       "p4p_rank": 1,
@@ -10,7 +10,7 @@
     },
     {
       "division": "Flyweight",
-      "elo": 1774,
+      "elo": 1773,
       "id": "17e97649403ba428",
       "name": "Joshua Van",
       "p4p_rank": 2,
@@ -122,7 +122,7 @@
     },
     {
       "division": "Middleweight",
-      "elo": 1708,
+      "elo": 1707,
       "id": "a67d071163962af8",
       "name": "Michael Page",
       "p4p_rank": 15,
@@ -258,7 +258,7 @@
     },
     {
       "division": "Welterweight",
-      "elo": 1682,
+      "elo": 1681,
       "id": "85497ffd934ecf7e",
       "name": "Jacobe Smith",
       "p4p_rank": null,
@@ -722,7 +722,7 @@
     },
     {
       "division": "Featherweight",
-      "elo": 1623,
+      "elo": 1622,
       "id": "c0ac37a4a1133da9",
       "name": "Marcus McGhee",
       "p4p_rank": null,
@@ -1378,7 +1378,7 @@
     },
     {
       "division": "Light Heavyweight",
-      "elo": 1572,
+      "elo": 1571,
       "id": "009341ed974bad72",
       "name": "Jiri Prochazka",
       "p4p_rank": null,
@@ -3634,7 +3634,7 @@
     },
     {
       "division": "Featherweight",
-      "elo": 1446,
+      "elo": 1447,
       "id": "5b03b61f9d90125e",
       "name": "Morgan Charriere",
       "p4p_rank": null,
@@ -3714,7 +3714,7 @@
     },
     {
       "division": "Featherweight",
-      "elo": 1442,
+      "elo": 1443,
       "id": "9560ff14eb3129f7",
       "name": "Giga Chikadze",
       "p4p_rank": null,
@@ -4130,7 +4130,7 @@
     },
     {
       "division": "Middleweight",
-      "elo": 1408,
+      "elo": 1409,
       "id": "312f7d7b2b2f7de4",
       "name": "Djorden Santos",
       "p4p_rank": null,
@@ -4466,7 +4466,7 @@
     },
     {
       "division": "Lightweight",
-      "elo": 1382,
+      "elo": 1383,
       "id": "33a8708747b7f943",
       "name": "Lucas Brennan",
       "p4p_rank": null,
@@ -4770,7 +4770,7 @@
     },
     {
       "division": "Light Heavyweight",
-      "elo": 1355,
+      "elo": 1356,
       "id": "e564146b9cf6dbef",
       "name": "Felipe Franco",
       "p4p_rank": null,
@@ -4786,7 +4786,7 @@
     },
     {
       "division": "Featherweight",
-      "elo": 1354,
+      "elo": 1355,
       "id": "92aed9d16794f42b",
       "name": "Robert Ruchala",
       "p4p_rank": null,
@@ -5225,12 +5225,12 @@
       "provisional": false
     }
   ],
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "p4p": {
     "men": [
       {
         "division": "Welterweight",
-        "elo": 1812,
+        "elo": 1811,
         "id": "275aca31f61ba28c",
         "image": "images/275aca31f61ba28c.webp",
         "name": "Islam Makhachev",
@@ -5238,7 +5238,7 @@
       },
       {
         "division": "Flyweight",
-        "elo": 1774,
+        "elo": 1773,
         "id": "17e97649403ba428",
         "image": "images/17e97649403ba428.webp",
         "name": "Joshua Van",
@@ -5342,7 +5342,7 @@
       },
       {
         "division": "Middleweight",
-        "elo": 1708,
+        "elo": 1707,
         "id": "a67d071163962af8",
         "image": "images/a67d071163962af8.webp",
         "name": "Michael Page",

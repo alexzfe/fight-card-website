@@ -8,7 +8,7 @@
     },
     "details_fetched_at": "2026-11-21T21:17:04Z",
     "dob": "1992-10-14",
-    "elo": 1572,
+    "elo": 1571,
     "elo_inactive": false,
     "elo_peak": 1669,
     "elo_provisional": false,
@@ -2133,7 +2133,7 @@
     },
     "details_fetched_at": "2026-12-20T06:00:05Z",
     "dob": "1997-05-15",
-    "elo": 1409,
+    "elo": 1410,
     "elo_inactive": true,
     "elo_peak": null,
     "elo_provisional": false,
@@ -2363,7 +2363,7 @@
     },
     "details_fetched_at": "2026-11-29T03:32:13Z",
     "dob": "2001-10-10",
-    "elo": 1774,
+    "elo": 1773,
     "elo_inactive": false,
     "elo_peak": 1783,
     "elo_provisional": false,
@@ -3305,7 +3305,7 @@
     "dob": "2001-12-08",
     "elo": 1686,
     "elo_inactive": false,
-    "elo_peak": 1688,
+    "elo_peak": 1689,
     "elo_provisional": false,
     "height_in": 67.0,
     "id": "239d8e5359022f3b",
@@ -3400,7 +3400,7 @@
     "dob": "1994-03-24",
     "elo": 1497,
     "elo_inactive": false,
-    "elo_peak": 1530,
+    "elo_peak": 1531,
     "elo_provisional": false,
     "height_in": 76.0,
     "id": "23dec7c47cb418f8",
@@ -4102,7 +4102,7 @@
   "2997e7fe3c9d3d4a": {
     "best_win": {
       "date": "2026-02-07",
-      "elo": 1605,
+      "elo": 1606,
       "opponent": "Eduarda Moura",
       "opponent_id": "de594b35c45c2e9a"
     },
@@ -4923,7 +4923,7 @@
     "best_win": null,
     "details_fetched_at": "2026-10-25T18:18:58Z",
     "dob": null,
-    "elo": 1382,
+    "elo": 1383,
     "elo_inactive": false,
     "elo_peak": null,
     "elo_provisional": true,
@@ -5235,7 +5235,7 @@
     "dob": null,
     "elo": 1643,
     "elo_inactive": false,
-    "elo_peak": 1646,
+    "elo_peak": 1647,
     "elo_provisional": false,
     "height_in": 74.0,
     "id": "36b8f265bcd1b7a4",
@@ -5295,7 +5295,7 @@
     "dob": "1993-02-08",
     "elo": 1438,
     "elo_inactive": false,
-    "elo_peak": 1533,
+    "elo_peak": 1534,
     "elo_provisional": false,
     "height_in": 69.0,
     "id": "37f560436d745c18",
@@ -8097,7 +8097,7 @@
   "5987b2458f4b5290": {
     "best_win": {
       "date": "2022-07-16",
-      "elo": 1620,
+      "elo": 1621,
       "opponent": "Jack Shore",
       "opponent_id": "b8a85389d115e35a"
     },
@@ -9082,7 +9082,7 @@
   "6747ccd6d1acd266": {
     "best_win": {
       "date": "2023-12-16",
-      "elo": 1608,
+      "elo": 1609,
       "opponent": "Martin Buday",
       "opponent_id": "8eb046f83e82bf26"
     },
@@ -11052,7 +11052,7 @@
   "791c8437b341fba5": {
     "best_win": {
       "date": "2023-11-18",
-      "elo": 1643,
+      "elo": 1644,
       "opponent": "Jonathan Pearce",
       "opponent_id": "87c0b1c696ddfb43"
     },
@@ -11757,7 +11757,7 @@
   "809bd1a871491508": {
     "best_win": {
       "date": "2026-03-28",
-      "elo": 1542,
+      "elo": 1543,
       "opponent": "Kyle Nelson",
       "opponent_id": "31f8081c7600da93"
     },
@@ -12223,7 +12223,7 @@
     },
     "details_fetched_at": "2026-11-01T06:00:04Z",
     "dob": "1996-01-17",
-    "elo": 1682,
+    "elo": 1681,
     "elo_inactive": false,
     "elo_peak": 1685,
     "elo_provisional": false,
@@ -13688,7 +13688,7 @@
     },
     "details_fetched_at": "2026-10-28T08:08:48Z",
     "dob": "1988-08-25",
-    "elo": 1442,
+    "elo": 1443,
     "elo_inactive": false,
     "elo_peak": 1674,
     "elo_provisional": false,
@@ -14772,7 +14772,7 @@
   "a474aade8eb3a8f0": {
     "best_win": {
       "date": "2024-11-23",
-      "elo": 1557,
+      "elo": 1558,
       "opponent": "Baergeng Jieleyisi",
       "opponent_id": "8677e67a75d65b8e"
     },
@@ -17338,7 +17338,7 @@
     },
     "details_fetched_at": "2026-10-28T08:08:48Z",
     "dob": "1990-05-07",
-    "elo": 1623,
+    "elo": 1622,
     "elo_inactive": false,
     "elo_peak": 1627,
     "elo_provisional": false,
@@ -18222,7 +18222,7 @@
   "cb696ebfb6598724": {
     "best_win": {
       "date": "2021-03-06",
-      "elo": 1725,
+      "elo": 1726,
       "opponent": "Petr Yan",
       "opponent_id": "d661ce4da776fc20"
     },
@@ -18967,7 +18967,7 @@
   "d3f5d33d61cd00c9": {
     "best_win": {
       "date": "2021-10-16",
-      "elo": 1569,
+      "elo": 1570,
       "opponent": "Aspen Ladd",
       "opponent_id": "d4691518d012b9e7"
     },
@@ -20863,7 +20863,7 @@
     },
     "details_fetched_at": "2026-12-17T06:00:04Z",
     "dob": "2001-01-22",
-    "elo": 1355,
+    "elo": 1356,
     "elo_inactive": false,
     "elo_peak": null,
     "elo_provisional": false,
