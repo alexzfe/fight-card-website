@@ -687,7 +687,7 @@
   "06626b6287e1ae1e": {
     "best_win": {
       "date": "2026-08-22",
-      "elo": 1520,
+      "elo": 1521,
       "opponent": "Nasrat Haqparast",
       "opponent_id": "b7b84ccd221be298"
     },
@@ -2507,7 +2507,7 @@
   "1897b7b913736a7c": {
     "best_win": {
       "date": "2022-09-10",
-      "elo": 1504,
+      "elo": 1505,
       "opponent": "Chad Anheliger",
       "opponent_id": "c7c39e2fb70248b3"
     },
@@ -4547,7 +4547,7 @@
   "2f181c0467965b98": {
     "best_win": {
       "date": "2023-02-25",
-      "elo": 1701,
+      "elo": 1702,
       "opponent": "Andre Muniz",
       "opponent_id": "886264a0c9f4ea5e"
     },
@@ -5055,7 +5055,7 @@
     "dob": "1990-02-17",
     "elo": 1615,
     "elo_inactive": false,
-    "elo_peak": 1759,
+    "elo_peak": 1760,
     "elo_provisional": false,
     "height_in": 67.0,
     "id": "34ff304266360297",
@@ -6953,7 +6953,7 @@
     },
     "details_fetched_at": "2026-11-21T18:17:04Z",
     "dob": "1996-01-28",
-    "elo": 1529,
+    "elo": 1528,
     "elo_inactive": false,
     "elo_peak": null,
     "elo_provisional": false,
@@ -12822,7 +12822,7 @@
   "8d3273573b85be09": {
     "best_win": {
       "date": "2026-06-27",
-      "elo": 1516,
+      "elo": 1517,
       "opponent": "Charles Johnson",
       "opponent_id": "814e5233e2acf2ee"
     },
@@ -13682,7 +13682,7 @@
   "9560ff14eb3129f7": {
     "best_win": {
       "date": "2021-08-28",
-      "elo": 1606,
+      "elo": 1607,
       "opponent": "Edson Barboza",
       "opponent_id": "64a50dad704d1d49"
     },
@@ -14168,7 +14168,7 @@
     },
     "details_fetched_at": "2026-11-15T00:17:03Z",
     "dob": "1991-07-27",
-    "elo": 1405,
+    "elo": 1406,
     "elo_inactive": false,
     "elo_peak": 1561,
     "elo_provisional": false,
@@ -15225,7 +15225,7 @@
     "dob": "1995-07-24",
     "elo": 1643,
     "elo_inactive": false,
-    "elo_peak": 1702,
+    "elo_peak": 1703,
     "elo_provisional": false,
     "height_in": 74.0,
     "id": "a93f94c923c3a9cb",
@@ -15458,7 +15458,7 @@
     "best_win": null,
     "details_fetched_at": "2026-10-25T18:18:58Z",
     "dob": null,
-    "elo": 1339,
+    "elo": 1340,
     "elo_inactive": false,
     "elo_peak": null,
     "elo_provisional": true,
@@ -15957,7 +15957,7 @@
   "b12fb759e02378de": {
     "best_win": {
       "date": "2023-05-20",
-      "elo": 1476,
+      "elo": 1477,
       "opponent": "Orion Cosce",
       "opponent_id": "2c010b26a3306969"
     },
@@ -16085,7 +16085,7 @@
     "dob": "1988-08-19",
     "elo": 1319,
     "elo_inactive": false,
-    "elo_peak": 1494,
+    "elo_peak": 1495,
     "elo_provisional": false,
     "height_in": 67.0,
     "id": "b1e5bcaad32a3cac",
@@ -16847,7 +16847,7 @@
   "b997be68943010fc": {
     "best_win": {
       "date": "2022-08-06",
-      "elo": 1653,
+      "elo": 1654,
       "opponent": "Vicente Luque",
       "opponent_id": "6d4b63c767106d3a"
     },
@@ -17138,7 +17138,7 @@
     "best_win": null,
     "details_fetched_at": "2026-12-12T23:17:04Z",
     "dob": "1999-04-21",
-    "elo": 1328,
+    "elo": 1329,
     "elo_inactive": false,
     "elo_peak": null,
     "elo_provisional": true,
@@ -17222,7 +17222,7 @@
   "c03520b5c88ed6b4": {
     "best_win": {
       "date": "2024-09-14",
-      "elo": 1706,
+      "elo": 1707,
       "opponent": "Sean O'Malley",
       "opponent_id": "b50a426a33da0012"
     },
@@ -18973,7 +18973,7 @@
     },
     "details_fetched_at": "2026-10-28T08:08:48Z",
     "dob": "1990-10-01",
-    "elo": 1541,
+    "elo": 1540,
     "elo_inactive": false,
     "elo_peak": 1690,
     "elo_provisional": false,
@@ -19275,7 +19275,7 @@
     "dob": null,
     "elo": 1758,
     "elo_inactive": false,
-    "elo_peak": 1763,
+    "elo_peak": 1764,
     "elo_provisional": false,
     "height_in": 67.0,
     "id": "d661ce4da776fc20",
@@ -20917,7 +20917,7 @@
   "e56cee1ad697db04": {
     "best_win": {
       "date": "2026-08-08",
-      "elo": 1458,
+      "elo": 1459,
       "opponent": "Guilherme Pat",
       "opponent_id": "ba15006c804a8de0"
     },
@@ -22577,7 +22577,7 @@
   "f7adc1fd115f8fdd": {
     "best_win": {
       "date": "2026-10-24",
-      "elo": 1578,
+      "elo": 1579,
       "opponent": "Jacob Malkoun",
       "opponent_id": "d4270315cbcf2569"
     },

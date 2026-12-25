@@ -1842,7 +1842,7 @@
     },
     {
       "division": "Women's Bantamweight",
-      "elo": 1541,
+      "elo": 1540,
       "id": "d3f5d33d61cd00c9",
       "name": "Norma Dumont",
       "p4p_rank": null,
@@ -2018,7 +2018,7 @@
     },
     {
       "division": "Lightweight",
-      "elo": 1532,
+      "elo": 1531,
       "id": "1e4f273069fb9e85",
       "name": "Fares Ziam",
       "p4p_rank": null,
@@ -2042,7 +2042,7 @@
     },
     {
       "division": "Bantamweight",
-      "elo": 1529,
+      "elo": 1528,
       "id": "4a6dff1b260bcf61",
       "name": "Aleksandre Topuria",
       "p4p_rank": null,
@@ -3474,7 +3474,7 @@
     },
     {
       "division": "Welterweight",
-      "elo": 1455,
+      "elo": 1456,
       "id": "078695e385ec2f57",
       "name": "Victor Valenzuela",
       "p4p_rank": null,
@@ -4154,7 +4154,7 @@
     },
     {
       "division": "Women's Bantamweight",
-      "elo": 1405,
+      "elo": 1406,
       "id": "9cdd2da1a9104a0b",
       "name": "Macy Chiasson",
       "p4p_rank": null,
@@ -4866,7 +4866,7 @@
     },
     {
       "division": "Flyweight",
-      "elo": 1347,
+      "elo": 1348,
       "id": "e8fe9c15d348e778",
       "name": "Daniel Barez",
       "p4p_rank": null,
@@ -4962,7 +4962,7 @@
     },
     {
       "division": "Heavyweight",
-      "elo": 1339,
+      "elo": 1340,
       "id": "ab2a4b5e04dc5fe9",
       "name": "Alvin Hines",
       "p4p_rank": null,
@@ -5034,7 +5034,7 @@
     },
     {
       "division": "Flyweight",
-      "elo": 1328,
+      "elo": 1329,
       "id": "bf60dd3256801649",
       "name": "Nilson Rojas",
       "p4p_rank": null,
@@ -5225,7 +5225,7 @@
       "provisional": false
     }
   ],
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-25",
   "p4p": {
     "men": [
       {
