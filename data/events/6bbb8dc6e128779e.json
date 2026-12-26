@@ -61,7 +61,7 @@
       "id": "6bbb8dc6e128779e-5",
       "red": "a67f5afa8d6a1b80",
       "result": null,
-      "segment": "main",
+      "segment": "prelims",
       "tier_frozen_at": null,
       "title_fight": false,
       "weight_class": "Heavyweight"
@@ -113,7 +113,7 @@
       "id": "6bbb8dc6e128779e-9",
       "red": "f53d4f21d1b5f2dc",
       "result": null,
-      "segment": "prelims",
+      "segment": "main",
       "tier_frozen_at": null,
       "title_fight": false,
       "weight_class": "Lightweight"
@@ -126,7 +126,7 @@
       "id": "6bbb8dc6e128779e-10",
       "red": "04ff3a711504d6b3",
       "result": null,
-      "segment": "prelims",
+      "segment": "main",
       "tier_frozen_at": null,
       "title_fight": false,
       "weight_class": "Lightweight"

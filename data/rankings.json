@@ -154,7 +154,7 @@
     },
     {
       "division": "Welterweight",
-      "elo": 1703,
+      "elo": 1702,
       "id": "442c9011034ae1fd",
       "name": "Ian Machado Garry",
       "p4p_rank": null,
@@ -194,7 +194,7 @@
     },
     {
       "division": "Featherweight",
-      "elo": 1694,
+      "elo": 1693,
       "id": "52ef95b5860fb28c",
       "name": "Jean Silva",
       "p4p_rank": null,
@@ -322,7 +322,7 @@
     },
     {
       "division": "Welterweight",
-      "elo": 1672,
+      "elo": 1671,
       "id": "45f7cb591c3ab00b",
       "name": "Sean Brady",
       "p4p_rank": null,
@@ -338,7 +338,7 @@
     },
     {
       "division": "Featherweight",
-      "elo": 1671,
+      "elo": 1670,
       "id": "b8bbdeff718dbb7d",
       "name": "Pat Sabatini",
       "p4p_rank": null,
@@ -394,7 +394,7 @@
     },
     {
       "division": "Light Heavyweight",
-      "elo": 1659,
+      "elo": 1658,
       "id": "fdd22e895a70e4a8",
       "name": "Damian Pinas",
       "p4p_rank": null,
@@ -450,7 +450,7 @@
     },
     {
       "division": "Welterweight",
-      "elo": 1649,
+      "elo": 1648,
       "id": "70dd69b6a703257e",
       "name": "Daniil Donchenko",
       "p4p_rank": null,
@@ -458,7 +458,7 @@
     },
     {
       "division": "Featherweight",
-      "elo": 1648,
+      "elo": 1647,
       "id": "76e2870ffafbe38f",
       "name": "Movsar Evloev",
       "p4p_rank": null,
@@ -546,7 +546,7 @@
     },
     {
       "division": "Featherweight",
-      "elo": 1643,
+      "elo": 1642,
       "id": "6b0a6def604de298",
       "name": "Tommy McMillen",
       "p4p_rank": null,
@@ -826,7 +826,7 @@
     },
     {
       "division": "Women's Flyweight",
-      "elo": 1615,
+      "elo": 1614,
       "id": "34ff304266360297",
       "name": "Manon Fiorot",
       "p4p_rank": null,
@@ -834,7 +834,7 @@
     },
     {
       "division": "Middleweight",
-      "elo": 1615,
+      "elo": 1614,
       "id": "d1feea7a4bdcd503",
       "name": "Baisangur Susurkaev",
       "p4p_rank": null,
@@ -890,7 +890,7 @@
     },
     {
       "division": "Flyweight",
-      "elo": 1610,
+      "elo": 1609,
       "id": "6e8349a0a0476d60",
       "name": "Imanol Rodriguez",
       "p4p_rank": null,
@@ -1034,7 +1034,7 @@
     },
     {
       "division": "Bantamweight",
-      "elo": 1595,
+      "elo": 1594,
       "id": "ffd3224638c01b57",
       "name": "Jean Matsumoto",
       "p4p_rank": null,
@@ -1250,7 +1250,7 @@
     },
     {
       "division": "Featherweight",
-      "elo": 1580,
+      "elo": 1579,
       "id": "52c2ae6d2f2d2613",
       "name": "Youssef Zalal",
       "p4p_rank": null,
@@ -1530,7 +1530,7 @@
     },
     {
       "division": "Featherweight",
-      "elo": 1561,
+      "elo": 1560,
       "id": "5537efc6e496dd84",
       "name": "Aaron Pico",
       "p4p_rank": null,
@@ -2154,7 +2154,7 @@
     },
     {
       "division": "Flyweight",
-      "elo": 1523,
+      "elo": 1522,
       "id": "e1f8beeb6d2d871a",
       "name": "Namsrai Batbayar",
       "p4p_rank": null,
@@ -2914,7 +2914,7 @@
     },
     {
       "division": "Flyweight",
-      "elo": 1488,
+      "elo": 1489,
       "id": "814e5233e2acf2ee",
       "name": "Charles Johnson",
       "p4p_rank": null,
@@ -4290,7 +4290,7 @@
     },
     {
       "division": "Middleweight",
-      "elo": 1395,
+      "elo": 1396,
       "id": "22e07d3da1aa3475",
       "name": "Andrey Pulyaev",
       "p4p_rank": null,
@@ -4610,7 +4610,7 @@
     },
     {
       "division": "Lightweight",
-      "elo": 1370,
+      "elo": 1371,
       "id": "dfcadfcbd3a3f097",
       "name": "Milos Janicic",
       "p4p_rank": null,
@@ -4682,7 +4682,7 @@
     },
     {
       "division": "Women's Strawweight",
-      "elo": 1364,
+      "elo": 1365,
       "id": "8b1b051038354655",
       "name": "Sofia Montenegro",
       "p4p_rank": null,
@@ -4722,7 +4722,7 @@
     },
     {
       "division": "Heavyweight",
-      "elo": 1360,
+      "elo": 1361,
       "id": "56bf3ed155bd0fcd",
       "name": "Alexander Poppeck",
       "p4p_rank": null,
@@ -5018,7 +5018,7 @@
     },
     {
       "division": "Light Heavyweight",
-      "elo": 1332,
+      "elo": 1333,
       "id": "3e8118c1ab52f211",
       "name": "Tuco Tokkos",
       "p4p_rank": null,
@@ -5050,7 +5050,7 @@
     },
     {
       "division": "Heavyweight",
-      "elo": 1324,
+      "elo": 1325,
       "id": "87e4a3a5080ee7ce",
       "name": "Elisha Ellison",
       "p4p_rank": null,
@@ -5106,7 +5106,7 @@
     },
     {
       "division": "Women's Bantamweight",
-      "elo": 1319,
+      "elo": 1320,
       "id": "b1e5bcaad32a3cac",
       "name": "Priscila Cachoeira",
       "p4p_rank": null,
@@ -5186,7 +5186,7 @@
     },
     {
       "division": "Women's Bantamweight",
-      "elo": 1286,
+      "elo": 1287,
       "id": "3c26c420584d912d",
       "name": "Hailey Cowan",
       "p4p_rank": null,
@@ -5210,7 +5210,7 @@
     },
     {
       "division": "Women's Flyweight",
-      "elo": 1257,
+      "elo": 1258,
       "id": "4948e412fa6ab67d",
       "name": "Ravena Oliveira",
       "p4p_rank": null,
@@ -5225,7 +5225,7 @@
       "provisional": false
     }
   ],
-  "as_of": "2026-12-25",
+  "as_of": "2026-12-26",
   "p4p": {
     "men": [
       {
