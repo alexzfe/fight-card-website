@@ -66,7 +66,7 @@
     },
     {
       "division": "Welterweight",
-      "elo": 1722,
+      "elo": 1721,
       "id": "7ee0fd831c0fe7c3",
       "name": "Carlos Prates",
       "p4p_rank": 8,
@@ -202,7 +202,7 @@
     },
     {
       "division": "Middleweight",
-      "elo": 1693,
+      "elo": 1692,
       "id": "b07aed698fba8624",
       "name": "Ikram Aliskerov",
       "p4p_rank": null,
@@ -242,7 +242,7 @@
     },
     {
       "division": "Lightweight",
-      "elo": 1686,
+      "elo": 1685,
       "id": "6c3b2525436cf5d4",
       "name": "Tom Nolan",
       "p4p_rank": null,
@@ -442,7 +442,7 @@
     },
     {
       "division": "Bantamweight",
-      "elo": 1649,
+      "elo": 1648,
       "id": "efb96bf3e9ada36f",
       "name": "Song Yadong",
       "p4p_rank": null,
@@ -578,7 +578,7 @@
     },
     {
       "division": "Featherweight",
-      "elo": 1640,
+      "elo": 1639,
       "id": "b1de86d835638319",
       "name": "Luke Riley",
       "p4p_rank": null,
@@ -762,7 +762,7 @@
     },
     {
       "division": "Women's Bantamweight",
-      "elo": 1619,
+      "elo": 1618,
       "id": "ca80d72da81d7224",
       "name": "Michelle Montague",
       "p4p_rank": null,
@@ -1154,7 +1154,7 @@
     },
     {
       "division": "Welterweight",
-      "elo": 1588,
+      "elo": 1587,
       "id": "e047d3b541afd4a7",
       "name": "Tahir Abdullayev",
       "p4p_rank": null,
@@ -1466,7 +1466,7 @@
     },
     {
       "division": "Featherweight",
-      "elo": 1565,
+      "elo": 1564,
       "id": "70380ccdc81915b8",
       "name": "Yadier del Valle",
       "p4p_rank": null,
@@ -1658,7 +1658,7 @@
     },
     {
       "division": "Women's Flyweight",
-      "elo": 1550,
+      "elo": 1549,
       "id": "e872e9a9a902c045",
       "name": "Katlyn Cerminara",
       "p4p_rank": null,
@@ -2226,7 +2226,7 @@
     },
     {
       "division": "Bantamweight",
-      "elo": 1520,
+      "elo": 1519,
       "id": "b6c37948cb226e8c",
       "name": "Benardo Sopaj",
       "p4p_rank": null,
@@ -3290,7 +3290,7 @@
     },
     {
       "division": "Heavyweight",
-      "elo": 1470,
+      "elo": 1471,
       "id": "c9cf753cfdf77fc2",
       "name": "Marcin Tybura",
       "p4p_rank": null,
@@ -4210,7 +4210,7 @@
     },
     {
       "division": "Welterweight",
-      "elo": 1402,
+      "elo": 1403,
       "id": "6c39d016053601ee",
       "name": "Bruce Whitehead",
       "p4p_rank": null,
@@ -4522,7 +4522,7 @@
     },
     {
       "division": "Flyweight",
-      "elo": 1375,
+      "elo": 1376,
       "id": "67c1d46f4ed16f9e",
       "name": "Matt Schnell",
       "p4p_rank": null,
@@ -4666,7 +4666,7 @@
     },
     {
       "division": "Welterweight",
-      "elo": 1365,
+      "elo": 1366,
       "id": "a01a62132460a98d",
       "name": "Adam Fugitt",
       "p4p_rank": null,
@@ -5082,7 +5082,7 @@
     },
     {
       "division": "Bantamweight",
-      "elo": 1321,
+      "elo": 1322,
       "id": "5c84f673b7bb7c15",
       "name": "Cameron Smotherman",
       "p4p_rank": null,
@@ -5130,7 +5130,7 @@
     },
     {
       "division": "Light Heavyweight",
-      "elo": 1312,
+      "elo": 1313,
       "id": "9ac4e43ed56429ed",
       "name": "Levi Rodrigues Jr.",
       "p4p_rank": null,
@@ -5225,7 +5225,7 @@
       "provisional": false
     }
   ],
-  "as_of": "2026-12-26",
+  "as_of": "2026-12-27",
   "p4p": {
     "men": [
       {
@@ -5286,7 +5286,7 @@
       },
       {
         "division": "Welterweight",
-        "elo": 1722,
+        "elo": 1721,
         "id": "7ee0fd831c0fe7c3",
         "image": "images/7ee0fd831c0fe7c3.webp",
         "name": "Carlos Prates",
