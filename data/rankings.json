@@ -106,7 +106,7 @@
     },
     {
       "division": "Middleweight",
-      "elo": 1712,
+      "elo": 1711,
       "id": "2f181c0467965b98",
       "name": "Brendan Allen",
       "p4p_rank": 13,
@@ -138,7 +138,7 @@
     },
     {
       "division": "Lightweight",
-      "elo": 1704,
+      "elo": 1703,
       "id": "eae48ff31db420c2",
       "name": "Arman Tsarukyan",
       "p4p_rank": null,
@@ -170,7 +170,7 @@
     },
     {
       "division": "Lightweight",
-      "elo": 1698,
+      "elo": 1697,
       "id": "f166e93d04a8c274",
       "name": "Diego Lopes",
       "p4p_rank": null,
@@ -354,7 +354,7 @@
     },
     {
       "division": "Bantamweight",
-      "elo": 1668,
+      "elo": 1667,
       "id": "9a97acbfd5a08bfa",
       "name": "David Martinez",
       "p4p_rank": null,
@@ -586,7 +586,7 @@
     },
     {
       "division": "Lightweight",
-      "elo": 1639,
+      "elo": 1638,
       "id": "20bccc9bb4ceb23e",
       "name": "Melquizael Costa",
       "p4p_rank": null,
@@ -714,7 +714,7 @@
     },
     {
       "division": "Featherweight",
-      "elo": 1623,
+      "elo": 1622,
       "id": "d436f5d55156a521",
       "name": "Murtazali Magomedov",
       "p4p_rank": null,
@@ -802,7 +802,7 @@
     },
     {
       "division": "Middleweight",
-      "elo": 1616,
+      "elo": 1615,
       "id": "06734ca9d88dec3a",
       "name": "Shara Magomedov",
       "p4p_rank": null,
@@ -1146,7 +1146,7 @@
     },
     {
       "division": "Middleweight",
-      "elo": 1589,
+      "elo": 1588,
       "id": "f7adc1fd115f8fdd",
       "name": "Abubakar Vagaev",
       "p4p_rank": null,
@@ -1610,7 +1610,7 @@
     },
     {
       "division": "Middleweight",
-      "elo": 1554,
+      "elo": 1553,
       "id": "8a81a0707350c4a8",
       "name": "Joe Kropschot",
       "p4p_rank": null,
@@ -2282,7 +2282,7 @@
     },
     {
       "division": "Middleweight",
-      "elo": 1517,
+      "elo": 1516,
       "id": "147e70aa6cc48cfc",
       "name": "Tresean Gore",
       "p4p_rank": null,
@@ -4010,7 +4010,7 @@
     },
     {
       "division": "Middleweight",
-      "elo": 1418,
+      "elo": 1419,
       "id": "3bc3f60b21cddc6a",
       "name": "Azamat Bekoev",
       "p4p_rank": null,
@@ -4122,7 +4122,7 @@
     },
     {
       "division": "Welterweight",
-      "elo": 1410,
+      "elo": 1411,
       "id": "64b12fe31be7560c",
       "name": "Eric Nolan",
       "p4p_rank": null,
@@ -4146,7 +4146,7 @@
     },
     {
       "division": "Lightweight",
-      "elo": 1407,
+      "elo": 1408,
       "id": "aa171d55d4b5208f",
       "name": "Billy Quarantillo",
       "p4p_rank": null,
@@ -4482,7 +4482,7 @@
     },
     {
       "division": "Middleweight",
-      "elo": 1379,
+      "elo": 1380,
       "id": "6967153c7edb4d87",
       "name": "Ozzy Diaz",
       "p4p_rank": null,
@@ -5225,7 +5225,7 @@
       "provisional": false
     }
   ],
-  "as_of": "2026-12-27",
+  "as_of": "2026-12-28",
   "p4p": {
     "men": [
       {
@@ -5326,7 +5326,7 @@
       },
       {
         "division": "Middleweight",
-        "elo": 1712,
+        "elo": 1711,
         "id": "2f181c0467965b98",
         "image": "images/2f181c0467965b98.webp",
         "name": "Brendan Allen",

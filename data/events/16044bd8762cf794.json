@@ -156,6 +156,19 @@
       "tier_frozen_at": null,
       "title_fight": false,
       "weight_class": "Light Heavyweight"
+    },
+    {
+      "blue": "bc7f4b2d4c2724a2",
+      "elo": null,
+      "finish_tier": "high",
+      "form": null,
+      "id": "16044bd8762cf794-13",
+      "red": "fa6796c55d6c5440",
+      "result": null,
+      "segment": "main",
+      "tier_frozen_at": null,
+      "title_fight": false,
+      "weight_class": "Heavyweight"
     }
   ],
   "id": "16044bd8762cf794",

@@ -753,7 +753,7 @@
     },
     "details_fetched_at": "2026-11-10T06:00:05Z",
     "dob": "1994-05-16",
-    "elo": 1616,
+    "elo": 1615,
     "elo_inactive": false,
     "elo_peak": 1625,
     "elo_provisional": false,
@@ -1947,7 +1947,7 @@
   "13a0275fa13c4d26": {
     "best_win": {
       "date": "2019-09-28",
-      "elo": 1683,
+      "elo": 1684,
       "opponent": "Jack Hermansson",
       "opponent_id": "0a1942069c9ad6b6"
     },
@@ -2073,7 +2073,7 @@
     },
     "details_fetched_at": "2026-12-26T06:00:04Z",
     "dob": "1994-06-21",
-    "elo": 1517,
+    "elo": 1516,
     "elo_inactive": false,
     "elo_peak": 1520,
     "elo_provisional": false,
@@ -3113,7 +3113,7 @@
     },
     "details_fetched_at": "2026-11-15T00:17:03Z",
     "dob": "1996-09-14",
-    "elo": 1639,
+    "elo": 1638,
     "elo_inactive": false,
     "elo_peak": 1691,
     "elo_provisional": false,
@@ -4427,7 +4427,7 @@
   "2e19380f34871c6a": {
     "best_win": {
       "date": "2026-10-24",
-      "elo": 1621,
+      "elo": 1622,
       "opponent": "Azamat Murzakanov",
       "opponent_id": "e90a2f22417af68e"
     },
@@ -4553,7 +4553,7 @@
     },
     "details_fetched_at": "2026-10-28T08:08:48Z",
     "dob": "1995-12-28",
-    "elo": 1712,
+    "elo": 1711,
     "elo_inactive": false,
     "elo_peak": 1743,
     "elo_provisional": false,
@@ -5533,7 +5533,7 @@
     },
     "details_fetched_at": "2026-11-30T06:00:05Z",
     "dob": "1995-12-30",
-    "elo": 1418,
+    "elo": 1419,
     "elo_inactive": false,
     "elo_peak": null,
     "elo_provisional": false,
@@ -8848,7 +8848,7 @@
     },
     "details_fetched_at": "2026-10-28T08:08:48Z",
     "dob": "1997-09-13",
-    "elo": 1410,
+    "elo": 1411,
     "elo_inactive": false,
     "elo_peak": null,
     "elo_provisional": false,
@@ -8902,7 +8902,7 @@
   "64d47ef881a437a4": {
     "best_win": {
       "date": "2026-11-14",
-      "elo": 1584,
+      "elo": 1585,
       "opponent": "Donte Johnson",
       "opponent_id": "ad5cb64af10fc946"
     },
@@ -9268,7 +9268,7 @@
     },
     "details_fetched_at": "2026-10-28T08:08:48Z",
     "dob": "1990-11-22",
-    "elo": 1379,
+    "elo": 1380,
     "elo_inactive": false,
     "elo_peak": null,
     "elo_provisional": false,
@@ -10812,7 +10812,7 @@
   "764d39074a352e33": {
     "best_win": {
       "date": "2024-07-20",
-      "elo": 1527,
+      "elo": 1528,
       "opponent": "Mohammed Usman",
       "opponent_id": "da7f113b5ea39c43"
     },
@@ -11180,7 +11180,7 @@
     "dob": "1993-09-20",
     "elo": 1431,
     "elo_inactive": false,
-    "elo_peak": 1695,
+    "elo_peak": 1696,
     "elo_provisional": false,
     "height_in": 72.0,
     "id": "7acbb0972e75281a",
@@ -11300,7 +11300,7 @@
     "dob": "1992-12-02",
     "elo": 1566,
     "elo_inactive": false,
-    "elo_peak": 1677,
+    "elo_peak": 1678,
     "elo_provisional": false,
     "height_in": 68.0,
     "id": "7c7332319c14094c",
@@ -12658,7 +12658,7 @@
     },
     "details_fetched_at": "2026-11-01T06:00:04Z",
     "dob": "1995-06-19",
-    "elo": 1554,
+    "elo": 1553,
     "elo_inactive": false,
     "elo_peak": null,
     "elo_provisional": true,
@@ -12830,7 +12830,7 @@
     "dob": "1994-01-25",
     "elo": 1591,
     "elo_inactive": false,
-    "elo_peak": 1663,
+    "elo_peak": 1664,
     "elo_provisional": false,
     "height_in": 64.0,
     "id": "8d3273573b85be09",
@@ -13452,7 +13452,7 @@
   "9384e71bca6c409d": {
     "best_win": {
       "date": "2025-04-12",
-      "elo": 1463,
+      "elo": 1464,
       "opponent": "Tresean Gore",
       "opponent_id": "147e70aa6cc48cfc"
     },
@@ -13990,7 +13990,7 @@
     "dob": "1990-10-12",
     "elo": 1623,
     "elo_inactive": false,
-    "elo_peak": 1656,
+    "elo_peak": 1657,
     "elo_provisional": false,
     "height_in": 64.0,
     "id": "98aa60cf58071fd6",
@@ -15097,7 +15097,7 @@
   "a6eb54ae17a551be": {
     "best_win": {
       "date": "2024-11-23",
-      "elo": 1554,
+      "elo": 1555,
       "opponent": "Wang Cong",
       "opponent_id": "2997e7fe3c9d3d4a"
     },
@@ -15343,7 +15343,7 @@
     },
     "details_fetched_at": "2026-12-17T06:00:04Z",
     "dob": "1988-12-08",
-    "elo": 1407,
+    "elo": 1408,
     "elo_inactive": false,
     "elo_peak": 1595,
     "elo_provisional": false,
@@ -15562,7 +15562,7 @@
   "abcf2cc6efc42031": {
     "best_win": {
       "date": "2024-10-05",
-      "elo": 1547,
+      "elo": 1548,
       "opponent": "Marina Rodriguez",
       "opponent_id": "cd2c4d30c6e13b47"
     },
@@ -15657,7 +15657,7 @@
   "ad5cb64af10fc946": {
     "best_win": {
       "date": "2026-08-15",
-      "elo": 1459,
+      "elo": 1460,
       "opponent": "Eric McConico",
       "opponent_id": "9508cc6184cb2450"
     },
@@ -17071,6 +17071,56 @@
       "l": 0,
       "nc": 0,
       "w": 8
+    },
+    "stance": "Orthodox"
+  },
+  "bc7f4b2d4c2724a2": {
+    "best_win": {
+      "date": "2026-03-28",
+      "elo": 1563,
+      "opponent": "Marcin Tybura",
+      "opponent_id": "c9cf753cfdf77fc2"
+    },
+    "details_fetched_at": "2026-12-28T06:00:05Z",
+    "dob": "1990-07-04",
+    "elo": 1479,
+    "elo_inactive": false,
+    "elo_peak": null,
+    "elo_provisional": true,
+    "height_in": 75.0,
+    "id": "bc7f4b2d4c2724a2",
+    "image": "images/bc7f4b2d4c2724a2.webp",
+    "name": "Tyrell Fortune",
+    "nickname": null,
+    "p4p_rank": null,
+    "reach_in": 75.0,
+    "recent_fights": [
+      {
+        "date": "2026-07-25",
+        "event": "UFC Fight Night: Ankalaev vs. Guskov",
+        "method": "KO/TKO",
+        "opponent": "Rizvan Kuniev",
+        "opponent_id": "739fd4fbb5d862f4",
+        "result": "loss",
+        "round": 3,
+        "time": "1:12"
+      },
+      {
+        "date": "2026-03-28",
+        "event": "UFC Fight Night: Adesanya vs. Pyfer",
+        "method": "U-DEC",
+        "opponent": "Marcin Tybura",
+        "opponent_id": "c9cf753cfdf77fc2",
+        "result": "win",
+        "round": 3,
+        "time": "5:00"
+      }
+    ],
+    "record": {
+      "d": 0,
+      "l": 4,
+      "nc": 2,
+      "w": 18
     },
     "stance": "Orthodox"
   },
@@ -19153,7 +19203,7 @@
     },
     "details_fetched_at": "2026-11-08T20:17:04Z",
     "dob": "1999-08-26",
-    "elo": 1623,
+    "elo": 1622,
     "elo_inactive": false,
     "elo_peak": null,
     "elo_provisional": true,
@@ -21413,7 +21463,7 @@
     },
     "details_fetched_at": "2026-10-28T08:08:48Z",
     "dob": "1996-10-11",
-    "elo": 1704,
+    "elo": 1703,
     "elo_inactive": false,
     "elo_peak": 1711,
     "elo_provisional": false,
@@ -22073,7 +22123,7 @@
     },
     "details_fetched_at": "2026-12-13T05:17:03Z",
     "dob": "1994-12-30",
-    "elo": 1698,
+    "elo": 1697,
     "elo_inactive": false,
     "elo_peak": 1699,
     "elo_provisional": false,
@@ -22583,7 +22633,7 @@
     },
     "details_fetched_at": "2026-10-25T18:18:58Z",
     "dob": null,
-    "elo": 1589,
+    "elo": 1588,
     "elo_inactive": false,
     "elo_peak": null,
     "elo_provisional": true,
@@ -22731,6 +22781,66 @@
       "l": 9,
       "nc": 0,
       "w": 18
+    },
+    "stance": "Orthodox"
+  },
+  "fa6796c55d6c5440": {
+    "best_win": {
+      "date": "2024-03-09",
+      "elo": 1718,
+      "opponent": "Jailton Almeida",
+      "opponent_id": "41e83a89929d1327"
+    },
+    "details_fetched_at": "2026-12-28T06:00:05Z",
+    "dob": "1991-02-18",
+    "elo": 1609,
+    "elo_inactive": false,
+    "elo_peak": 1738,
+    "elo_provisional": false,
+    "height_in": 76.0,
+    "id": "fa6796c55d6c5440",
+    "image": "images/fa6796c55d6c5440.webp",
+    "name": "Curtis Blaydes",
+    "nickname": "Razor",
+    "p4p_rank": null,
+    "reach_in": 80.0,
+    "recent_fights": [
+      {
+        "date": "2026-09-12",
+        "event": "Noche UFC: Silva vs. Delgado",
+        "method": "U-DEC",
+        "opponent": "Waldo Cortes Acosta",
+        "opponent_id": "fc08099550072fe4",
+        "result": "win",
+        "round": 3,
+        "time": "5:00"
+      },
+      {
+        "date": "2026-04-11",
+        "event": "UFC 327: Prochazka vs. Ulberg",
+        "method": "U-DEC",
+        "opponent": "Josh Hokit",
+        "opponent_id": "955da1675ad58a50",
+        "result": "loss",
+        "round": 3,
+        "time": "5:00"
+      },
+      {
+        "date": "2025-06-21",
+        "event": "UFC Fight Night: Hill vs. Rountree Jr.",
+        "method": "S-DEC",
+        "opponent": "Rizvan Kuniev",
+        "opponent_id": "739fd4fbb5d862f4",
+        "result": "win",
+        "round": 3,
+        "time": "5:00"
+      }
+    ],
+    "record": {
+      "d": 0,
+      "l": 6,
+      "nc": 1,
+      "w": 20
     },
     "stance": "Orthodox"
   },
