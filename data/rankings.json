@@ -18,7 +18,7 @@
     },
     {
       "division": "Bantamweight",
-      "elo": 1758,
+      "elo": 1757,
       "id": "d661ce4da776fc20",
       "name": "Petr Yan",
       "p4p_rank": 3,
@@ -42,7 +42,7 @@
     },
     {
       "division": "Light Heavyweight",
-      "elo": 1740,
+      "elo": 1739,
       "id": "b4b496ec2197ee3e",
       "name": "Navajo Stirling",
       "p4p_rank": 5,
@@ -178,7 +178,7 @@
     },
     {
       "division": "Light Heavyweight",
-      "elo": 1697,
+      "elo": 1696,
       "id": "d802174b0c0c1f4e",
       "name": "Magomed Ankalaev",
       "p4p_rank": null,
@@ -266,7 +266,7 @@
     },
     {
       "division": "Bantamweight",
-      "elo": 1681,
+      "elo": 1680,
       "id": "a09ed60aa67a3f67",
       "name": "Farid Basharat",
       "p4p_rank": null,
@@ -346,7 +346,7 @@
     },
     {
       "division": "Middleweight",
-      "elo": 1670,
+      "elo": 1669,
       "id": "c1085e1701b13eca",
       "name": "Joe Pyfer",
       "p4p_rank": null,
@@ -946,7 +946,7 @@
     },
     {
       "division": "Middleweight",
-      "elo": 1605,
+      "elo": 1604,
       "id": "093e1f5bb73850be",
       "name": "Anthony Hernandez",
       "p4p_rank": null,
@@ -1050,7 +1050,7 @@
     },
     {
       "division": "Welterweight",
-      "elo": 1594,
+      "elo": 1593,
       "id": "bf2c8e01b07d3eb1",
       "name": "Myktybek Orolbai",
       "p4p_rank": null,
@@ -1082,7 +1082,7 @@
     },
     {
       "division": "Lightweight",
-      "elo": 1593,
+      "elo": 1592,
       "id": "5870c541798124ae",
       "name": "Manoel Sousa",
       "p4p_rank": null,
@@ -1330,7 +1330,7 @@
     },
     {
       "division": "Welterweight",
-      "elo": 1574,
+      "elo": 1573,
       "id": "4a07b1988477502c",
       "name": "Seokhyeon Ko",
       "p4p_rank": null,
@@ -1650,7 +1650,7 @@
     },
     {
       "division": "Middleweight",
-      "elo": 1550,
+      "elo": 1549,
       "id": "8ebc3a8da015d70c",
       "name": "Cam Rowston",
       "p4p_rank": null,
@@ -2962,7 +2962,7 @@
     },
     {
       "division": "Middleweight",
-      "elo": 1486,
+      "elo": 1487,
       "id": "3eeec2f53cebdf12",
       "name": "Jackson McVey",
       "p4p_rank": null,
@@ -3818,7 +3818,7 @@
     },
     {
       "division": "Bantamweight",
-      "elo": 1434,
+      "elo": 1435,
       "id": "a24bc9922ee76e9f",
       "name": "Asaf Chopurov",
       "p4p_rank": null,
@@ -4498,7 +4498,7 @@
     },
     {
       "division": "Women's Bantamweight",
-      "elo": 1377,
+      "elo": 1378,
       "id": "60193e707634e560",
       "name": "Montse Rendon",
       "p4p_rank": null,
@@ -4914,7 +4914,7 @@
     },
     {
       "division": "Welterweight",
-      "elo": 1344,
+      "elo": 1345,
       "id": "4dcfb28c011c11b2",
       "name": "Wellington Turman",
       "p4p_rank": null,
@@ -4946,7 +4946,7 @@
     },
     {
       "division": "Flyweight",
-      "elo": 1342,
+      "elo": 1343,
       "id": "6d68c1afe954f121",
       "name": "Ode Osbourne",
       "p4p_rank": null,
@@ -5202,7 +5202,7 @@
     },
     {
       "division": "Flyweight",
-      "elo": 1276,
+      "elo": 1277,
       "id": "2bd98ab77a8daa75",
       "name": "Stewart Nicoll",
       "p4p_rank": null,
@@ -5225,7 +5225,7 @@
       "provisional": false
     }
   ],
-  "as_of": "2026-12-28",
+  "as_of": "2026-12-29",
   "p4p": {
     "men": [
       {
@@ -5246,7 +5246,7 @@
       },
       {
         "division": "Bantamweight",
-        "elo": 1758,
+        "elo": 1757,
         "id": "d661ce4da776fc20",
         "image": "images/d661ce4da776fc20.webp",
         "name": "Petr Yan",
@@ -5262,7 +5262,7 @@
       },
       {
         "division": "Light Heavyweight",
-        "elo": 1740,
+        "elo": 1739,
         "id": "b4b496ec2197ee3e",
         "image": "images/b4b496ec2197ee3e.webp",
         "name": "Navajo Stirling",
