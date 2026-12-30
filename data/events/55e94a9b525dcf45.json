@@ -360,7 +360,7 @@
       "elo": {
         "blue_delta": -75,
         "blue_p4p_rank": null,
-        "blue_pre": 1504,
+        "blue_pre": 1505,
         "red_delta": 59,
         "red_p4p_rank": null,
         "red_pre": 1465
@@ -814,7 +814,7 @@
       "elo": {
         "blue_delta": -73,
         "blue_p4p_rank": null,
-        "blue_pre": 1524,
+        "blue_pre": 1525,
         "red_delta": 64,
         "red_p4p_rank": null,
         "red_pre": 1448

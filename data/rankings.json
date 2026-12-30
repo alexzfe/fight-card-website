@@ -34,7 +34,7 @@
     },
     {
       "division": "Light Heavyweight",
-      "elo": 1746,
+      "elo": 1745,
       "id": "9014c02eff8b3d62",
       "name": "Carlos Ulberg",
       "p4p_rank": 4,
@@ -482,7 +482,7 @@
     },
     {
       "division": "Bantamweight",
-      "elo": 1647,
+      "elo": 1646,
       "id": "d776b5814f2400b4",
       "name": "Ethyn Ewing",
       "p4p_rank": null,
@@ -538,7 +538,7 @@
     },
     {
       "division": "Middleweight",
-      "elo": 1643,
+      "elo": 1642,
       "id": "a93f94c923c3a9cb",
       "name": "Christian Leroy Duncan",
       "p4p_rank": null,
@@ -554,7 +554,7 @@
     },
     {
       "division": "Welterweight",
-      "elo": 1642,
+      "elo": 1641,
       "id": "150ff4cc642270b9",
       "name": "Max Holloway",
       "p4p_rank": null,
@@ -618,7 +618,7 @@
     },
     {
       "division": "Welterweight",
-      "elo": 1634,
+      "elo": 1633,
       "id": "a3dda21be645be93",
       "name": "Jean-Paul Lebosnoyani",
       "p4p_rank": null,
@@ -626,7 +626,7 @@
     },
     {
       "division": "Women's Strawweight",
-      "elo": 1634,
+      "elo": 1633,
       "id": "7447e9f28508106a",
       "name": "Mackenzie Dern",
       "p4p_rank": 8,
@@ -1242,7 +1242,7 @@
     },
     {
       "division": "Welterweight",
-      "elo": 1581,
+      "elo": 1580,
       "id": "0859524157a19045",
       "name": "Ty Miller",
       "p4p_rank": null,
@@ -1642,7 +1642,7 @@
     },
     {
       "division": "Heavyweight",
-      "elo": 1550,
+      "elo": 1549,
       "id": "fc08099550072fe4",
       "name": "Waldo Cortes Acosta",
       "p4p_rank": null,
@@ -3450,7 +3450,7 @@
     },
     {
       "division": "Women's Flyweight",
-      "elo": 1456,
+      "elo": 1457,
       "id": "a4a80dd7336ffd59",
       "name": "Melissa Gatto",
       "p4p_rank": null,
@@ -4162,7 +4162,7 @@
     },
     {
       "division": "Flyweight",
-      "elo": 1405,
+      "elo": 1406,
       "id": "34b96d52db1d26e6",
       "name": "Kevin Borjas",
       "p4p_rank": null,
@@ -4298,7 +4298,7 @@
     },
     {
       "division": "Lightweight",
-      "elo": 1394,
+      "elo": 1395,
       "id": "18968f97ad34f15c",
       "name": "Jeremy Stephens",
       "p4p_rank": null,
@@ -4826,7 +4826,7 @@
     },
     {
       "division": "Featherweight",
-      "elo": 1352,
+      "elo": 1353,
       "id": "2dbc60c52de126d8",
       "name": "Harry Hardwick",
       "p4p_rank": null,
@@ -4930,7 +4930,7 @@
     },
     {
       "division": "Featherweight",
-      "elo": 1343,
+      "elo": 1344,
       "id": "fd7ab338e4953644",
       "name": "Manolo Zecchini",
       "p4p_rank": null,
@@ -5225,7 +5225,7 @@
       "provisional": false
     }
   ],
-  "as_of": "2026-12-29",
+  "as_of": "2026-12-30",
   "p4p": {
     "men": [
       {
@@ -5254,7 +5254,7 @@
       },
       {
         "division": "Light Heavyweight",
-        "elo": 1746,
+        "elo": 1745,
         "id": "9014c02eff8b3d62",
         "image": "images/9014c02eff8b3d62.webp",
         "name": "Carlos Ulberg",
@@ -5408,7 +5408,7 @@
       },
       {
         "division": "Women's Strawweight",
-        "elo": 1634,
+        "elo": 1633,
         "id": "7447e9f28508106a",
         "image": "images/7447e9f28508106a.webp",
         "name": "Mackenzie Dern",

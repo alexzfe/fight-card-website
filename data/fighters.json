@@ -432,7 +432,7 @@
   "04c8b08b16a5b99e": {
     "best_win": {
       "date": "2021-06-26",
-      "elo": 1520,
+      "elo": 1521,
       "opponent": "Ovince Saint Preux",
       "opponent_id": "50db8711c70196cd"
     },
@@ -927,7 +927,7 @@
   "07225ba28ae309b6": {
     "best_win": {
       "date": "2021-12-11",
-      "elo": 1711,
+      "elo": 1712,
       "opponent": "Dustin Poirier",
       "opponent_id": "029eaff01e6bb8f0"
     },
@@ -1097,7 +1097,7 @@
   "07f959e6596307bb": {
     "best_win": {
       "date": "2025-03-15",
-      "elo": 1453,
+      "elo": 1454,
       "opponent": "Josias Musasa",
       "opponent_id": "723b64c0e9a8f348"
     },
@@ -1203,7 +1203,7 @@
     },
     "details_fetched_at": "2026-11-30T06:00:05Z",
     "dob": "2000-06-04",
-    "elo": 1581,
+    "elo": 1580,
     "elo_inactive": false,
     "elo_peak": null,
     "elo_provisional": true,
@@ -3202,7 +3202,7 @@
   "22e07d3da1aa3475": {
     "best_win": {
       "date": "2025-08-02",
-      "elo": 1450,
+      "elo": 1451,
       "opponent": "Nick Klein",
       "opponent_id": "7eaa5e31c2dd86aa"
     },
@@ -3742,7 +3742,7 @@
   "262d32ebda89efc4": {
     "best_win": {
       "date": "2026-10-03",
-      "elo": 1652,
+      "elo": 1653,
       "opponent": "Wang Cong",
       "opponent_id": "2997e7fe3c9d3d4a"
     },
@@ -4831,7 +4831,7 @@
       "opponent": "King Green",
       "opponent_id": "887961364be5ceb3"
     },
-    "details_fetched_at": "2026-10-28T08:08:48Z",
+    "details_fetched_at": "2026-12-30T06:00:04Z",
     "dob": "1996-04-27",
     "elo": 1610,
     "elo_inactive": false,
@@ -8530,7 +8530,7 @@
     "dob": "1991-06-12",
     "elo": 1482,
     "elo_inactive": false,
-    "elo_peak": 1612,
+    "elo_peak": 1613,
     "elo_provisional": false,
     "height_in": 72.0,
     "id": "5f61780fe5e9b6d0",
@@ -9450,7 +9450,7 @@
     "dob": "1984-10-26",
     "elo": 1452,
     "elo_inactive": false,
-    "elo_peak": 1788,
+    "elo_peak": 1789,
     "elo_provisional": false,
     "height_in": 68.0,
     "id": "6a2f7c151031653d",
@@ -12428,7 +12428,7 @@
     },
     "details_fetched_at": "2026-12-13T05:17:03Z",
     "dob": "1996-03-01",
-    "elo": 1711,
+    "elo": 1710,
     "elo_inactive": true,
     "elo_peak": 1751,
     "elo_provisional": false,
@@ -14658,7 +14658,7 @@
     },
     "details_fetched_at": "2026-11-01T06:00:04Z",
     "dob": "1999-01-27",
-    "elo": 1634,
+    "elo": 1633,
     "elo_inactive": false,
     "elo_peak": null,
     "elo_provisional": false,
@@ -14898,7 +14898,7 @@
     },
     "details_fetched_at": "2026-10-28T08:08:48Z",
     "dob": "1996-05-02",
-    "elo": 1456,
+    "elo": 1457,
     "elo_inactive": false,
     "elo_peak": 1527,
     "elo_provisional": false,
@@ -15223,7 +15223,7 @@
     },
     "details_fetched_at": "2026-10-28T08:08:48Z",
     "dob": "1995-07-24",
-    "elo": 1643,
+    "elo": 1642,
     "elo_inactive": false,
     "elo_peak": 1703,
     "elo_provisional": false,
@@ -17450,7 +17450,7 @@
     "dob": "1996-09-17",
     "elo": 1669,
     "elo_inactive": false,
-    "elo_peak": 1688,
+    "elo_peak": 1689,
     "elo_provisional": false,
     "height_in": 74.0,
     "id": "c1085e1701b13eca",
@@ -18098,6 +18098,66 @@
       "w": 13
     },
     "stance": "Orthodox"
+  },
+  "c814b4c899793af6": {
+    "best_win": {
+      "date": "2025-06-21",
+      "elo": 1653,
+      "opponent": "Ignacio Bahamondes",
+      "opponent_id": "e4a47b07044ddd72"
+    },
+    "details_fetched_at": "2026-12-30T06:00:04Z",
+    "dob": "1993-03-05",
+    "elo": 1572,
+    "elo_inactive": false,
+    "elo_peak": 1701,
+    "elo_provisional": false,
+    "height_in": 68.0,
+    "id": "c814b4c899793af6",
+    "image": "images/c814b4c899793af6.webp",
+    "name": "Rafael Fiziev",
+    "nickname": "Ataman",
+    "p4p_rank": null,
+    "reach_in": 71.0,
+    "recent_fights": [
+      {
+        "date": "2026-06-27",
+        "event": "UFC Fight Night: Fiziev vs. Torres",
+        "method": "KO/TKO",
+        "opponent": "Manuel Torres",
+        "opponent_id": "2e7878927067fdca",
+        "result": "win",
+        "round": 2,
+        "time": "0:15"
+      },
+      {
+        "date": "2026-01-31",
+        "event": "UFC 325: Volkanovski vs. Lopes 2",
+        "method": "KO/TKO",
+        "opponent": "Mauricio Ruffy",
+        "opponent_id": "9c393e836a852f30",
+        "result": "loss",
+        "round": 2,
+        "time": "4:30"
+      },
+      {
+        "date": "2025-06-21",
+        "event": "UFC Fight Night: Hill vs. Rountree Jr.",
+        "method": "U-DEC",
+        "opponent": "Ignacio Bahamondes",
+        "opponent_id": "e4a47b07044ddd72",
+        "result": "win",
+        "round": 3,
+        "time": "5:00"
+      }
+    ],
+    "record": {
+      "d": 0,
+      "l": 5,
+      "nc": 0,
+      "w": 14
+    },
+    "stance": "Switch"
   },
   "c88f8a9c1ea7165d": {
     "best_win": {
@@ -19443,7 +19503,7 @@
     },
     "details_fetched_at": "2026-12-13T02:17:03Z",
     "dob": "1996-02-19",
-    "elo": 1647,
+    "elo": 1646,
     "elo_inactive": false,
     "elo_peak": null,
     "elo_provisional": false,
@@ -22973,7 +23033,7 @@
     },
     "details_fetched_at": "2026-11-08T20:17:04Z",
     "dob": "1991-10-03",
-    "elo": 1550,
+    "elo": 1549,
     "elo_inactive": false,
     "elo_peak": 1714,
     "elo_provisional": false,
@@ -23148,7 +23208,7 @@
     "best_win": null,
     "details_fetched_at": "2026-12-11T06:00:04Z",
     "dob": "1996-10-22",
-    "elo": 1343,
+    "elo": 1344,
     "elo_inactive": false,
     "elo_peak": null,
     "elo_provisional": true,

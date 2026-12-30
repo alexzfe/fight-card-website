@@ -1,0 +1,23 @@
+{
+  "date": "2027-02-27",
+  "fights": [
+    {
+      "blue": "323d4ca260dfa0ba",
+      "elo": null,
+      "finish_tier": "high",
+      "form": null,
+      "id": "843dd76c50cae0f6-1",
+      "red": "c814b4c899793af6",
+      "result": null,
+      "segment": "main",
+      "tier_frozen_at": null,
+      "title_fight": false,
+      "weight_class": "Lightweight"
+    }
+  ],
+  "id": "843dd76c50cae0f6",
+  "location": "Las Vegas, Nevada, USA",
+  "name": "UFC Fight Night: Fiziev vs. Ribovics",
+  "slug": "ufc-fight-night-fiziev-vs-ribovics",
+  "status": "upcoming"
+}
