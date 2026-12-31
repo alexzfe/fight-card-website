@@ -290,7 +290,7 @@
     },
     {
       "division": "Bantamweight",
-      "elo": 1679,
+      "elo": 1678,
       "id": "7478b7f959ba61f5",
       "name": "Elijah Smith",
       "p4p_rank": null,
@@ -306,7 +306,7 @@
     },
     {
       "division": "Women's Bantamweight",
-      "elo": 1675,
+      "elo": 1674,
       "id": "1af1170ed937cba7",
       "name": "Kayla Harrison",
       "p4p_rank": null,
@@ -434,7 +434,7 @@
     },
     {
       "division": "Featherweight",
-      "elo": 1652,
+      "elo": 1651,
       "id": "396fe87b84ac2e1c",
       "name": "Lerone Murphy",
       "p4p_rank": null,
@@ -562,7 +562,7 @@
     },
     {
       "division": "Featherweight",
-      "elo": 1641,
+      "elo": 1640,
       "id": "791c8437b341fba5",
       "name": "Joanderson Brito",
       "p4p_rank": null,
@@ -674,7 +674,7 @@
     },
     {
       "division": "Featherweight",
-      "elo": 1627,
+      "elo": 1626,
       "id": "18d01f7f8338ae72",
       "name": "Vinicius Oliveira",
       "p4p_rank": null,
@@ -778,7 +778,7 @@
     },
     {
       "division": "Featherweight",
-      "elo": 1618,
+      "elo": 1617,
       "id": "97cf1a2c7c5e7889",
       "name": "Steve Garcia",
       "p4p_rank": null,
@@ -1370,7 +1370,7 @@
     },
     {
       "division": "Bantamweight",
-      "elo": 1572,
+      "elo": 1571,
       "id": "0e6bc8d1d6c0ad90",
       "name": "Abdul Hussein",
       "p4p_rank": null,
@@ -1498,7 +1498,7 @@
     },
     {
       "division": "Flyweight",
-      "elo": 1562,
+      "elo": 1561,
       "id": "253076a23d03dcd0",
       "name": "Allan Nascimento",
       "p4p_rank": null,
@@ -1970,7 +1970,7 @@
     },
     {
       "division": "Featherweight",
-      "elo": 1534,
+      "elo": 1533,
       "id": "e1d40e8782d80bc2",
       "name": "William Gomis",
       "p4p_rank": null,
@@ -4322,7 +4322,7 @@
     },
     {
       "division": "Heavyweight",
-      "elo": 1393,
+      "elo": 1394,
       "id": "20e04625a5395a06",
       "name": "Lucas Armand",
       "p4p_rank": null,
@@ -4418,7 +4418,7 @@
     },
     {
       "division": "Women's Flyweight",
-      "elo": 1384,
+      "elo": 1385,
       "id": "40a7ec5d1ad6ffa8",
       "name": "Anna Melisano",
       "p4p_rank": null,
@@ -4802,7 +4802,7 @@
     },
     {
       "division": "Featherweight",
-      "elo": 1353,
+      "elo": 1354,
       "id": "0bc697c5936a2d0a",
       "name": "Trevor Peek",
       "p4p_rank": null,
@@ -4954,7 +4954,7 @@
     },
     {
       "division": "Lightweight",
-      "elo": 1340,
+      "elo": 1341,
       "id": "e5864a42c80294f6",
       "name": "Josiah Harrell",
       "p4p_rank": null,
@@ -5122,7 +5122,7 @@
     },
     {
       "division": "Bantamweight",
-      "elo": 1315,
+      "elo": 1316,
       "id": "37098a6e6c27fb66",
       "name": "Vince Morales",
       "p4p_rank": null,
@@ -5225,7 +5225,7 @@
       "provisional": false
     }
   ],
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "p4p": {
     "men": [
       {
