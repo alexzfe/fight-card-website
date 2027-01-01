@@ -58,7 +58,7 @@
     },
     {
       "division": "Heavyweight",
-      "elo": 1724,
+      "elo": 1723,
       "id": "787bb1f087ccff8a",
       "name": "Ciryl Gane",
       "p4p_rank": 7,
@@ -114,7 +114,7 @@
     },
     {
       "division": "Middleweight",
-      "elo": 1711,
+      "elo": 1710,
       "id": "4126a78111c0855a",
       "name": "Caio Borralho",
       "p4p_rank": 14,
@@ -282,7 +282,7 @@
     },
     {
       "division": "Women's Flyweight",
-      "elo": 1680,
+      "elo": 1679,
       "id": "a9e260472d321361",
       "name": "Jasmine Jasudavicius",
       "p4p_rank": 3,
@@ -298,7 +298,7 @@
     },
     {
       "division": "Bantamweight",
-      "elo": 1676,
+      "elo": 1675,
       "id": "bc711b6dd95c1af6",
       "name": "Mario Bautista",
       "p4p_rank": null,
@@ -362,7 +362,7 @@
     },
     {
       "division": "Women's Strawweight",
-      "elo": 1664,
+      "elo": 1663,
       "id": "545092d13c67aa49",
       "name": "Alexia Thainara",
       "p4p_rank": null,
@@ -426,7 +426,7 @@
     },
     {
       "division": "Bantamweight",
-      "elo": 1652,
+      "elo": 1651,
       "id": "6e743a33d56bdaa4",
       "name": "Payton Talbott",
       "p4p_rank": null,
@@ -650,7 +650,7 @@
     },
     {
       "division": "Middleweight",
-      "elo": 1628,
+      "elo": 1627,
       "id": "9d83f6da776ff7d6",
       "name": "Roman Kopylov",
       "p4p_rank": null,
@@ -794,7 +794,7 @@
     },
     {
       "division": "Women's Bantamweight",
-      "elo": 1616,
+      "elo": 1615,
       "id": "eff9074bc066f0f2",
       "name": "Bia Mesquita",
       "p4p_rank": null,
@@ -842,7 +842,7 @@
     },
     {
       "division": "Middleweight",
-      "elo": 1614,
+      "elo": 1613,
       "id": "e463ce0a2ca474f4",
       "name": "Ryan Gandra",
       "p4p_rank": null,
@@ -1234,7 +1234,7 @@
     },
     {
       "division": "Featherweight",
-      "elo": 1581,
+      "elo": 1580,
       "id": "e00a3dee329a51f7",
       "name": "Jamall Emmers",
       "p4p_rank": null,
@@ -1634,7 +1634,7 @@
     },
     {
       "division": "Heavyweight",
-      "elo": 1550,
+      "elo": 1549,
       "id": "182a73d5b4e57871",
       "name": "Jovan Leka",
       "p4p_rank": null,
@@ -3154,7 +3154,7 @@
     },
     {
       "division": "Middleweight",
-      "elo": 1478,
+      "elo": 1479,
       "id": "9384e71bca6c409d",
       "name": "Marco Tulio",
       "p4p_rank": null,
@@ -4282,7 +4282,7 @@
     },
     {
       "division": "Heavyweight",
-      "elo": 1396,
+      "elo": 1397,
       "id": "140567899d98978a",
       "name": "Robelis Despaigne",
       "p4p_rank": null,
@@ -4426,7 +4426,7 @@
     },
     {
       "division": "Heavyweight",
-      "elo": 1384,
+      "elo": 1385,
       "id": "23a81656507b56a3",
       "name": "Terrance Chatman",
       "p4p_rank": null,
@@ -4450,7 +4450,7 @@
     },
     {
       "division": "Women's Strawweight",
-      "elo": 1383,
+      "elo": 1384,
       "id": "651d209fa8c8cd83",
       "name": "Gigi Canuto",
       "p4p_rank": null,
@@ -5090,7 +5090,7 @@
     },
     {
       "division": "Middleweight",
-      "elo": 1320,
+      "elo": 1321,
       "id": "f96856f9d69fd7e4",
       "name": "Robert Bryczek",
       "p4p_rank": null,
@@ -5178,7 +5178,7 @@
     },
     {
       "division": "Welterweight",
-      "elo": 1290,
+      "elo": 1291,
       "id": "9eed2bcc9e0b92af",
       "name": "Leon Shahbazyan",
       "p4p_rank": null,
@@ -5225,7 +5225,7 @@
       "provisional": false
     }
   ],
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "p4p": {
     "men": [
       {
@@ -5278,7 +5278,7 @@
       },
       {
         "division": "Heavyweight",
-        "elo": 1724,
+        "elo": 1723,
         "id": "787bb1f087ccff8a",
         "image": "images/787bb1f087ccff8a.webp",
         "name": "Ciryl Gane",
@@ -5334,7 +5334,7 @@
       },
       {
         "division": "Middleweight",
-        "elo": 1711,
+        "elo": 1710,
         "id": "4126a78111c0855a",
         "image": "images/4126a78111c0855a.webp",
         "name": "Caio Borralho",
@@ -5368,7 +5368,7 @@
       },
       {
         "division": "Women's Flyweight",
-        "elo": 1680,
+        "elo": 1679,
         "id": "a9e260472d321361",
         "image": "images/a9e260472d321361.webp",
         "name": "Jasmine Jasudavicius",
