@@ -2243,7 +2243,7 @@
     },
     "details_fetched_at": "2026-12-03T06:00:05Z",
     "dob": "1999-12-28",
-    "elo": 1736,
+    "elo": 1735,
     "elo_inactive": false,
     "elo_peak": 1748,
     "elo_provisional": false,
@@ -5107,13 +5107,13 @@
   "35673bf5204524ee": {
     "best_win": {
       "date": "2025-11-15",
-      "elo": 1539,
+      "elo": 1540,
       "opponent": "Rodolfo Vieira",
       "opponent_id": "260e9e0d4954aea6"
     },
     "details_fetched_at": "2026-12-26T06:00:04Z",
     "dob": "1996-01-14",
-    "elo": 1643,
+    "elo": 1642,
     "elo_inactive": false,
     "elo_peak": 1655,
     "elo_provisional": false,
@@ -7400,7 +7400,7 @@
     "dob": "1986-06-04",
     "elo": 1489,
     "elo_inactive": false,
-    "elo_peak": 1650,
+    "elo_peak": 1651,
     "elo_provisional": false,
     "height_in": 70.0,
     "id": "511e82663651438d",
@@ -8010,7 +8010,7 @@
     "dob": "1988-06-06",
     "elo": 1362,
     "elo_inactive": false,
-    "elo_peak": 1558,
+    "elo_peak": 1559,
     "elo_provisional": false,
     "height_in": 69.0,
     "id": "583ee11abddfc581",
@@ -8488,7 +8488,7 @@
     "best_win": null,
     "details_fetched_at": "2026-11-21T16:17:03Z",
     "dob": "1995-08-07",
-    "elo": 1368,
+    "elo": 1369,
     "elo_inactive": false,
     "elo_peak": null,
     "elo_provisional": true,
@@ -12277,7 +12277,7 @@
   "859e0dafd04fe1ca": {
     "best_win": {
       "date": "2026-12-05",
-      "elo": 1364,
+      "elo": 1365,
       "opponent": "Robert Bryczek",
       "opponent_id": "f96856f9d69fd7e4"
     },
@@ -14892,7 +14892,7 @@
   "a4a80dd7336ffd59": {
     "best_win": {
       "date": "2021-12-18",
-      "elo": 1470,
+      "elo": 1471,
       "opponent": "Sijara Eubanks",
       "opponent_id": "4234f0097c83fa62"
     },
@@ -15510,7 +15510,7 @@
     "dob": "1992-03-21",
     "elo": 1475,
     "elo_inactive": false,
-    "elo_peak": 1668,
+    "elo_peak": 1669,
     "elo_provisional": false,
     "height_in": 66.0,
     "id": "ab2b4ff41d6ebe0f",
@@ -17628,7 +17628,7 @@
     },
     "details_fetched_at": "2026-11-08T20:17:04Z",
     "dob": "1992-03-30",
-    "elo": 1621,
+    "elo": 1620,
     "elo_inactive": false,
     "elo_peak": 1623,
     "elo_provisional": false,
@@ -18220,7 +18220,7 @@
     "dob": null,
     "elo": 1579,
     "elo_inactive": false,
-    "elo_peak": 1581,
+    "elo_peak": 1582,
     "elo_provisional": false,
     "height_in": 70.0,
     "id": "ca28cdf526d6b6e9",
@@ -18392,7 +18392,7 @@
   "cbf5e6f231b55443": {
     "best_win": {
       "date": "2023-02-11",
-      "elo": 1650,
+      "elo": 1651,
       "opponent": "Josh Emmett",
       "opponent_id": "fba03cd6cc28dc41"
     },
@@ -19443,7 +19443,7 @@
     },
     "details_fetched_at": "2026-10-28T08:08:48Z",
     "dob": "1993-02-27",
-    "elo": 1430,
+    "elo": 1431,
     "elo_inactive": false,
     "elo_peak": 1527,
     "elo_provisional": false,
@@ -19805,7 +19805,7 @@
     "dob": "1995-03-23",
     "elo": 1514,
     "elo_inactive": false,
-    "elo_peak": 1585,
+    "elo_peak": 1586,
     "elo_provisional": false,
     "height_in": 67.0,
     "id": "d8c811df0386d5e8",
@@ -20383,7 +20383,7 @@
     },
     "details_fetched_at": "2026-10-25T18:18:58Z",
     "dob": null,
-    "elo": 1718,
+    "elo": 1717,
     "elo_inactive": false,
     "elo_peak": 1807,
     "elo_provisional": false,
@@ -22297,7 +22297,7 @@
   "f1d64ae34e088832": {
     "best_win": {
       "date": "2025-10-18",
-      "elo": 1597,
+      "elo": 1598,
       "opponent": "Davey Grant",
       "opponent_id": "113df4fde64735c6"
     },

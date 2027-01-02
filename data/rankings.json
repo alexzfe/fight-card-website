@@ -50,7 +50,7 @@
     },
     {
       "division": "Lightweight",
-      "elo": 1736,
+      "elo": 1735,
       "id": "17734443a833cdf7",
       "name": "Quillan Salkilld",
       "p4p_rank": 6,
@@ -74,7 +74,7 @@
     },
     {
       "division": "Featherweight",
-      "elo": 1718,
+      "elo": 1717,
       "id": "e1248941344b3288",
       "name": "Alexander Volkanovski",
       "p4p_rank": 9,
@@ -474,7 +474,7 @@
     },
     {
       "division": "Flyweight",
-      "elo": 1647,
+      "elo": 1646,
       "id": "4461d7e47375a895",
       "name": "Tatsuro Taira",
       "p4p_rank": null,
@@ -530,7 +530,7 @@
     },
     {
       "division": "Middleweight",
-      "elo": 1643,
+      "elo": 1642,
       "id": "35673bf5204524ee",
       "name": "Bo Nickal",
       "p4p_rank": null,
@@ -738,7 +738,7 @@
     },
     {
       "division": "Heavyweight",
-      "elo": 1621,
+      "elo": 1620,
       "id": "c21f26bbde777573",
       "name": "Johnny Walker",
       "p4p_rank": null,
@@ -970,7 +970,7 @@
     },
     {
       "division": "Lightweight",
-      "elo": 1603,
+      "elo": 1602,
       "id": "72db2a14ffa73ece",
       "name": "Mateusz Gamrot",
       "p4p_rank": null,
@@ -1098,7 +1098,7 @@
     },
     {
       "division": "Heavyweight",
-      "elo": 1592,
+      "elo": 1591,
       "id": "41e83a89929d1327",
       "name": "Jailton Almeida",
       "p4p_rank": null,
@@ -2034,7 +2034,7 @@
     },
     {
       "division": "Featherweight",
-      "elo": 1529,
+      "elo": 1528,
       "id": "5ec591b78349ba7e",
       "name": "Christian Rodriguez",
       "p4p_rank": null,
@@ -3882,7 +3882,7 @@
     },
     {
       "division": "Middleweight",
-      "elo": 1430,
+      "elo": 1431,
       "id": "d6c0cdd7e467c440",
       "name": "Kyle Daukaus",
       "p4p_rank": null,
@@ -4338,7 +4338,7 @@
     },
     {
       "division": "Featherweight",
-      "elo": 1392,
+      "elo": 1393,
       "id": "d958ed9e5a08c849",
       "name": "Ryan Kuse",
       "p4p_rank": null,
@@ -4650,7 +4650,7 @@
     },
     {
       "division": "Lightweight",
-      "elo": 1368,
+      "elo": 1369,
       "id": "5f183a54b8875e61",
       "name": "Shoaib Yousaf",
       "p4p_rank": null,
@@ -4978,7 +4978,7 @@
     },
     {
       "division": "Featherweight",
-      "elo": 1337,
+      "elo": 1338,
       "id": "c4d039123e62f6a9",
       "name": "Dennis Buzukja",
       "p4p_rank": null,
@@ -5154,7 +5154,7 @@
     },
     {
       "division": "Bantamweight",
-      "elo": 1303,
+      "elo": 1304,
       "id": "9c27f3217891f3f0",
       "name": "Kris Moutinho",
       "p4p_rank": null,
@@ -5225,7 +5225,7 @@
       "provisional": false
     }
   ],
-  "as_of": "2027-01-01",
+  "as_of": "2027-01-02",
   "p4p": {
     "men": [
       {
@@ -5270,7 +5270,7 @@
       },
       {
         "division": "Lightweight",
-        "elo": 1736,
+        "elo": 1735,
         "id": "17734443a833cdf7",
         "image": "images/17734443a833cdf7.webp",
         "name": "Quillan Salkilld",
@@ -5294,7 +5294,7 @@
       },
       {
         "division": "Featherweight",
-        "elo": 1718,
+        "elo": 1717,
         "id": "e1248941344b3288",
         "image": "images/e1248941344b3288.webp",
         "name": "Alexander Volkanovski",
